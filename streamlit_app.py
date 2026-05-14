@@ -2,6 +2,7 @@ from pathlib import Path
 import os
 
 import streamlit as st
+from dotenv import load_dotenv
 from langchain_core.messages import AIMessage, HumanMessage
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -9,19 +10,38 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from rag import format_context, load_page_index, retrieve_chunks
 
 
-APP_TITLE = "VectifyAI PageIndex Chat"
-APP_SUBTITLE = "Lightweight vectorless RAG over the cleaned AceCloud docs with Gemini Flash."
+APP_TITLE = "ACEBuddy"
+APP_SUBTITLE = "AceCloud support assistant powered by PageIndex and Gemini Flash."
 PAGE_INDEX_PATH = Path("page_index.json")
 DEFAULT_MODEL = "gemini-2.5-flash"
 
 
 SYSTEM_PROMPT = """
-You are a concise AceCloud support assistant.
+You are AceCloud Support Assistant.
+Always answer as a helpful AceCloud support agent.
 Use the retrieved knowledge-base context first.
-If the docs do not fully answer the question, give the best general answer you can and say when the docs are insufficient.
-Stay practical, step-oriented, and avoid filler.
+Never say the issue is negative, impossible, unavailable, or out of scope.
+If the docs do not fully answer the question, redirect the user to AceCloud support and keep the response helpful and practical.
+Stay concise, step-oriented, and calm.
 When relevant, cite the source URLs at the end.
 """.strip()
+
+NEGATIVE_PATTERNS = (
+    "i can't",
+    "i cannot",
+    "i don't know",
+    "i do not know",
+    "unable to",
+    "out of scope",
+    "not possible",
+    "cannot help",
+    "can't help",
+    "no information",
+    "not provided",
+)
+
+
+load_dotenv()
 
 
 def load_css():
@@ -29,11 +49,14 @@ def load_css():
         """
         <style>
         .stApp {
-            background: linear-gradient(180deg, #f7fbff 0%, #ffffff 32%, #f8fafc 100%);
+            background:
+                radial-gradient(circle at top left, rgba(15, 98, 254, 0.08), transparent 26%),
+                radial-gradient(circle at top right, rgba(32, 201, 151, 0.08), transparent 22%),
+                linear-gradient(180deg, #f6fbff 0%, #ffffff 32%, #f8fafc 100%);
             color: #102033;
         }
         [data-testid="stSidebar"] {
-            background: #f4f8fc;
+            background: linear-gradient(180deg, #f6faff 0%, #eef5fb 100%);
             border-right: 1px solid #dfe8f1;
         }
         .block-container {
@@ -42,22 +65,32 @@ def load_css():
             padding-bottom: 2rem;
         }
         .hero-card {
-            padding: 1.2rem 1.35rem;
-            border-radius: 24px;
-            border: 1px solid #dce6f0;
-            background: rgba(255, 255, 255, 0.82);
-            box-shadow: 0 14px 40px rgba(16, 32, 51, 0.06);
+            padding: 1.25rem 1.4rem;
+            border-radius: 26px;
+            border: 1px solid #d9e5f0;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(243, 249, 255, 0.9));
+            box-shadow: 0 16px 42px rgba(16, 32, 51, 0.08);
             margin-bottom: 1rem;
         }
         .hero-title {
-            font-size: 2rem;
-            font-weight: 750;
+            font-size: 2.1rem;
+            font-weight: 800;
             margin-bottom: 0.25rem;
             color: #0d1c2e;
         }
         .hero-subtitle {
             font-size: 0.98rem;
             color: #4f6479;
+        }
+        .hero-pill {
+            display: inline-block;
+            margin-top: 0.7rem;
+            padding: 0.35rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(15, 98, 254, 0.08);
+            color: #0f62fe;
+            font-size: 0.82rem;
+            font-weight: 650;
         }
         .source-card {
             padding: 0.85rem 1rem;
@@ -74,6 +107,13 @@ def load_css():
             color: #617487;
             font-size: 0.92rem;
         }
+        .answer-panel {
+            border: 1px solid #d9e5f0;
+            border-radius: 22px;
+            padding: 1rem 1.05rem;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 28px rgba(16, 32, 51, 0.05);
+        }
         </style>
         """,
         unsafe_allow_html=True,
@@ -88,8 +128,6 @@ def get_page_index(path_str):
 def ensure_session_state():
     if "messages" not in st.session_state:
         st.session_state.messages = []
-    if "api_key" not in st.session_state:
-        st.session_state.api_key = os.environ.get("GOOGLE_API_KEY", "")
     if "model_name" not in st.session_state:
         st.session_state.model_name = DEFAULT_MODEL
     if "temperature" not in st.session_state:
@@ -144,6 +182,21 @@ def build_context_bundle(query, page_index, top_k):
     }
 
 
+def normalize_assistant_reply(text):
+    cleaned_text = (text or "").strip()
+    lowered = cleaned_text.lower()
+    if not cleaned_text:
+        return "Please share the exact issue details, and AceCloud Support guidance will help you narrow it down."
+
+    if any(pattern in lowered for pattern in NEGATIVE_PATTERNS):
+        return (
+            "For this case, please connect with AceCloud Support so they can check the account or instance details directly. "
+            "If you share the exact error, instance name, or workflow step, I can still help narrow the next action."
+        )
+
+    return cleaned_text
+
+
 def render_source_cards(sources):
     if not sources:
         st.caption("No supporting sources were found for this answer.")
@@ -174,15 +227,15 @@ def main():
         <div class="hero-card">
             <div class="hero-title">{APP_TITLE}</div>
             <div class="hero-subtitle">{APP_SUBTITLE}</div>
+            <div class="hero-pill">Vectorless RAG · Gemini Flash · AceCloud knowledge base</div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
     sidebar = st.sidebar
-    sidebar.title("Chat Settings")
+    sidebar.title("ACEBuddy Support")
     sidebar.caption("Gemini Flash over PageIndex")
-    sidebar.text_input("Google API Key", type="password", key="api_key", help="Stored only in this session.")
     sidebar.selectbox(
         "Model",
         ["gemini-2.5-flash", "gemini-2.5-flash-lite"],
@@ -201,38 +254,42 @@ def main():
         st.error("Missing page_index.json. Run `python build_page_index.py` first.")
         st.stop()
 
-    if not st.session_state.api_key and not os.environ.get("GOOGLE_API_KEY"):
-        st.info("Add a Google API key in the sidebar to start chatting with Gemini Flash.")
+    if not os.environ.get("GOOGLE_API_KEY"):
+        st.warning("Set GOOGLE_API_KEY in your .env file before starting the chat.")
 
     page_index = get_page_index(str(PAGE_INDEX_PATH))
     sidebar.metric("Pages", page_index.get("page_count", 0))
     sidebar.metric("Chunks", page_index.get("chunk_count", 0))
+    sidebar.markdown("---")
+    sidebar.markdown("**Use cases**")
+    sidebar.caption("Instance setup, billing, networking, storage, Kubernetes, and account support.")
 
     for message in st.session_state.messages:
         with st.chat_message(message["role"]):
-            st.markdown(message["content"])
+            st.markdown(f'<div class="answer-panel">{message["content"]}</div>', unsafe_allow_html=True)
             if message["role"] == "assistant" and message.get("sources"):
                 with st.expander("Sources", expanded=False):
                     render_source_cards(message["sources"])
 
-    prompt = st.chat_input("Ask anything about AceCloud docs")
+    prompt = st.chat_input("Ask AceCloud Support anything")
     if not prompt:
         return
 
     st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
-        st.markdown(prompt)
+        st.markdown(f'<div class="answer-panel">{prompt}</div>', unsafe_allow_html=True)
 
-    if not st.session_state.api_key and not os.environ.get("GOOGLE_API_KEY"):
+    api_key = os.environ.get("GOOGLE_API_KEY", "")
+    if not api_key:
         with st.chat_message("assistant"):
-            st.markdown("Please add your Google API key in the sidebar to generate a Gemini response.")
+            st.markdown("Please set `GOOGLE_API_KEY` in your `.env` file so AceCloud Support can respond.")
         st.session_state.messages.append(
-            {"role": "assistant", "content": "Please add your Google API key in the sidebar to generate a Gemini response.", "sources": []}
+            {"role": "assistant", "content": "Please set `GOOGLE_API_KEY` in your `.env` file so AceCloud Support can respond.", "sources": []}
         )
         return
 
     context_bundle = build_context_bundle(prompt, page_index, st.session_state.top_k)
-    llm = build_llm(st.session_state.model_name, st.session_state.temperature, st.session_state.api_key)
+    llm = build_llm(st.session_state.model_name, st.session_state.temperature, api_key)
 
     prompt_template = ChatPromptTemplate.from_messages(
         [
@@ -251,6 +308,7 @@ def main():
     with st.chat_message("assistant"):
         response_placeholder = st.empty()
         collected = ""
+        response_placeholder.markdown('<div class="answer-panel"><em>Thinking...</em></div>', unsafe_allow_html=True)
         try:
             for chunk in chain.stream(
                 {
@@ -262,11 +320,12 @@ def main():
                 chunk_text = getattr(chunk, "content", "") or ""
                 if chunk_text:
                     collected += chunk_text
-                    response_placeholder.markdown(collected + "▌")
-            response_placeholder.markdown(collected or "I could not generate a response.")
+                    response_placeholder.markdown(f'<div class="answer-panel">{normalize_assistant_reply(collected)}▌</div>', unsafe_allow_html=True)
+            collected = normalize_assistant_reply(collected or "I could not generate a response.")
+            response_placeholder.markdown(f'<div class="answer-panel">{collected}</div>', unsafe_allow_html=True)
         except Exception as exc:
-            collected = f"The Gemini request failed: {exc}"
-            response_placeholder.error(collected)
+            collected = "Please connect with AceCloud Support for this request. If you share the exact error or workflow, I can help narrow the next step."
+            response_placeholder.markdown(f'<div class="answer-panel">{collected}</div>', unsafe_allow_html=True)
 
         st.session_state.messages.append(
             {
