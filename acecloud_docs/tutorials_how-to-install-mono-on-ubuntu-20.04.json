@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-ubuntu-20.04",
+  "title": "How to Install Mono on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mono-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mono-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMono is an open-source implementation of Microsoft's .NET Framework that allows you to run C# code on Linux. In this tutorial, we will focus on installing Mono on Ubuntu 20.04 and building a program with Mono.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Installing Mono\nUpdate the Ubuntu package index:\nInstall the essential dependencies to incorporate a fresh repository via HTTPS:\nAdd the Mono repository GPG key:\nAdd the Mono repository to your system's sources list:\nInstall Mono by running the following command:\nAfter the installation is complete, verify that Mono is installed by checking its version:\nStep 2: Building a basic program with Mono\nOpen the nano text editor and create a new file with the extension '.cs':\nAdd the following code to the file:\nPress CTRL + X to save and exit the file.\nCompile the program:\nThis command will compile the file program2.cs and create an executable file called program2.exe.\nRun the program:\n\nConclusion\n\nIn this tutorial, you have successfully installed Mono, built and run a basic program with Mono on Ubuntu 20.04. You can now start developing C# applications on Linux.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Mono is an open-source implementation of Microsoft's .NET Framework that allows you to run C# code on Linux. In this tutorial, we will focus on installing Mono on Ubuntu 20.04 and building a program with Mono."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installing Mono\nUpdate the Ubuntu package index:\nInstall the essential dependencies to incorporate a fresh repository via HTTPS:\nAdd the Mono repository GPG key:\nAdd the Mono repository to your system's sources list:\nInstall Mono by running the following command:\nAfter the installation is complete, verify that Mono is installed by checking its version:\nStep 2: Building a basic program with Mono\nOpen the nano text editor and create a new file with the extension '.cs':\nAdd the following code to the file:\nPress CTRL + X to save and exit the file.\nCompile the program:\nThis command will compile the file program2.cs and create an executable file called program2.exe.\nRun the program:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you have successfully installed Mono, built and run a basic program with Mono on Ubuntu 20.04. You can now start developing C# applications on Linux."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mozilla-firefox-on-ubuntu-20.04"
+  ]
+}

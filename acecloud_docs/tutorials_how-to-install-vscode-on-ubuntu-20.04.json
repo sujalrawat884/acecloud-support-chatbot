@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vscode-on-ubuntu-20.04",
+  "title": "How to install vscode on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-vscode-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-vscode-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nVisual Studio Code (VS Code) is a free and open-source source code editor developed by Microsoft for Windows, Linux, and macOS. It offers a variety of features and extensions that make it a popular choice among developers for editing, debugging, and managing code.\nOne of the key features of VS Code is its ease of customization. The editor can be tailored to fit the specific needs of each developer, with the ability to install and configure extensions, themes, and other settings. The integrated terminal allows developers to run commands, debug code, and perform other tasks without leaving the editor.\nTo install Visual Studio Code on Ubuntu 20.04, follow the steps given below.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI\n\nGet Started\n\nStep 1: Update and upgrade the package list by running the following command:\nWhen prompted to continue, enter 'y'.\nStep 2: Install the dependencies necessary to run Visual Studio Code by running the following command:\nEnter 'y' to continue.\nStep 3: Download and add the Microsoft GPG key to the system:\nStep 4: Add the Visual Studio Code repository to your system:\nStep 5: Update the package list again:\nStep 6: Finally, install Visual Studio Code by running the following command:\nWhen prompted to continue, enter 'y'.\nStep 7: Verify the installation using the following command:\nStep 8: Uninstall vscode by running:\nEnter 'y' to proceed with the uninstallation.\n\nConclusion\n\nThis tutorial demonstrates how to install and remove vscode on Ubuntu; once successfully installed, you can then use vscode to simply create and change the code.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Visual Studio Code (VS Code) is a free and open-source source code editor developed by Microsoft for Windows, Linux, and macOS. It offers a variety of features and extensions that make it a popular choice among developers for editing, debugging, and managing code.\nOne of the key features of VS Code is its ease of customization. The editor can be tailored to fit the specific needs of each developer, with the ability to install and configure extensions, themes, and other settings. The integrated terminal allows developers to run commands, debug code, and perform other tasks without leaving the editor.\nTo install Visual Studio Code on Ubuntu 20.04, follow the steps given below."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update and upgrade the package list by running the following command:\nWhen prompted to continue, enter 'y'.\nStep 2: Install the dependencies necessary to run Visual Studio Code by running the following command:\nEnter 'y' to continue.\nStep 3: Download and add the Microsoft GPG key to the system:\nStep 4: Add the Visual Studio Code repository to your system:\nStep 5: Update the package list again:\nStep 6: Finally, install Visual Studio Code by running the following command:\nWhen prompted to continue, enter 'y'.\nStep 7: Verify the installation using the following command:\nStep 8: Uninstall vscode by running:\nEnter 'y' to proceed with the uninstallation."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial demonstrates how to install and remove vscode on Ubuntu; once successfully installed, you can then use vscode to simply create and change the code."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vscode-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vmware-workstation-player-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-webmin-on-ubuntu-20.04"
+  ]
+}

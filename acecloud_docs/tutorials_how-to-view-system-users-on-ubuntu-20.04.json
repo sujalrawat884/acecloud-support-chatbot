@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-view-system-users-on-ubuntu-20.04",
+  "title": "How to view system users on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-view-system-users-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-view-system-users-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe management and configuration of users and groups is a crucial component of system administration. This responsibility includes keeping track of how each system entity can log in.\nYou can follow along on any current Linux distribution while we explore these ideas on a server running Ubuntu 20.04. By the end of this tutorial, you will be able to use some simple commands to examine all registered users and groups, how to view signed in users and manage your system administration.\n\nPrerequisites\n\nThere are some prerequisites that need to be met before you begin:\nUbuntu equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection\n\nHow to view available Users?\n\nLinux stores all information about user registrations in the passwd file located at /etc/passwd.\nTo access the contents of the file, open a terminal and type the following command:\nThe script returns a list that looks like this:\nEach row is divided into fields. These fields are delimited by a colon (:).\nFor Example: root:x:0:0:root:/root:/bin/bash\nTo get the list of only usernames, use the following special cut command:\nRoot is the administrative user present on the top of the list, which you surely already know. The user that you are now logged in as might be visible at the end of the list.\n\nHow to find which users are logged in?\n\nThe w command makes it simple to see who is logged in right now, when they logged in, and what commands they are now running:\nInformation about the system uptime is found on the first line. Who is logged in is listed in the following lines.\nwho command is another choice that offers comparable details (the results are not as detailed as the w command).\n\nConclusion\n\nSeveral users can log in to the same machine simultaneously, making Linux the ideal operating system for team-based work. For better system administration, it is crucial to understand how to manage users because of this.\nNow that you know how, you can locate the location of the user, group data storage on your server and see who currently is logged in.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The management and configuration of users and groups is a crucial component of system administration. This responsibility includes keeping track of how each system entity can log in.\nYou can follow along on any current Linux distribution while we explore these ideas on a server running Ubuntu 20.04. By the end of this tutorial, you will be able to use some simple commands to examine all registered users and groups, how to view signed in users and manage your system administration."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are some prerequisites that need to be met before you begin:\nUbuntu equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "How to view available Users?",
+      "level": 3,
+      "content": "Linux stores all information about user registrations in the passwd file located at /etc/passwd.\nTo access the contents of the file, open a terminal and type the following command:\nThe script returns a list that looks like this:\nEach row is divided into fields. These fields are delimited by a colon (:).\nFor Example: root:x:0:0:root:/root:/bin/bash\nTo get the list of only usernames, use the following special cut command:\nRoot is the administrative user present on the top of the list, which you surely already know. The user that you are now logged in as might be visible at the end of the list."
+    },
+    {
+      "heading": "How to find which users are logged in?",
+      "level": 3,
+      "content": "The w command makes it simple to see who is logged in right now, when they logged in, and what commands they are now running:\nInformation about the system uptime is found on the first line. Who is logged in is listed in the following lines.\nwho command is another choice that offers comparable details (the results are not as detailed as the w command)."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Several users can log in to the same machine simultaneously, making Linux the ideal operating system for team-based work. For better system administration, it is crucial to understand how to manage users because of this.\nNow that you know how, you can locate the location of the user, group data storage on your server and see who currently is logged in."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-view-system-users-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-make-openstack-accessible-through-cli"
+  ]
+}

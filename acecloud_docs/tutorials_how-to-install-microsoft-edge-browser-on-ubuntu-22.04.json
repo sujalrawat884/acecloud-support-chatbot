@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-microsoft-edge-browser-on-ubuntu-22.04",
+  "title": "How to install Microsoft Edge Browser on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-microsoft-edge-browser-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-microsoft-edge-browser-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe Chromium-based Microsoft Edge Browser is a cross-platform web browser that offers consumers a superior surfing experience compared to competing browsers. Due to its quick surfing and integrated Chrome Web Store, which has a wide selection of helpful extensions, installing the Microsoft Edge browser on Ubuntu 22.04 will be a worthwhile experience.\nThis tutorial will show you how to install Microsoft Edge Browser on Ubuntu.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Color: Input\nGreen Color: Output\n\nCommon prompts\n\nWhen using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install software package\nInstall the software package needed for the Microsoft Edge browser by running the below command:\nStep 4: Download the GPG key\nUse the following command to download the GPG key to verify the authenticity of the package.\nStep 5: Add the official Microsoft repository\nThe following command will add the official Microsoft repository, allowing you to install the Microsoft Edge browser on Ubuntu 22.04.\nStep 6: Download installation package\nUse the following command to update the package list once again:\nStep 7: Install Microsoft Edge browser\nInstall Microsoft Edge browser, using the below command:\nStep 8: Verify Microsoft Edge browser installation\nUse the following command to verify the Microsoft Edge browser installation:\n\nConclusion\n\nIn comparison to other browsers, Microsoft Edge performs significantly better and is well-tailored for surfing on Linux. You can install it on your machine to meet your needs using the installation technique described above.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The Chromium-based Microsoft Edge Browser is a cross-platform web browser that offers consumers a superior surfing experience compared to competing browsers. Due to its quick surfing and integrated Chrome Web Store, which has a wide selection of helpful extensions, installing the Microsoft Edge browser on Ubuntu 22.04 will be a worthwhile experience.\nThis tutorial will show you how to install Microsoft Edge Browser on Ubuntu."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Color: Input\nGreen Color: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "When using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install software package\nInstall the software package needed for the Microsoft Edge browser by running the below command:\nStep 4: Download the GPG key\nUse the following command to download the GPG key to verify the authenticity of the package.\nStep 5: Add the official Microsoft repository\nThe following command will add the official Microsoft repository, allowing you to install the Microsoft Edge browser on Ubuntu 22.04.\nStep 6: Download installation package\nUse the following command to update the package list once again:\nStep 7: Install Microsoft Edge browser\nInstall Microsoft Edge browser, using the below command:\nStep 8: Verify Microsoft Edge browser installation\nUse the following command to verify the Microsoft Edge browser installation:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In comparison to other browsers, Microsoft Edge performs significantly better and is well-tailored for surfing on Linux. You can install it on your machine to meet your needs using the installation technique described above."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-microsoft-edge-browser-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-memcached-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mongodb-on-centos-7"
+  ]
+}

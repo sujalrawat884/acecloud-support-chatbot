@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-openvpn-on-ubuntu-20.04",
+  "title": "How to setup OpenVPN on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-setup-openvpn-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-setup-openvpn-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOpenVPN is a popular, open-source, and rapid VPN (Virtual Private Network) creation tool. The OpenVPN protocol secures VPN tunnels with TLS/SSL authentication, credentials, and certificates, and, for an extra cost, MAC address encryption and multi-factor authorization, and the TCP and UDP are used for communication.\nA variety of software and hardware is compatible with it. It has a customer-centric design, as with most VPN protocols. Linux-based hardware powers the OpenVPN access server, while clients can be installed on Windows, macOS, other Linux systems, and mobile operating systems including Windows, Android, and iOS.\nThe OpenVPN class can be used by clients that want to create an outgoing VPN connection using OpenVPN Connect or other free, open-source software that is compatible with OpenVPN.\nIn this tutorial, you will learn how to set up an OpenVPN on Ubuntu version 20.04 and connect VPN clients from various Linux distributions.\n\nPrerequisites\n\nUbuntu 22.04-equipped system\nA regular root user\nInternet connection\n\nGet Started\n\nStep 1: Ubuntu OpenVPN Server Configuration\nWe'll be utilizing a script that enables you to quickly set up your very own secure OpenVPN server.\nBe aware that the script will automatically detect the private IP address of your server before downloading and running it.\nUse the wget command to find your server's public IP address.\nBy using curl command-line tool, acquire the installer script now, and then use the chmod command to execute the script.\nThis script will prompt you with some questions when it runs for the very first time, read them thoroughly, and then provide responses based on your preferences to configure your OpenVPN server.\nAfter the VPN installation is finished, a system configuration file will be created under the currently active working directory. This is the file that you will use to set up your OpenVPN client according to the instructions in the following section.\nNext, verify that the OpenVPN services are operational by using the following systemctl command to ascertain their status.\nUse the ss command as demonstrated to verify that the OpenVPN service is running and responding on the port that you told the script to use.\nIf you inspect your network interfaces using the IP command, you can confirm that a new interface for a VPN tunnel has been created.\nStep 2: Verifying OpenVPN status on Ubuntu\nThe client machine should be configured to install the OpenVPN software as shown.\nUse the following command to install the network-manager-openvpn package.\nLaunch the OpenVPN service after installing the aforementioned packages, configure it to start automatically when the system boots, and verify that it is active.\n\nConclusion\n\nYour OpenVPN server should be operating a fully functional virtual private network at this point.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "OpenVPN is a popular, open-source, and rapid VPN (Virtual Private Network) creation tool. The OpenVPN protocol secures VPN tunnels with TLS/SSL authentication, credentials, and certificates, and, for an extra cost, MAC address encryption and multi-factor authorization, and the TCP and UDP are used for communication.\nA variety of software and hardware is compatible with it. It has a customer-centric design, as with most VPN protocols. Linux-based hardware powers the OpenVPN access server, while clients can be installed on Windows, macOS, other Linux systems, and mobile operating systems including Windows, Android, and iOS.\nThe OpenVPN class can be used by clients that want to create an outgoing VPN connection using OpenVPN Connect or other free, open-source software that is compatible with OpenVPN.\nIn this tutorial, you will learn how to set up an OpenVPN on Ubuntu version 20.04 and connect VPN clients from various Linux distributions."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Ubuntu 22.04-equipped system\nA regular root user\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Ubuntu OpenVPN Server Configuration\nWe'll be utilizing a script that enables you to quickly set up your very own secure OpenVPN server.\nBe aware that the script will automatically detect the private IP address of your server before downloading and running it.\nUse the wget command to find your server's public IP address.\nBy using curl command-line tool, acquire the installer script now, and then use the chmod command to execute the script.\nThis script will prompt you with some questions when it runs for the very first time, read them thoroughly, and then provide responses based on your preferences to configure your OpenVPN server.\nAfter the VPN installation is finished, a system configuration file will be created under the currently active working directory. This is the file that you will use to set up your OpenVPN client according to the instructions in the following section.\nNext, verify that the OpenVPN services are operational by using the following systemctl command to ascertain their status.\nUse the ss command as demonstrated to verify that the OpenVPN service is running and responding on the port that you told the script to use.\nIf you inspect your network interfaces using the IP command, you can confirm that a new interface for a VPN tunnel has been created.\nStep 2: Verifying OpenVPN status on Ubuntu\nThe client machine should be configured to install the OpenVPN software as shown.\nUse the following command to install the network-manager-openvpn package.\nLaunch the OpenVPN service after installing the aforementioned packages, configure it to start automatically when the system boots, and verify that it is active."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Your OpenVPN server should be operating a fully functional virtual private network at this point."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-openvpn-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-set-up-jenkins-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-time-synchronization-on-ubuntu-20.04"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-julia-on-ubuntu-20.04",
+  "title": "How to install Julia on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-julia-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-julia-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe computer language Julia was created to be extremely fast in analysis and computation. It is well-liked for constructing more general-purpose applications as well as for scientific research, data science visualization, deep learning, and machine learning. The Julia language is available as a live demo on the official website, but you must install it on your PC in order to use it in practice and for future development.\nThe following tutorial will walk you through downloading and setting up Julia on your computer.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)\n\nGet Started\n\nStep 1: Downloading Julia\nThe recommended way to install Julia is through pre-compiled binaries; however, if your needs call for it, you can also compile Julia from the source. You will get the original pre-compiled binaries for this tutorial from Julia's official download page. Before beginning the download, ensure that you are in your home directory.\nExtraction of the downloaded archive is required to finish the installation.\nStep 2: Installing Julia\nRun the following command to install Julia on your system.\nWhen prompted to continue, press 'y'.\nThe installation of Julia is now finished.\nStep 3: Running Julia\nStart your session with the following command to verify Julia is installed properly and to begin experimenting with the language:\nYou might begin by using Julia to perform simple math as an illustration and to ensure that it functions.\n\nConclusion\n\nYou have successfully installed Julia on your system if you are able to run the test command using the instructions in this tutorial and see the expected output. Now you may begin using Julia for exploration.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The computer language Julia was created to be extremely fast in analysis and computation. It is well-liked for constructing more general-purpose applications as well as for scientific research, data science visualization, deep learning, and machine learning. The Julia language is available as a live demo on the official website, but you must install it on your PC in order to use it in practice and for future development.\nThe following tutorial will walk you through downloading and setting up Julia on your computer."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Downloading Julia\nThe recommended way to install Julia is through pre-compiled binaries; however, if your needs call for it, you can also compile Julia from the source. You will get the original pre-compiled binaries for this tutorial from Julia's official download page. Before beginning the download, ensure that you are in your home directory.\nExtraction of the downloaded archive is required to finish the installation.\nStep 2: Installing Julia\nRun the following command to install Julia on your system.\nWhen prompted to continue, press 'y'.\nThe installation of Julia is now finished.\nStep 3: Running Julia\nStart your session with the following command to verify Julia is installed properly and to begin experimenting with the language:\nYou might begin by using Julia to perform simple math as an illustration and to ensure that it functions."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed Julia on your system if you are able to run the test command using the instructions in this tutorial and see the expected output. Now you may begin using Julia for exploration."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-julia-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-java-with-apt-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-jupyter-on-an-ubuntu-linux-vm"
+  ]
+}

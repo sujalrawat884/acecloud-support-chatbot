@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-opencv-on-ubuntu-20.04",
+  "title": "How to install OpenCV on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-opencv-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-opencv-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOpenCV is a Machine Learning software library. OpenCV aims to speed up the use of computer vision in commercial products. The software provides interfaces for different programming languages supporting various operating systems.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo privileges.\n\nGet Started\n\nWe can install OpenCV using any of the two methods outlined below:\nMethod 1 - Installing OpenCV from the Ubuntu Repository\nUpdate the existing Ubuntu packages.\nTo install OpenCV run the command given below:\nTo confirm the successful installation of OpenCV, import the cv2 module and display the version of OpenCV.\nMethod 2 - Installing OpenCV from the Source\nTo obtain the latest version of the OpenCV library, building it directly from the source code is advisable. This method is highly recommended for installing OpenCV.\nFollow the steps given below to install OpenCV (latest version):\nSet up the required build tools and dependencies.\nCreate a new directory named opencv_build in the user's home directory and change the current directory to opencv_build.\nClone the repositories of OpenCV.\nClone the repositories of OpenCV contrib.\nCreate a temporary build directory.\nConfigure the OpenCV build using CMake:\nThe resulting output should resemble the following:\nDetermine the number of processing units (or CPU cores) available on the system.\nCommence the compilation process:\nAdjust the value of the -j flag to match the number of processing units (or CPU cores) available on the system.\nInstall OpenCV from its source code.\nTo confirm the successful installation, enter the following commands, and you should observe the version of OpenCV being displayed.\n\nConclusion\n\nWe have successfully demonstrated how to install OpenCV on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "OpenCV is a Machine Learning software library. OpenCV aims to speed up the use of computer vision in commercial products. The software provides interfaces for different programming languages supporting various operating systems."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "We can install OpenCV using any of the two methods outlined below:\nMethod 1 - Installing OpenCV from the Ubuntu Repository\nUpdate the existing Ubuntu packages.\nTo install OpenCV run the command given below:\nTo confirm the successful installation of OpenCV, import the cv2 module and display the version of OpenCV.\nMethod 2 - Installing OpenCV from the Source\nTo obtain the latest version of the OpenCV library, building it directly from the source code is advisable. This method is highly recommended for installing OpenCV.\nFollow the steps given below to install OpenCV (latest version):\nSet up the required build tools and dependencies.\nCreate a new directory named opencv_build in the user's home directory and change the current directory to opencv_build.\nClone the repositories of OpenCV.\nClone the repositories of OpenCV contrib.\nCreate a temporary build directory.\nConfigure the OpenCV build using CMake:\nThe resulting output should resemble the following:\nDetermine the number of processing units (or CPU cores) available on the system.\nCommence the compilation process:\nAdjust the value of the -j flag to match the number of processing units (or CPU cores) available on the system.\nInstall OpenCV from its source code.\nTo confirm the successful installation, enter the following commands, and you should observe the version of OpenCV being displayed."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install OpenCV on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-opencv-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nvidia-optimus-driver-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-perl-on-ubuntu-on-22.04"
+  ]
+}

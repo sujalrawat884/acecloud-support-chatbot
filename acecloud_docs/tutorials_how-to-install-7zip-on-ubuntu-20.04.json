@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-7zip-on-ubuntu-20.04",
+  "title": "How to install 7zip on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-7zip-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-7zip-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nKnown for its excellent compression ratio and ability to extract files like 7z, zip, tar, and others, 7zip is a common compression tool that makes moving large files and folders around smoothly much simpler.\nIn this tutorial, you learn how to install 7zip on Ubuntu 20.04 and compress files with it.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Update Ubuntu’s package list.\nStep 2: Install the complete 7zip package.\nStep 3: Verify the installation.\nStep 4: View all the system files to choose the ones to compress.\nStep 5: Use the syntax \"7z a [compressed file] file1 file2\" to compress files. Here, the .Xauthority and .bashrc files will be compressed.\nStep 6: Use the syntax “7z I [compressed file]” to display the details of the compressed file.\nStep 7: Use the syntax “7z e [compressed file]” to extract the compressed files.\n\nConclusion\n\nIn this tutorial, you learnt how to set up 7zip on Ubuntu 20.04 and compress files using it.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Known for its excellent compression ratio and ability to extract files like 7z, zip, tar, and others, 7zip is a common compression tool that makes moving large files and folders around smoothly much simpler.\nIn this tutorial, you learn how to install 7zip on Ubuntu 20.04 and compress files with it."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update Ubuntu’s package list.\nStep 2: Install the complete 7zip package.\nStep 3: Verify the installation.\nStep 4: View all the system files to choose the ones to compress.\nStep 5: Use the syntax \"7z a [compressed file] file1 file2\" to compress files. Here, the .Xauthority and .bashrc files will be compressed.\nStep 6: Use the syntax “7z I [compressed file]” to display the details of the compressed file.\nStep 7: Use the syntax “7z e [compressed file]” to extract the compressed files."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you learnt how to set up 7zip on Ubuntu 20.04 and compress files using it."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-7zip-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-aide-on-ubuntu-22.04"
+  ]
+}

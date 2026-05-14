@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-monitor-system-authentication-logs-on-ubuntu-20.04",
+  "title": "How to monitor system authentication logs on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-monitor-system-authentication-logs-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-monitor-system-authentication-logs-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMonitoring the system once your users have been configured is a crucial part of authentication management. You can follow along on any current Linux distribution while we explore these ideas on a server running Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection\n\nExamine the Authentication Attempts\n\nAll authentication attempts are recorded by modern Linux systems in a separate file. You can find it at /var/log/auth.log. Use the following command to view this file.\nUse q to quit once you are done viewing the file.\n\nUsing the Command: last\n\nOften, just the most recent login attempts will be of interest to you. They are visible using the last command:\nThis gives access to a formatted version of the information stored in the /etc/log/wtmp file. A list of values separated by hyphens represents the total amount of time users spent logged into the system during other, already closed sessions.\n\nUsing the Command: lastlog\n\nYou can also use the lastlog command to see when each user last logged into the system. It displays the username, port and the last login time of the user. You can get this information by opening /etc/log/lastlog. It is then sorted by entries in the /etc/passwd file:\nYou can see the last login time of each system user.\n\nConclusion\n\nIt's important to understand where the system stores login information so you can track changes to your server that don't match your usage. User authentication in Linux is a relatively flexible area of ​​system administration. With widely available tools, there are many ways to achieve the same goal.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Monitoring the system once your users have been configured is a crucial part of authentication management. You can follow along on any current Linux distribution while we explore these ideas on a server running Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Examine the Authentication Attempts",
+      "level": 3,
+      "content": "All authentication attempts are recorded by modern Linux systems in a separate file. You can find it at /var/log/auth.log. Use the following command to view this file.\nUse q to quit once you are done viewing the file."
+    },
+    {
+      "heading": "Using the Command: last",
+      "level": 3,
+      "content": "Often, just the most recent login attempts will be of interest to you. They are visible using the last command:\nThis gives access to a formatted version of the information stored in the /etc/log/wtmp file. A list of values separated by hyphens represents the total amount of time users spent logged into the system during other, already closed sessions."
+    },
+    {
+      "heading": "Using the Command: lastlog",
+      "level": 3,
+      "content": "You can also use the lastlog command to see when each user last logged into the system. It displays the username, port and the last login time of the user. You can get this information by opening /etc/log/lastlog. It is then sorted by entries in the /etc/passwd file:\nYou can see the last login time of each system user."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "It's important to understand where the system stores login information so you can track changes to your server that don't match your usage. User authentication in Linux is a relatively flexible area of ​​system administration. With widely available tools, there are many ways to achieve the same goal."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-monitor-system-authentication-logs-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-keep-ubuntu-22.04-servers-updated",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-perform-basic-administration-tasks-for-storage-devices-in-linux"
+  ]
+}

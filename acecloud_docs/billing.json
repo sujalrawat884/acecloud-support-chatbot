@@ -1,0 +1,26 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/billing",
+  "title": "How Can I Manage My Cards in Payment Methods? | Billing | Knowledge Base",
+  "path": "/knowledge-base/billing",
+  "topic_path": [
+    "billing"
+  ],
+  "category": "billing",
+  "content": "a. How do I view my saved cards?\n\nTo view the saved cards, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to the Home tab.\nStep 3: Navigate to Billing and click on Payment Methods. Here, you can view all your saved cards.\n\nb. How do I add a new card?\n\nStep 1: Click on Add New Credit Card.\nStep 2: Enter your card details and click on Save Changes.",
+  "sections": [
+    {
+      "heading": "a. How do I view my saved cards?",
+      "level": 3,
+      "content": "To view the saved cards, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to the Home tab.\nStep 3: Navigate to Billing and click on Payment Methods. Here, you can view all your saved cards."
+    },
+    {
+      "heading": "b. How do I add a new card?",
+      "level": 3,
+      "content": "Step 1: Click on Add New Credit Card.\nStep 2: Enter your card details and click on Save Changes."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/billing",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-can-i-add-funds"
+  ]
+}

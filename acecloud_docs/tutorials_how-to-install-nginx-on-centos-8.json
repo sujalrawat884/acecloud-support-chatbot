@@ -1,0 +1,63 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nginx-on-centos-8",
+  "title": "How to install Nginx on CentOS 8? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-nginx-on-centos-8",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-nginx-on-centos-8"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOne of the most widely used web servers in the world, Nginx is in charge of hosting some of the biggest and most well-known websites on the internet. It may be used as a reverse proxy or web server and often uses fewer resources than Apache.\nYou will discover how to set up Nginx on CentOS 8 in this tutorial.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA machine running CentOS 8\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1. Installing Nginx on CentOS 8\n\nAlways update the local repository before doing any installations to make sure you are obtaining the most recent software. Use the following command to do it:\nBefore installing the Nginx package on your system, you can inspect it. Request a copy of the RPM metadata that comes with each RPM package:\nNext, execute the following command to install Nginx on CentOS 8:\nAs seen in the screenshot above, the result displays a list of the installed Nginx packages.\n\nStep 2. Launching Nginx on Centos 8\n\nDespite the fact that Nginx is installed, the service won't start on its own.\nTo launch the service, type:\nUse the following command to make it possible for the service to launch at boot time.\nExecute the below command to view the service status. Nginx should be active (running).\n\nStop, Reload or Restart Nginx\n\nStop Nginx: Use this command to terminate Nginx:\nRestart Nginx: To halt and restart the service, enter the following command:\nReload Nginx: Use the below command to reload the service without stopping to change the configuration files:\n\nStep 3. Adjusting Firewall\n\nUse the firewall-cmd commands listed below to open and enable ports 80 and 443 on the system firewall so that Nginx web traffic is permitted.\n\nStep 4. Testing your Web Server\n\nNow that your server's public IP address or domain name is accessible from a web browser, you may check to see if your Nginx web server is operational.\nIn the terminal, use the following command to view your server's IP address:\nOpen a web browser after that, and then put the IP address (or domain name) into the address bar. The Nginx Welcome Page should then load, indicating that the server has been successfully installed and configured.\n\nConclusion\n\nThis tutorial has shown you how to install and configure Nginx. From here, you have a wide range of options for the technologies and content types that you might utilize in the websites that are hosted on your web server.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "One of the most widely used web servers in the world, Nginx is in charge of hosting some of the biggest and most well-known websites on the internet. It may be used as a reverse proxy or web server and often uses fewer resources than Apache.\nYou will discover how to set up Nginx on CentOS 8 in this tutorial."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA machine running CentOS 8\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1. Installing Nginx on CentOS 8",
+      "level": 4,
+      "content": "Always update the local repository before doing any installations to make sure you are obtaining the most recent software. Use the following command to do it:\nBefore installing the Nginx package on your system, you can inspect it. Request a copy of the RPM metadata that comes with each RPM package:\nNext, execute the following command to install Nginx on CentOS 8:\nAs seen in the screenshot above, the result displays a list of the installed Nginx packages."
+    },
+    {
+      "heading": "Step 2. Launching Nginx on Centos 8",
+      "level": 4,
+      "content": "Despite the fact that Nginx is installed, the service won't start on its own.\nTo launch the service, type:\nUse the following command to make it possible for the service to launch at boot time.\nExecute the below command to view the service status. Nginx should be active (running)."
+    },
+    {
+      "heading": "Stop, Reload or Restart Nginx",
+      "level": 4,
+      "content": "Stop Nginx: Use this command to terminate Nginx:\nRestart Nginx: To halt and restart the service, enter the following command:\nReload Nginx: Use the below command to reload the service without stopping to change the configuration files:"
+    },
+    {
+      "heading": "Step 3. Adjusting Firewall",
+      "level": 4,
+      "content": "Use the firewall-cmd commands listed below to open and enable ports 80 and 443 on the system firewall so that Nginx web traffic is permitted."
+    },
+    {
+      "heading": "Step 4. Testing your Web Server",
+      "level": 4,
+      "content": "Now that your server's public IP address or domain name is accessible from a web browser, you may check to see if your Nginx web server is operational.\nIn the terminal, use the following command to view your server's IP address:\nOpen a web browser after that, and then put the IP address (or domain name) into the address bar. The Nginx Welcome Page should then load, indicating that the server has been successfully installed and configured."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial has shown you how to install and configure Nginx. From here, you have a wide range of options for the technologies and content types that you might utilize in the websites that are hosted on your web server."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nginx-on-centos-8",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nagios-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nginx-on-ubuntu-22.04"
+  ]
+}

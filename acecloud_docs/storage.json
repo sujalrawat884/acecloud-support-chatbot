@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/storage",
+  "title": "How to create a backup of a volume? | Storage | Knowledge Base",
+  "path": "/knowledge-base/storage",
+  "topic_path": [
+    "storage"
+  ],
+  "category": "storage",
+  "content": "Follow the steps below to create a backup of a volume:\nStep 1: Login to your account.\nStep 2: Navigate to Storage and then click on Volumes.\nStep 3: Choose the volume you want to back up, click Actions, and choose Create Backup from the drop-down menu.\nStep 4: Fill in all the required details and click Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Follow the steps below to create a backup of a volume:\nStep 1: Login to your account.\nStep 2: Navigate to Storage and then click on Volumes.\nStep 3: Choose the volume you want to back up, click Actions, and choose Create Backup from the drop-down menu.\nStep 4: Fill in all the required details and click Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/storage/how-to-transfer-volumes-between-projects"
+  ]
+}

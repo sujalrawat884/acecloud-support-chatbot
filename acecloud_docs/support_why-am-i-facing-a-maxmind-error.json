@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support/why-am-i-facing-a-maxmind-error",
+  "title": "Why am I Facing a MaxMind Error? | Support | Knowledge Base",
+  "path": "/knowledge-base/support/why-am-i-facing-a-maxmind-error",
+  "topic_path": [
+    "support",
+    "why-am-i-facing-a-maxmind-error"
+  ],
+  "category": "support",
+  "content": "MaxMind error occurs in the case when the billing address provided does not match the IP address from where the transaction is being made. To solve this problem, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to your profile and click Account Details.\nStep 3: Scroll down to Billing Address, change your billing address to your current IP address, and click on Save Changes.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "MaxMind error occurs in the case when the billing address provided does not match the IP address from where the transaction is being made. To solve this problem, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to your profile and click Account Details.\nStep 3: Scroll down to Billing Address, change your billing address to your current IP address, and click on Save Changes."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/support/getting-started-with-ace-cloud",
+    "https://docs.acecloud.ai/knowledge-base/support/how-to-set-a-maximum-fps-for-all-games-using-the-nvidia-control-panel-for-nvidia-rtx-gpus"
+  ]
+}

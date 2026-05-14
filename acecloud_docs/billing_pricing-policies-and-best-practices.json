@@ -1,0 +1,213 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/billing/pricing-policies-and-best-practices",
+  "title": "Pricing Policies and Best Practices | Billing | Knowledge Base",
+  "path": "/knowledge-base/billing/pricing-policies-and-best-practices",
+  "topic_path": [
+    "billing",
+    "pricing-policies-and-best-practices"
+  ],
+  "category": "billing",
+  "content": "Billing & Subscription Policy\n\nThis document explains the pricing policy, billing behavior, subscription structure, and best practices to help users understand how billing works across different types of cloud resources. It is intended for all standard users of the platform.\n\n1. Scope and Applicability\n\nThis billing and subscription policy applies to:\nAll customers use compute, storage, managed services, and networking resources.\nBoth prepaid and postpaid billing models.\nAll supported currencies (INR, USD).\nEnterprise accounts or custom contractual terms may differ. Please consult your dedicated account manager if applicable.\n\n2. Glossary of Terms\n\nTerm\nDefinition\nFixed Plan\nA subscription with a defined duration (e.g., Monthly, Quarterly, Yearly) and price.\nConsumption-based Billing\nPay-as-you-go model where charges are accrued hourly based on usage.\nSpot Instances\nDiscounted compute resources that are billed hourly with variable pricing.\nWallet\nPrepaid account balance used to deduct charges for prepaid users.\nCredits\nPromotional balance given on signup, used before wallet funds.\nRenewal\nThe process of extending a subscription or deducting charges at the end of a billing cycle.\nDowngrade\nMoving from a higher-cost or longer-term plan to a cheaper or shorter one [allowed only for consumption based plans]\n\n3. Billing Models by Resource Type\n\n3.1 Compute Instances\n\nBilling Options:Fixed Plan: Monthly, Quarterly, Half-Yearly, Yearly.Consumption-based Plan: Hourly usage-based billing.\nFixed Plan: Monthly, Quarterly, Half-Yearly, Yearly.\nConsumption-based Plan: Hourly usage-based billing.\nSpot Instances:Always consumption-based (default plan: hourly).Pricing is dynamic and may change based on supply-demand conditions.Users must monitor real-time spot pricing.\nAlways consumption-based (default plan: hourly).\nPricing is dynamic and may change based on supply-demand conditions.\nUsers must monitor real-time spot pricing.\n\n3.2 Storage (Volumes)\n\nBilling Options:Fixed (Subscription-based).Usage-Based (Hourly Subscription).\nFixed (Subscription-based).\nUsage-Based (Hourly Subscription).\n\n3.3 Managed Services\n\nIncludes: Kubernetes (K8s), DBaaS (Databases), DRaaS (Disaster Recovery), Networking, Load Balancers, Routers, Floating IPs, and Public IPs.\nBilling Model:Primarily, usage-based billing is implemented.\nPrimarily, usage-based billing is implemented.\n\n4. Subscription Models\n\n4.1 Prepaid Billing\n\nWho it's for: Users who want strict control over costs.\nHow it works:Usage charges are deducted from the wallet hourly.If the total wallet balance (including credits) falls below the allowed limit, an alert is sent, and services are automatically suspended.No usage is allowed beyond the available balance.Free credits are consumed before the wallet balance.All charges are applied before resource usage.\nUsage charges are deducted from the wallet hourly.\nIf the total wallet balance (including credits) falls below the allowed limit, an alert is sent, and services are automatically suspended.\nNo usage is allowed beyond the available balance.\nFree credits are consumed before the wallet balance.\nAll charges are applied before resource usage.\nFree Credits:These are automatically added after the user places their first project order following signup.Valid for 7 days from account creation.\nThese are automatically added after the user places their first project order following signup.\nValid for 7 days from account creation.\n\n4.2 Postpaid Billing\n\nWho it's for: Users who prefer consolidated monthly invoicing.\nHow it works:Resource usage is tracked hourly and billed on a monthly basis.Invoices are generated on the 1st of every month (UTC) and are made available to clients by the 9th of the same month.Payment is due immediately upon invoice generation.\nResource usage is tracked hourly and billed on a monthly basis.\nInvoices are generated on the 1st of every month (UTC) and are made available to clients by the 9th of the same month.\nPayment is due immediately upon invoice generation.\n\n5. Resource-Level Subscription Behaviour\n\nEach resource has its own subscription.\nSubscriptions are created when the resource is provisioned.\nFixed plans renew automatically unless disabled.\nPrepaid balance and credits are used across subscriptions.\nAlerts are triggered if the total balance (wallet + free credits) falls below the credit limit.\nFixed-plan subscriptions are reusable when the payment is made upfront, and the associated resource is deleted before the end of the billing cycle.If a resource is deleted mid-cycle, the corresponding subscription is marked as Inactive and becomes available for reuse.Resources such as virtual machines or storage volumes can be provisioned with the same configuration by reusing the Inactive subscription.\nIf a resource is deleted mid-cycle, the corresponding subscription is marked as Inactive and becomes available for reuse.\nResources such as virtual machines or storage volumes can be provisioned with the same configuration by reusing the Inactive subscription.\n\nTrial Period and Resource Deletion\n\nTrial Period Definition A trial period allows users to provision and evaluate platform resources at no cost for a limited duration, starting after the user’s KYC verification is completed.\nResource Behavior After Trial Expiry Upon completion of the trial period, all resources provisioned under the trial will be automatically stopped. These resources will remain stopped for a limited grace period, after which they will be permanently deleted if no action is taken. Before permanent deletion, users will receive notifications prompting them to renew the services by upgrading to a paid plan and completing the applicable payment.\nData Retention and Backup Policy No data, snapshots, or backups associated with trial resources will be retained after deletion. Users are solely responsible for migrating or backing up any required data before the trial period expires.\nUser Notifications Users will receive advance notifications via email and/or the platform dashboard during the final phase of the trial period to support timely planning and resource transition.\n\n6. Billing Frequencies\n\nBilling Type\nPrepaid\nPostpaid\nHourly\nCharges deducted hourly from wallet\nUsage tracked hourly, billed monthly\nFixed Plans (Monthly, Quarterly, etc.)\nCharge at start of cycle\nInvoice generated on the 1st of the following month\n\n7. Billing Calculations\n\nPro-rated calculations are only applicable to the ‘Monthly’ fixed plan.\nYou can obtain an estimate for your resource(s) by visiting: Estimate | AceCloud\n\n1. Postpaid Billing\n\nIn postpaid mode, the user is billed monthly in arrears — that is, they use the service first and are billed on the 1st of the next month (UTC).\nMonthly Plan\nIf a Monthly Fixed Plan is created on the 16th day of the month:\nThe invoice on the 1st of the next month will only include charges for the 15 days of usage.\nStarting the next full month, the entire monthly subscription fee will apply.\nExample:\nPlan: Monthly – ₹600\nCreated: September 16\nSeptember Invoice (generated on Oct 1): ₹600 ÷ 30 × 15 = ₹300\nOctober Invoice (generated Nov 1): ₹600 (full month)\nYearly Plan\nIf a Yearly Fixed Plan is created on the 16th day of the month:\nThe invoice on the 1st of the next month will include charges for the next 1 year of usage, i.e., till the 15th of next year.\nStarting from the next year, the entire yearly subscription will be renewed unless you opt out.\nExample:\nPlan: Yearly – ₹6000\nCreated: September 16\nSeptember Invoice (generated on Oct 1): ₹6000 (full amount)\n\n2. Prepaid Billing\n\nIn prepaid mode, the user pays upfront at the time of subscription creation or upgrade. Pro-rated calculations are applied immediately, and the wallet is charged accordingly.\nMonthly Plan\nIf created on the 16th day of the month:\nOnly the pro-rated amount for the remaining 15 days is charged at the time of subscription.\nFrom the 1st of the next month, the full monthly fee is charged in advance.\nExample:\nPlan: Monthly – ₹600\nCreated: September 16\nWallet charged [September 16] : ₹600 ÷ 30 × 15 = ₹300\nWallet charged [October 1]: ₹600 is charged for October usage\nYearly Plan\nIf created on the 16th day of the month:\nComplete yearly amount is charged at the time of subscription.\nExample:\nPlan: Monthly – ₹6000\nCreated: September 16\nWallet charged [September 16]: ₹6000\n\n3. Upgrade Path With Pro-Rating (Prepaid or Postpaid)\n\nWhen upgrading from a shorter plan to a longer one (e.g., Monthly → Quarterly):\nThe current subscription is marked expired\nThe unused value from the current plan is credited to the new plan\nThe new plan starts immediately, and the only difference is billed/charged\nExample:\nCurrent: Monthly Plan – ₹600, used for 15 days\nUpgrade: Quarterly Plan – ₹1500\nUnused value: ₹300\nFinal charge: ₹1500 – ₹300 = ₹1200 (billed on next invoice for postpaid, or immediately deducted for prepaid)\n\n8. Upgrades and Downgrades\n\n8.1 Allowed Paths\n\nFrom\nTo\nNotes\nMonthly\nQuarterly / Half-Yearly / Yearly\nPlan duration upgrade\nSmall VM\nLarge VM\nFlavor/size upgrade\nConsumption Based\nConsumption Based (higher/lower spec)\nNew config with usage-based billing\nFixed Plan\nHigher Fixed Plan\nLong-term commitment upgrade\nLarge VM\nSmall VM\nAllowed only in case of Hourly or Spot pricing\n\n8.2 Disallowed Actions\n\nDowngrading (e.g., Yearly → Quarterly/Monthly/Hourly OR Quarterly → Monthly/Hourly)\nReducing VM/Volume flavor or size\nUpgrading hourly plans directly (create new subscription)\n\n8.3 Upgrade Process\n\nExisting subscription is marked as expired\nNew subscription begins immediately\nEnd date of old plan set to the current time\nRemaining value is credited to the new plan\nAll upgrades are seamless (avoid deleting and recreating resources)\n\n9. Invoicing and Payments\n\n9.1 Invoice Generation\n\nPostpaid: Invoice on 1st of each month (UTC)\nPrepaid: Charges are deducted per usage or at subscription start\n\n9.2 Grouping\n\nInvoices are grouped per project per region\nEach invoice contains a detailed breakdown of resources\n\n9.3 Payment Methods Accepted\n\nCredit/Debit Cards\nRazor-pay [India]\nStripe [US]\n\n9.4 Currency and Tax Handling\n\nSupported currencies: INR, USD\nBilling currency selected during signup\nPrices are exclusive of taxes\nTaxes (GST/VAT) are added to the invoice based on the billing addressIf the billing address is in the same state as the service provider, an 18% GST is applied.If the billing address is in a different state, 9% CGST and 9% SGST are applied.\nIf the billing address is in the same state as the service provider, an 18% GST is applied.\nIf the billing address is in a different state, 9% CGST and 9% SGST are applied.\n\n9.5 Invoice Disputes\n\nAny invoice-related disputes can be resolved by creating a support ticket through our portal.\n\n10. Refund Policy\n\nAll payments are non-refundable.\n\n10.1 No Refund Scenarios\n\nFixed plans once the cycle has started\nDeletion of prepaid resources mid-cycle\nUnused services within an active plan\nUsers are encouraged to monitor their usage and budget via the dashboard.\n\n11. Best Practices for Users\n\n11.1 Operational Rules\n\nAll times and renewals follow UTC\nFixed plans auto-renew unless canceled or the resources associated with the plan are deleted\nInstance shutoff occurs immediately once the prepaid balance is exhausted\nAn alert is sent when nearing credit exhaustion\nAvoid deleting and recreating resources to reset billing (creates multiple invoices)\n\n11.2 Recommended Guidelines\n\nUse Prepaid for test/staging workloads or strict budget control\nUse Postpaid for production workloads needing consolidated billing\nUse Fixed plans for long-running, stable workloads to save cost\nMonitor spot instance prices before deploying\nUpgrade plans instead of starting new ones to ensure continuity\nEnable spending alerts via the dashboard\n\n12. Sample Billing Scenarios\n\nScenario 1: Postpaid Hourly Usage\n\nResource: VM Instance (S.8)\nCreated: June 10, 2025, 10:00 UTC\nRate: ₹3/hour\nBilling:Usage tracked from June 10 to June 30Invoice generated on July 1: ₹3 * hours usedServices continue unless terminated\nUsage tracked from June 10 to June 30\nInvoice generated on July 1: ₹3 * hours used\nServices continue unless terminated\n\nScenario 2: Prepaid Hourly Usage\n\nWallet balance: ₹500 + ₹2000 in free-credits\nResource consumes ₹10/hour\nUsage continues until balance + credits = 0\nServices shut off automatically when exhausted\n\nScenario 3: Fixed Plan Upgrade\n\nOriginal Plan: Monthly (₹600), started Sept 1\nUpgrade to Yearly Plan on Sept 15 (₹6000)\nRemaining balance: ₹300 credited\nNew charge: ₹6000 - ₹300 = ₹5700\nNew plan is active immediately\n\nScenario 4: Spot Instance Price Change\n\nInitial rate: ₹2/hour\nSpot price surges to ₹3/hour\nUser billed at the new rate from the price change timestamp\nTotal invoice reflects dynamic pricing\n\nScenario 5: Downgrade Attempt\n\nUser tries to downgrade from Yearly to Monthly\nAction blocked with message: “Downgrade not supported. Please contact support for options.”\n\n13. Frequently Asked Questions (FAQ)\n\nQ1: What happens if I run out of prepaid balance? A: Your services will be suspended immediately. You will receive an alert beforehand.\nQ2: Can I change my billing model from Prepaid to Postpaid? A: Not directly. You need to contact support or create a new account under the desired model.\nQ3: If my wallet runs out or if I cancel, do I lose my data immediately? A: If your wallet balance runs out, your resources will be removed after a few days.\nQ4: Will I get a refund if I delete a prepaid resource early? A: No. Unused time on fixed plans is non-refundable. The subscription can be reused if needed\nQ5: How do I know when my free credits expire? A: Credits are valid for 7 days from signup. Alerts are sent before the expiry date. You can also check your dashboard for the remaining credit and expiry date.\nQ6: When will I be billed? A: Prepaid: Instantly, at the time of resource creation.\nPostpaid: Monthly, based on actual usage.\nQ7: Can I downgrade my plan? A: Yes, downgrades are allowed for hourly/spot instance (usage-based) subscriptions.\nQ8. What happens to my resources when the trial period ends? A: When the trial period expires, all resources provisioned under the trial are automatically stopped. This includes compute instances, storage volumes, and any associated data.\nQ9. Can I recover my data or resources after the trial ends? A: Yes, trial resources can be recovered during a limited grace period by upgrading to a paid plan and completing the applicable payment. Once the grace period ends and the resources are permanently deleted, recovery is no longer possible. Users are advised to take timely action to avoid data loss.\nQ10. How can I continue using resources after the trial period? A: To continue using resources without interruption, users must upgrade to a paid plan before the trial period expires. Advance notifications are provided to help users plan upgrades or data migration.",
+  "sections": [
+    {
+      "heading": "Billing & Subscription Policy",
+      "level": 3,
+      "content": "This document explains the pricing policy, billing behavior, subscription structure, and best practices to help users understand how billing works across different types of cloud resources. It is intended for all standard users of the platform."
+    },
+    {
+      "heading": "1. Scope and Applicability",
+      "level": 3,
+      "content": "This billing and subscription policy applies to:\nAll customers use compute, storage, managed services, and networking resources.\nBoth prepaid and postpaid billing models.\nAll supported currencies (INR, USD).\nEnterprise accounts or custom contractual terms may differ. Please consult your dedicated account manager if applicable."
+    },
+    {
+      "heading": "2. Glossary of Terms",
+      "level": 3,
+      "content": "Term\nDefinition\nFixed Plan\nA subscription with a defined duration (e.g., Monthly, Quarterly, Yearly) and price.\nConsumption-based Billing\nPay-as-you-go model where charges are accrued hourly based on usage.\nSpot Instances\nDiscounted compute resources that are billed hourly with variable pricing.\nWallet\nPrepaid account balance used to deduct charges for prepaid users.\nCredits\nPromotional balance given on signup, used before wallet funds.\nRenewal\nThe process of extending a subscription or deducting charges at the end of a billing cycle.\nDowngrade\nMoving from a higher-cost or longer-term plan to a cheaper or shorter one [allowed only for consumption based plans]"
+    },
+    {
+      "heading": "3. Billing Models by Resource Type",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "3.1 Compute Instances",
+      "level": 4,
+      "content": "Billing Options:Fixed Plan: Monthly, Quarterly, Half-Yearly, Yearly.Consumption-based Plan: Hourly usage-based billing.\nFixed Plan: Monthly, Quarterly, Half-Yearly, Yearly.\nConsumption-based Plan: Hourly usage-based billing.\nSpot Instances:Always consumption-based (default plan: hourly).Pricing is dynamic and may change based on supply-demand conditions.Users must monitor real-time spot pricing.\nAlways consumption-based (default plan: hourly).\nPricing is dynamic and may change based on supply-demand conditions.\nUsers must monitor real-time spot pricing."
+    },
+    {
+      "heading": "3.2 Storage (Volumes)",
+      "level": 4,
+      "content": "Billing Options:Fixed (Subscription-based).Usage-Based (Hourly Subscription).\nFixed (Subscription-based).\nUsage-Based (Hourly Subscription)."
+    },
+    {
+      "heading": "3.3 Managed Services",
+      "level": 4,
+      "content": "Includes: Kubernetes (K8s), DBaaS (Databases), DRaaS (Disaster Recovery), Networking, Load Balancers, Routers, Floating IPs, and Public IPs.\nBilling Model:Primarily, usage-based billing is implemented.\nPrimarily, usage-based billing is implemented."
+    },
+    {
+      "heading": "4. Subscription Models",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "4.1 Prepaid Billing",
+      "level": 4,
+      "content": "Who it's for: Users who want strict control over costs.\nHow it works:Usage charges are deducted from the wallet hourly.If the total wallet balance (including credits) falls below the allowed limit, an alert is sent, and services are automatically suspended.No usage is allowed beyond the available balance.Free credits are consumed before the wallet balance.All charges are applied before resource usage.\nUsage charges are deducted from the wallet hourly.\nIf the total wallet balance (including credits) falls below the allowed limit, an alert is sent, and services are automatically suspended.\nNo usage is allowed beyond the available balance.\nFree credits are consumed before the wallet balance.\nAll charges are applied before resource usage.\nFree Credits:These are automatically added after the user places their first project order following signup.Valid for 7 days from account creation.\nThese are automatically added after the user places their first project order following signup.\nValid for 7 days from account creation."
+    },
+    {
+      "heading": "4.2 Postpaid Billing",
+      "level": 4,
+      "content": "Who it's for: Users who prefer consolidated monthly invoicing.\nHow it works:Resource usage is tracked hourly and billed on a monthly basis.Invoices are generated on the 1st of every month (UTC) and are made available to clients by the 9th of the same month.Payment is due immediately upon invoice generation.\nResource usage is tracked hourly and billed on a monthly basis.\nInvoices are generated on the 1st of every month (UTC) and are made available to clients by the 9th of the same month.\nPayment is due immediately upon invoice generation."
+    },
+    {
+      "heading": "5. Resource-Level Subscription Behaviour",
+      "level": 3,
+      "content": "Each resource has its own subscription.\nSubscriptions are created when the resource is provisioned.\nFixed plans renew automatically unless disabled.\nPrepaid balance and credits are used across subscriptions.\nAlerts are triggered if the total balance (wallet + free credits) falls below the credit limit.\nFixed-plan subscriptions are reusable when the payment is made upfront, and the associated resource is deleted before the end of the billing cycle.If a resource is deleted mid-cycle, the corresponding subscription is marked as Inactive and becomes available for reuse.Resources such as virtual machines or storage volumes can be provisioned with the same configuration by reusing the Inactive subscription.\nIf a resource is deleted mid-cycle, the corresponding subscription is marked as Inactive and becomes available for reuse.\nResources such as virtual machines or storage volumes can be provisioned with the same configuration by reusing the Inactive subscription."
+    },
+    {
+      "heading": "Trial Period and Resource Deletion",
+      "level": 4,
+      "content": "Trial Period Definition A trial period allows users to provision and evaluate platform resources at no cost for a limited duration, starting after the user’s KYC verification is completed.\nResource Behavior After Trial Expiry Upon completion of the trial period, all resources provisioned under the trial will be automatically stopped. These resources will remain stopped for a limited grace period, after which they will be permanently deleted if no action is taken. Before permanent deletion, users will receive notifications prompting them to renew the services by upgrading to a paid plan and completing the applicable payment.\nData Retention and Backup Policy No data, snapshots, or backups associated with trial resources will be retained after deletion. Users are solely responsible for migrating or backing up any required data before the trial period expires.\nUser Notifications Users will receive advance notifications via email and/or the platform dashboard during the final phase of the trial period to support timely planning and resource transition."
+    },
+    {
+      "heading": "6. Billing Frequencies",
+      "level": 3,
+      "content": "Billing Type\nPrepaid\nPostpaid\nHourly\nCharges deducted hourly from wallet\nUsage tracked hourly, billed monthly\nFixed Plans (Monthly, Quarterly, etc.)\nCharge at start of cycle\nInvoice generated on the 1st of the following month"
+    },
+    {
+      "heading": "7. Billing Calculations",
+      "level": 3,
+      "content": "Pro-rated calculations are only applicable to the ‘Monthly’ fixed plan.\nYou can obtain an estimate for your resource(s) by visiting: Estimate | AceCloud"
+    },
+    {
+      "heading": "1. Postpaid Billing",
+      "level": 4,
+      "content": "In postpaid mode, the user is billed monthly in arrears — that is, they use the service first and are billed on the 1st of the next month (UTC).\nMonthly Plan\nIf a Monthly Fixed Plan is created on the 16th day of the month:\nThe invoice on the 1st of the next month will only include charges for the 15 days of usage.\nStarting the next full month, the entire monthly subscription fee will apply.\nExample:\nPlan: Monthly – ₹600\nCreated: September 16\nSeptember Invoice (generated on Oct 1): ₹600 ÷ 30 × 15 = ₹300\nOctober Invoice (generated Nov 1): ₹600 (full month)\nYearly Plan\nIf a Yearly Fixed Plan is created on the 16th day of the month:\nThe invoice on the 1st of the next month will include charges for the next 1 year of usage, i.e., till the 15th of next year.\nStarting from the next year, the entire yearly subscription will be renewed unless you opt out.\nExample:\nPlan: Yearly – ₹6000\nCreated: September 16\nSeptember Invoice (generated on Oct 1): ₹6000 (full amount)"
+    },
+    {
+      "heading": "2. Prepaid Billing",
+      "level": 4,
+      "content": "In prepaid mode, the user pays upfront at the time of subscription creation or upgrade. Pro-rated calculations are applied immediately, and the wallet is charged accordingly.\nMonthly Plan\nIf created on the 16th day of the month:\nOnly the pro-rated amount for the remaining 15 days is charged at the time of subscription.\nFrom the 1st of the next month, the full monthly fee is charged in advance.\nExample:\nPlan: Monthly – ₹600\nCreated: September 16\nWallet charged [September 16] : ₹600 ÷ 30 × 15 = ₹300\nWallet charged [October 1]: ₹600 is charged for October usage\nYearly Plan\nIf created on the 16th day of the month:\nComplete yearly amount is charged at the time of subscription.\nExample:\nPlan: Monthly – ₹6000\nCreated: September 16\nWallet charged [September 16]: ₹6000"
+    },
+    {
+      "heading": "3. Upgrade Path With Pro-Rating (Prepaid or Postpaid)",
+      "level": 4,
+      "content": "When upgrading from a shorter plan to a longer one (e.g., Monthly → Quarterly):\nThe current subscription is marked expired\nThe unused value from the current plan is credited to the new plan\nThe new plan starts immediately, and the only difference is billed/charged\nExample:\nCurrent: Monthly Plan – ₹600, used for 15 days\nUpgrade: Quarterly Plan – ₹1500\nUnused value: ₹300\nFinal charge: ₹1500 – ₹300 = ₹1200 (billed on next invoice for postpaid, or immediately deducted for prepaid)"
+    },
+    {
+      "heading": "8. Upgrades and Downgrades",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "8.1 Allowed Paths",
+      "level": 4,
+      "content": "From\nTo\nNotes\nMonthly\nQuarterly / Half-Yearly / Yearly\nPlan duration upgrade\nSmall VM\nLarge VM\nFlavor/size upgrade\nConsumption Based\nConsumption Based (higher/lower spec)\nNew config with usage-based billing\nFixed Plan\nHigher Fixed Plan\nLong-term commitment upgrade\nLarge VM\nSmall VM\nAllowed only in case of Hourly or Spot pricing"
+    },
+    {
+      "heading": "8.2 Disallowed Actions",
+      "level": 4,
+      "content": "Downgrading (e.g., Yearly → Quarterly/Monthly/Hourly OR Quarterly → Monthly/Hourly)\nReducing VM/Volume flavor or size\nUpgrading hourly plans directly (create new subscription)"
+    },
+    {
+      "heading": "8.3 Upgrade Process",
+      "level": 4,
+      "content": "Existing subscription is marked as expired\nNew subscription begins immediately\nEnd date of old plan set to the current time\nRemaining value is credited to the new plan\nAll upgrades are seamless (avoid deleting and recreating resources)"
+    },
+    {
+      "heading": "9. Invoicing and Payments",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "9.1 Invoice Generation",
+      "level": 4,
+      "content": "Postpaid: Invoice on 1st of each month (UTC)\nPrepaid: Charges are deducted per usage or at subscription start"
+    },
+    {
+      "heading": "9.2 Grouping",
+      "level": 4,
+      "content": "Invoices are grouped per project per region\nEach invoice contains a detailed breakdown of resources"
+    },
+    {
+      "heading": "9.3 Payment Methods Accepted",
+      "level": 4,
+      "content": "Credit/Debit Cards\nRazor-pay [India]\nStripe [US]"
+    },
+    {
+      "heading": "9.4 Currency and Tax Handling",
+      "level": 4,
+      "content": "Supported currencies: INR, USD\nBilling currency selected during signup\nPrices are exclusive of taxes\nTaxes (GST/VAT) are added to the invoice based on the billing addressIf the billing address is in the same state as the service provider, an 18% GST is applied.If the billing address is in a different state, 9% CGST and 9% SGST are applied.\nIf the billing address is in the same state as the service provider, an 18% GST is applied.\nIf the billing address is in a different state, 9% CGST and 9% SGST are applied."
+    },
+    {
+      "heading": "9.5 Invoice Disputes",
+      "level": 4,
+      "content": "Any invoice-related disputes can be resolved by creating a support ticket through our portal."
+    },
+    {
+      "heading": "10. Refund Policy",
+      "level": 3,
+      "content": "All payments are non-refundable."
+    },
+    {
+      "heading": "10.1 No Refund Scenarios",
+      "level": 4,
+      "content": "Fixed plans once the cycle has started\nDeletion of prepaid resources mid-cycle\nUnused services within an active plan\nUsers are encouraged to monitor their usage and budget via the dashboard."
+    },
+    {
+      "heading": "11. Best Practices for Users",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "11.1 Operational Rules",
+      "level": 4,
+      "content": "All times and renewals follow UTC\nFixed plans auto-renew unless canceled or the resources associated with the plan are deleted\nInstance shutoff occurs immediately once the prepaid balance is exhausted\nAn alert is sent when nearing credit exhaustion\nAvoid deleting and recreating resources to reset billing (creates multiple invoices)"
+    },
+    {
+      "heading": "11.2 Recommended Guidelines",
+      "level": 4,
+      "content": "Use Prepaid for test/staging workloads or strict budget control\nUse Postpaid for production workloads needing consolidated billing\nUse Fixed plans for long-running, stable workloads to save cost\nMonitor spot instance prices before deploying\nUpgrade plans instead of starting new ones to ensure continuity\nEnable spending alerts via the dashboard"
+    },
+    {
+      "heading": "12. Sample Billing Scenarios",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Scenario 1: Postpaid Hourly Usage",
+      "level": 4,
+      "content": "Resource: VM Instance (S.8)\nCreated: June 10, 2025, 10:00 UTC\nRate: ₹3/hour\nBilling:Usage tracked from June 10 to June 30Invoice generated on July 1: ₹3 * hours usedServices continue unless terminated\nUsage tracked from June 10 to June 30\nInvoice generated on July 1: ₹3 * hours used\nServices continue unless terminated"
+    },
+    {
+      "heading": "Scenario 2: Prepaid Hourly Usage",
+      "level": 4,
+      "content": "Wallet balance: ₹500 + ₹2000 in free-credits\nResource consumes ₹10/hour\nUsage continues until balance + credits = 0\nServices shut off automatically when exhausted"
+    },
+    {
+      "heading": "Scenario 3: Fixed Plan Upgrade",
+      "level": 4,
+      "content": "Original Plan: Monthly (₹600), started Sept 1\nUpgrade to Yearly Plan on Sept 15 (₹6000)\nRemaining balance: ₹300 credited\nNew charge: ₹6000 - ₹300 = ₹5700\nNew plan is active immediately"
+    },
+    {
+      "heading": "Scenario 4: Spot Instance Price Change",
+      "level": 4,
+      "content": "Initial rate: ₹2/hour\nSpot price surges to ₹3/hour\nUser billed at the new rate from the price change timestamp\nTotal invoice reflects dynamic pricing"
+    },
+    {
+      "heading": "Scenario 5: Downgrade Attempt",
+      "level": 4,
+      "content": "User tries to downgrade from Yearly to Monthly\nAction blocked with message: “Downgrade not supported. Please contact support for options.”"
+    },
+    {
+      "heading": "13. Frequently Asked Questions (FAQ)",
+      "level": 3,
+      "content": "Q1: What happens if I run out of prepaid balance? A: Your services will be suspended immediately. You will receive an alert beforehand.\nQ2: Can I change my billing model from Prepaid to Postpaid? A: Not directly. You need to contact support or create a new account under the desired model.\nQ3: If my wallet runs out or if I cancel, do I lose my data immediately? A: If your wallet balance runs out, your resources will be removed after a few days.\nQ4: Will I get a refund if I delete a prepaid resource early? A: No. Unused time on fixed plans is non-refundable. The subscription can be reused if needed\nQ5: How do I know when my free credits expire? A: Credits are valid for 7 days from signup. Alerts are sent before the expiry date. You can also check your dashboard for the remaining credit and expiry date.\nQ6: When will I be billed? A: Prepaid: Instantly, at the time of resource creation.\nPostpaid: Monthly, based on actual usage.\nQ7: Can I downgrade my plan? A: Yes, downgrades are allowed for hourly/spot instance (usage-based) subscriptions.\nQ8. What happens to my resources when the trial period ends? A: When the trial period expires, all resources provisioned under the trial are automatically stopped. This includes compute instances, storage volumes, and any associated data.\nQ9. Can I recover my data or resources after the trial ends? A: Yes, trial resources can be recovered during a limited grace period by upgrading to a paid plan and completing the applicable payment. Once the grace period ends and the resources are permanently deleted, recovery is no longer possible. Users are advised to take timely action to avoid data loss.\nQ10. How can I continue using resources after the trial period? A: To continue using resources without interruption, users must upgrade to a paid plan before the trial period expires. Advance notifications are provided to help users plan upgrades or data migration."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/billing/pricing-policies-and-best-practices",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-billing-summary",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-check-your-consumption-in-the-acecloud-portal"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-perl-on-ubuntu-on-22.04",
+  "title": "How to install Perl on Ubuntu on 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-perl-on-ubuntu-on-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-perl-on-ubuntu-on-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPerl is a programming language used to develop various algorithms. Also, it is utilised for a variety of jobs including GUI and Web creation and management. The Perl database integration interface, which supports external databases like PostgreSQL, MySql, and Oracle, is one of Perl's unique features.\nThis tutorial will show you how to install Perl on Ubuntu.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Color: Input\nGreen Color: Output\n\nCommon prompts\n\nWhen using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Perl\nExecute the Perl installation command as:\nStep 4: Check Perl version\nTo check the version of Perl installed, run the command below:\n\nConclusion\n\nPerl is a language that is used extensively for string analysis as well as for text processing. We covered how to install Perl on Ubuntu in the above article.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Perl is a programming language used to develop various algorithms. Also, it is utilised for a variety of jobs including GUI and Web creation and management. The Perl database integration interface, which supports external databases like PostgreSQL, MySql, and Oracle, is one of Perl's unique features.\nThis tutorial will show you how to install Perl on Ubuntu."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Color: Input\nGreen Color: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "When using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Perl\nExecute the Perl installation command as:\nStep 4: Check Perl version\nTo check the version of Perl installed, run the command below:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Perl is a language that is used extensively for string analysis as well as for text processing. We covered how to install Perl on Ubuntu in the above article."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-perl-on-ubuntu-on-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-opencv-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pacman-on-ubuntu-20.04"
+  ]
+}

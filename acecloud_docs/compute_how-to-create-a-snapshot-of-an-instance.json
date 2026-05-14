@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-a-snapshot-of-an-instance",
+  "title": "How to create a snapshot of an Instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-create-a-snapshot-of-an-instance",
+  "topic_path": [
+    "compute",
+    "how-to-create-a-snapshot-of-an-instance"
+  ],
+  "category": "compute",
+  "content": "A snapshot is an image that preserves the disk state of a running instance. To configure a backup of the VM, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Select the Instance from the list, click the drop-down, and then choose Create Snapshot.\nStep 4: Enter the Snapshot Name and hit Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "A snapshot is an image that preserves the disk state of a running instance. To configure a backup of the VM, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Select the Instance from the list, click the drop-down, and then choose Create Snapshot.\nStep 4: Enter the Snapshot Name and hit Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/what-is-the-difference-between-pausing-and-suspending-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-manage-an-autoscaling-template"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-composer-on-ubuntu-22.04",
+  "title": "How to install Composer on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-composer-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-composer-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nComposer is a tool frequently used for managing dependencies in PHP. Its main purpose is to simplify the installation and updating process of project dependencies. Composer identifies the packages that a project relies on and installs them, utilizing the versions that are compatible with the project's specifications. It is also a popular choice for creating new projects based on well-known PHP frameworks.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Configuring PHP and other dependencies\nUpdate the package index:\nProceed with installing the necessary prerequisites, such as php-cli:\nStep 2: Installing Composer\nEnsure that you are in the home directory and then use curl to obtain the Composer installer:\nUse the 'curl' command to retrieve the latest signature and save it in a shell variable:\nConfirm the acquired value by executing the following command:\nEnsure that the installation script is secure by running the PHP code provided on the Composer download page.\nTo set up Composer globally, execute the command below. This will fetch and install Composer as a command that can be accessed from anywhere in the system, and it will be called \"composer\", located in the /usr/local/bin directory.\nVerify your installation:\n\nConclusion\n\nThis confirms that Composer has been installed on your system successfully and is accessible throughout the system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Composer is a tool frequently used for managing dependencies in PHP. Its main purpose is to simplify the installation and updating process of project dependencies. Composer identifies the packages that a project relies on and installs them, utilizing the versions that are compatible with the project's specifications. It is also a popular choice for creating new projects based on well-known PHP frameworks."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Configuring PHP and other dependencies\nUpdate the package index:\nProceed with installing the necessary prerequisites, such as php-cli:\nStep 2: Installing Composer\nEnsure that you are in the home directory and then use curl to obtain the Composer installer:\nUse the 'curl' command to retrieve the latest signature and save it in a shell variable:\nConfirm the acquired value by executing the following command:\nEnsure that the installation script is secure by running the PHP code provided on the Composer download page.\nTo set up Composer globally, execute the command below. This will fetch and install Composer as a command that can be accessed from anywhere in the system, and it will be called \"composer\", located in the /usr/local/bin directory.\nVerify your installation:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This confirms that Composer has been installed on your system successfully and is accessible throughout the system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-composer-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-code-blocks-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-curl-on-ubuntu-20.04"
+  ]
+}

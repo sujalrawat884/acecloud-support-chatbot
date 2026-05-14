@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-anaconda-on-ubuntu-20.04",
+  "title": "How to install Anaconda on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-anaconda-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-anaconda-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIn the field of machine learning and artificial intelligence, Anaconda is commonly used as a package manager, it is designed to provide python based scientific libraries and dependencies.\nLearn step-by-step instructions on how to install Anaconda on Ubuntu 20.04. Easy guide for beginners with pictures and explanations.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nWorking knowledge of the Linux command line.\n\nGet Started\n\nWe will install the latest version on Anaconda, verify the installer's integrity, and run the bash script to install it on Ubuntu 20.04.\nFollow the steps below to install Anaconda on Ubuntu 20.04.\n1. Updating the Package Manager\nUse the following command to update the local package manager:\n2. Installing Curl\nUse the following command to install curl if it isn't already installed on your system as we will use curl to download the installer in the next step:\n3. Downloading Anaconda\nAt the time of writing this tutorial the latest version of Anaconda is 2022.10. Visit the official Anaconda page to get the latest version. Get the URL and utilize it to download the latest version.\nIn your terminal, navigate to /tmp directory.\nDownload the installer and output it to a file named anaconda.sh for quick access.\n4. Verifying the Integrity of the Download Using Checksum\nA security tool called checksum is used to confirm the legitimacy of the installer.\nUse the following command to confirm the integrity of the download :\nA series of numbers is displayed in the output, cross-reference them against the hash (or checksum) available in the official Anaconda documentation.\n5. Running the Installation Script\nUse the following command to run the Anaconda installation script :\nPress 'ENTER' and review the displayed license agreement.\nEnter 'yes' to agree to the license terms.\nYou will be prompted to select the location of installation, press 'ENTER' to use the default location or specify a different location of your choice.\nAfter the installation is finished the following output will be displayed, type 'yes' and press 'ENTER' to initialize Anaconda3.\nAnaconda3 has been successfully installed.\n6. Activating and Testing the Installation\nUse the following command to activate the installation:\nUse the following command to test the installation:\n\nConclusion\n\nThis tutorial helped you to install Anaconda on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "In the field of machine learning and artificial intelligence, Anaconda is commonly used as a package manager, it is designed to provide python based scientific libraries and dependencies.\nLearn step-by-step instructions on how to install Anaconda on Ubuntu 20.04. Easy guide for beginners with pictures and explanations."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nWorking knowledge of the Linux command line."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "We will install the latest version on Anaconda, verify the installer's integrity, and run the bash script to install it on Ubuntu 20.04.\nFollow the steps below to install Anaconda on Ubuntu 20.04.\n1. Updating the Package Manager\nUse the following command to update the local package manager:\n2. Installing Curl\nUse the following command to install curl if it isn't already installed on your system as we will use curl to download the installer in the next step:\n3. Downloading Anaconda\nAt the time of writing this tutorial the latest version of Anaconda is 2022.10. Visit the official Anaconda page to get the latest version. Get the URL and utilize it to download the latest version.\nIn your terminal, navigate to /tmp directory.\nDownload the installer and output it to a file named anaconda.sh for quick access.\n4. Verifying the Integrity of the Download Using Checksum\nA security tool called checksum is used to confirm the legitimacy of the installer.\nUse the following command to confirm the integrity of the download :\nA series of numbers is displayed in the output, cross-reference them against the hash (or checksum) available in the official Anaconda documentation.\n5. Running the Installation Script\nUse the following command to run the Anaconda installation script :\nPress 'ENTER' and review the displayed license agreement.\nEnter 'yes' to agree to the license terms.\nYou will be prompted to select the location of installation, press 'ENTER' to use the default location or specify a different location of your choice.\nAfter the installation is finished the following output will be displayed, type 'yes' and press 'ENTER' to initialize Anaconda3.\nAnaconda3 has been successfully installed.\n6. Activating and Testing the Installation\nUse the following command to activate the installation:\nUse the following command to test the installation:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial helped you to install Anaconda on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-anaconda-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-aide-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-docker-on-ubuntu-20.04"
+  ]
+}

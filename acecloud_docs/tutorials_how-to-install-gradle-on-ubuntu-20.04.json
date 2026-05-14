@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-ubuntu-20.04",
+  "title": "How to install Gradle on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-gradle-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-gradle-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nGradle is a build automation tool used primarily for building Java projects, but it can also be used for other languages such as C++, Python, and Kotlin.\nIt is designed to be highly flexible and customizable, allowing developers to define their build process in a declarative manner using a Groovy-based domain-specific language (DSL) or the Kotlin language.\nThis tutorial demonstrates how to set up Gradle on Ubuntu 20.04.\n\nPrerequisites\n\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI\n\nGet Started\n\nStep 1: Update the package index and upgrade the system:\nWhen prompted to continue, enter 'y'.\nStep 2: Install the Java Development Kit (JDK) using the following command:\nWhen prompted to continue, enter 'y'.\nStep 3: Verify that the JDK has been installed by running the following command:\nStep 4: Download the latest Gradle distribution from the official website using the following command:\nStep 5: Install unzip package using the following command:\nStep 6: Unzip the downloaded file and move it to the /opt/gradle directory using the following commands:\nStep 7: Set the GRADLE_HOME environment variable by editing the /etc/environment file using the following command:\nAdd the following line at the end of the file:\nStep 8: Add the Gradle binary files to the system PATH by creating a new file in the /etc/profile.d/ directory using the following command:\nAdd the following lines to the file:\nSave and close the file.\nStep 9: Apply the changes made to the environment variables by running the following command:\nStep 10: Verify that Gradle has been installed by running the following command:\nCongratulations! You have successfully installed Gradle on Ubuntu 20.04.\n\nConclusion\n\nThis tutorial demonstrated how to set up Gradle on a system running Ubuntu 20.04. Before you begin building and installing Gradle, make sure you have all the necessary tools accessible.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Gradle is a build automation tool used primarily for building Java projects, but it can also be used for other languages such as C++, Python, and Kotlin.\nIt is designed to be highly flexible and customizable, allowing developers to define their build process in a declarative manner using a Groovy-based domain-specific language (DSL) or the Kotlin language.\nThis tutorial demonstrates how to set up Gradle on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Ubuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update the package index and upgrade the system:\nWhen prompted to continue, enter 'y'.\nStep 2: Install the Java Development Kit (JDK) using the following command:\nWhen prompted to continue, enter 'y'.\nStep 3: Verify that the JDK has been installed by running the following command:\nStep 4: Download the latest Gradle distribution from the official website using the following command:\nStep 5: Install unzip package using the following command:\nStep 6: Unzip the downloaded file and move it to the /opt/gradle directory using the following commands:\nStep 7: Set the GRADLE_HOME environment variable by editing the /etc/environment file using the following command:\nAdd the following line at the end of the file:\nStep 8: Add the Gradle binary files to the system PATH by creating a new file in the /etc/profile.d/ directory using the following command:\nAdd the following lines to the file:\nSave and close the file.\nStep 9: Apply the changes made to the environment variables by running the following command:\nStep 10: Verify that Gradle has been installed by running the following command:\nCongratulations! You have successfully installed Gradle on Ubuntu 20.04."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial demonstrated how to set up Gradle on a system running Ubuntu 20.04. Before you begin building and installing Gradle, make sure you have all the necessary tools accessible."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-grafana-on-ubuntu-20.04"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-homebrew-on-linux",
+  "title": "How to install Homebrew on Linux? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-homebrew-on-linux",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-homebrew-on-linux"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nHomebrew is a package manager developed initially for macOS. It was created to simplify the process of installing and managing software. With Homebrew, you can easily install, upgrade, and remove software packages with just a few commands. You can take advantage of its community-driven development and keep your system up to date with the latest software. As a result of the tool's growing popularity and user-friendliness, Homebrew developers produced a native Linux version.\nLet's see step by step how we can install Homebrew on Linux.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nLinux server or operating system\nBash shell\nGCC and related build tools\nUnderstanding of the Linux command line\nNon-root user with sudo privileges\n\nGet Started\n\nStep 1: Update the package repository so the system has the latest software and security updates.\nStep 2: Run the following command to install essential tools and libraries.\nEnter y to continue.\nTo install it, run the following command.\nStep 3: Run the following command to verify if the compiler exists.\nOutput:\nStep 4: Install Homebrew by running the following command.\nStep 5: To confirm, press Enter and wait for the installation to finish.\nStep 6: To set up your shell environment for working with Homebrew packages, we must set the path. Run the commands appearing on your output terminal to set the Homebrew path.\nStep 7: Use the command below to verify if Homebrew is installed correctly.\n\nConclusion\n\nAfter going through this guide, you should understand how to set up Homebrew on a Linux distribution.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Homebrew is a package manager developed initially for macOS. It was created to simplify the process of installing and managing software. With Homebrew, you can easily install, upgrade, and remove software packages with just a few commands. You can take advantage of its community-driven development and keep your system up to date with the latest software. As a result of the tool's growing popularity and user-friendliness, Homebrew developers produced a native Linux version.\nLet's see step by step how we can install Homebrew on Linux."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nLinux server or operating system\nBash shell\nGCC and related build tools\nUnderstanding of the Linux command line\nNon-root user with sudo privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update the package repository so the system has the latest software and security updates.\nStep 2: Run the following command to install essential tools and libraries.\nEnter y to continue.\nTo install it, run the following command.\nStep 3: Run the following command to verify if the compiler exists.\nOutput:\nStep 4: Install Homebrew by running the following command.\nStep 5: To confirm, press Enter and wait for the installation to finish.\nStep 6: To set up your shell environment for working with Homebrew packages, we must set the path. Run the commands appearing on your output terminal to set the Homebrew path.\nStep 7: Use the command below to verify if Homebrew is installed correctly."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "After going through this guide, you should understand how to set up Homebrew on a Linux distribution."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-homebrew-on-linux",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-hadoop-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-java-with-apt-on-ubuntu-20.04"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-a-gpu-instance",
+  "title": "How to create a GPU instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-create-a-gpu-instance",
+  "topic_path": [
+    "compute",
+    "how-to-create-a-gpu-instance"
+  ],
+  "category": "compute",
+  "content": "Follow these steps to create a GPU instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on Create Instance.\nStep 4: Enter the instance details and hit Next.\nStep 5: Click on Source, then select your specification from the Boot Source drop-down.\nStep 6: Select your OS, Version, and click on Change Flavor.\nStep 7: Toggle on the GPU flavors, choose the flavor, and click on Confirm and Next.\nStep 8: In the Configure Storage section, complete all required fields, then select your key-pair from the Key-Pair dropdown menu.\nStep 9: Choose a network of your own choice.\nSelect the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nStep 10: Review your details and click on Launch Instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Follow these steps to create a GPU instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on Create Instance.\nStep 4: Enter the instance details and hit Next.\nStep 5: Click on Source, then select your specification from the Boot Source drop-down.\nStep 6: Select your OS, Version, and click on Change Flavor.\nStep 7: Toggle on the GPU flavors, choose the flavor, and click on Confirm and Next.\nStep 8: In the Configure Storage section, complete all required fields, then select your key-pair from the Key-Pair dropdown menu.\nStep 9: Choose a network of your own choice.\nSelect the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nStep 10: Review your details and click on Launch Instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-an-instance-with-the-snapshot-image",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-rebuild-an-instance"
+  ]
+}

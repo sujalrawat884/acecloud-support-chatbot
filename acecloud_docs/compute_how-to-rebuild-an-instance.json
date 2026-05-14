@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-rebuild-an-instance",
+  "title": "How to rebuild an instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-rebuild-an-instance",
+  "topic_path": [
+    "compute",
+    "how-to-rebuild-an-instance"
+  ],
+  "category": "compute",
+  "content": "Rebuilding an instance allows you to start from scratch while keeping the same IP address.\nYou can rebuild an instance using the same image by following the instructions below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose the instance that you want to rebuild, click the drop-down, and choose Rebuild Instance from the drop-down.\nStep 4: Select the Image, the Disk Partition, and click on Rebuild Instance to proceed.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Rebuilding an instance allows you to start from scratch while keeping the same IP address.\nYou can rebuild an instance using the same image by following the instructions below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose the instance that you want to rebuild, click the drop-down, and choose Rebuild Instance from the drop-down.\nStep 4: Select the Image, the Disk Partition, and click on Rebuild Instance to proceed."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-a-gpu-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-make-your-block-storage-volume-available-for-use-on-windows"
+  ]
+}

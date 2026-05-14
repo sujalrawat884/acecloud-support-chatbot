@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mongodb-on-centos-7",
+  "title": "How to install MongoDB on CentOS 7? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mongodb-on-centos-7",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mongodb-on-centos-7"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMongoDB is a widely used open-source NoSQL database management system. It is highly scalable and provides high performance for large data sets. In this guide, we will walk you through the step-by-step process of installing MongoDB on a CentOS 7 server.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nServer running CentOS 6 / CentOS 7 / CentOS 8\nAccess to SSH connected text editor\nUser account with root or sudo access\nInternet connection\nStep 1: Enter as Root User\nFor making changes in the configuration file, you need to enter as a root user, with the following command:\nStep 2: Setting up Environment for MongoDB\nThe MongoDB repository is not included in the default CentOS 7 package repositories. Therefore, you need to add it manually. Create a MongoDB repository file under the /etc/yum.repos.d/ directory using the following command:\nWhen asked Is this Ok, enter y to continue the installation.\nAdd the following lines in the mongodb-org-4.4.repo configuration file:\nOnce, you have added the lines in the configuration file, save and close it using the commands Ctrl + O, press enter and then enter Ctrl +X.\nNow that the MongoDB repository is added, use the following command to install the latest stable version of MongoDB:\nExecuting this command will install the MongoDB package as well as all the necessary dependencies required for its proper functioning.\nBy now, you should have successfully installed MongoDB on your system.\nStep 4: Start MongoDB Service\nAfter the installation is complete, start the MongoDB service using the following command:\nTo ensure that MongoDB starts automatically at system boot, run the following command:\nStep 5: Verify MongoDB Installation\nTo verify the installation, use the following command to check the MongoDB service status:\nStep 6: Connect to MongoDB\nYou can connect to the MongoDB server using the mongo shell command:\nThis will open the MongoDB shell. You can now start using MongoDB.\n\nConclusion\n\nYou have successfully installed MongoDB on your CentOS 7 server. You can now start using MongoDB to manage your data.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "MongoDB is a widely used open-source NoSQL database management system. It is highly scalable and provides high performance for large data sets. In this guide, we will walk you through the step-by-step process of installing MongoDB on a CentOS 7 server."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nServer running CentOS 6 / CentOS 7 / CentOS 8\nAccess to SSH connected text editor\nUser account with root or sudo access\nInternet connection\nStep 1: Enter as Root User\nFor making changes in the configuration file, you need to enter as a root user, with the following command:\nStep 2: Setting up Environment for MongoDB\nThe MongoDB repository is not included in the default CentOS 7 package repositories. Therefore, you need to add it manually. Create a MongoDB repository file under the /etc/yum.repos.d/ directory using the following command:\nWhen asked Is this Ok, enter y to continue the installation.\nAdd the following lines in the mongodb-org-4.4.repo configuration file:\nOnce, you have added the lines in the configuration file, save and close it using the commands Ctrl + O, press enter and then enter Ctrl +X.\nNow that the MongoDB repository is added, use the following command to install the latest stable version of MongoDB:\nExecuting this command will install the MongoDB package as well as all the necessary dependencies required for its proper functioning.\nBy now, you should have successfully installed MongoDB on your system.\nStep 4: Start MongoDB Service\nAfter the installation is complete, start the MongoDB service using the following command:\nTo ensure that MongoDB starts automatically at system boot, run the following command:\nStep 5: Verify MongoDB Installation\nTo verify the installation, use the following command to check the MongoDB service status:\nStep 6: Connect to MongoDB\nYou can connect to the MongoDB server using the mongo shell command:\nThis will open the MongoDB shell. You can now start using MongoDB."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed MongoDB on your CentOS 7 server. You can now start using MongoDB to manage your data."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mongodb-on-centos-7",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-microsoft-edge-browser-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mongodb-on-linux"
+  ]
+}

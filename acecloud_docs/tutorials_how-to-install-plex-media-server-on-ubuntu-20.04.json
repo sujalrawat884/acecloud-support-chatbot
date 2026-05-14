@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-plex-media-server-on-ubuntu-20.04",
+  "title": "How to install Plex media server on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-plex-media-server-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-plex-media-server-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPlex media server helps in managing movie, music, and photo libraries and stream content to your TV, computer, phone, tablet, or TV at any time and from any location. This tutorial outlines the installation process for Plex Media Server on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 22.04\nNon-root sudo user privileges\n\nGet Started\n\nStep 1 - Installation of Plex Media Server on Ubuntu 20.04\nImport the GPG key for the Plex APT repository and add it to your system:\nUpdate the apt package list.\nNow, install the most recent server version of plex media server after the repository has been enabled:\nCheck the status of the service to ensure that the Plex is active:\nCongratulations! You now have a Plex media server set up on your Ubuntu computer.\nStep 2 - Firewall Modifications\nMake sure the server firewall is set up to permit traffic on the Plex-specific ports after Plex has been installed and is active on your server.\nUpdate the profiles list and save the file:\nImplement the updated firewall guidelines:\nStep 3 - Setting up Plex Media Server\nFor launching the Plex setup wizard, first construct the directories that will store the Plex media files:\nThe Plex Media Server runs as user plex, hence the user must be granted read and execute access to the media files. Enter the following command to set the privileges:\nNow you may start configuring the server. Enter http://your_server_IP:32400/web in your browser to access the Plex media server web interface.\n\nConclusion\n\nWe have successfully demonstrated how to install Plex Media Server on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Plex media server helps in managing movie, music, and photo libraries and stream content to your TV, computer, phone, tablet, or TV at any time and from any location. This tutorial outlines the installation process for Plex Media Server on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 22.04\nNon-root sudo user privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1 - Installation of Plex Media Server on Ubuntu 20.04\nImport the GPG key for the Plex APT repository and add it to your system:\nUpdate the apt package list.\nNow, install the most recent server version of plex media server after the repository has been enabled:\nCheck the status of the service to ensure that the Plex is active:\nCongratulations! You now have a Plex media server set up on your Ubuntu computer.\nStep 2 - Firewall Modifications\nMake sure the server firewall is set up to permit traffic on the Plex-specific ports after Plex has been installed and is active on your server.\nUpdate the profiles list and save the file:\nImplement the updated firewall guidelines:\nStep 3 - Setting up Plex Media Server\nFor launching the Plex setup wizard, first construct the directories that will store the Plex media files:\nThe Plex Media Server runs as user plex, hence the user must be granted read and execute access to the media files. Enter the following command to set the privileges:\nNow you may start configuring the server. Enter http://your_server_IP:32400/web in your browser to access the Plex media server web interface."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install Plex Media Server on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-plex-media-server-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pip-on-centos-8",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-podman-on-ubuntu-20.04"
+  ]
+}

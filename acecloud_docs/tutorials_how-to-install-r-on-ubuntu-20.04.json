@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-r-on-ubuntu-20.04",
+  "title": "How to install R on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-r-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-r-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nR has quickly established itself as a high-quality open-source programming language that can run on almost all operating systems. It can be used to analyze data, build statistical models, and make predictions. It also has a solid library of packages for data manipulation, statistical analysis and visualization, graphics, as well as data management.\nThe following tutorial will demonstrate the steps to install R on Ubuntu 20.04 and to add the most popular R packages from CRAN (Comprehensive R Archive Network).\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured with non-root sudo user privileges.\nAt least 1GB of RAM.\n\nGet Started\n\nStep 1: Install R\nThe latest stable version of R is available from CRAN, so we will use that as our starting point. But, before you install it on Ubuntu, be sure to add an external repository maintained by CRAN. This will ensure that you have access to the latest version of R without having to wait for it to be released into Ubuntu's repositories.\nAdd the appropriate GPG key to avoid any impersonation attacks:\nOutput:\nNow, that you have obtained the trusted key, you can add the repository using the following command:\nOutput:\nOnce the new repository is added, run the following command to incorporate the package manifest files from it.\nOutput:\nNote: The repository has been successfully added if you see the line ' https://cloud.r-project.org/bin/linux/ubuntu focal-cran40/ InRelease ' in the output of the update command.\nBegin with installing R using the following command:\nYou can start using R as root using the following command. As we need to install a sample package for each system user, this command will help users access all the libraries automatically.\nOutput:\nThis verifies that R was successfully installed, and we can access its interactive shell.\nStep 2: Install packages of R from CRAN\nNow that tools like txtplot enable the creation of clear data-driven graphs of one or more variables in only a few lines of code, conducting statistical research in R has become simple and clear. The txtplot package was designed to display data using ASCII graphs and its package includes line plots, density plots, acf, bar graphs, and scatterplots.\nTo install txtplot, use the following command:\nThe output displays the location of the package installation.\nAfter successful installation, load txtplot using the library command.\nStep 3: Demonstration\nIf the library is successful in loading, no error messages will be displayed, and you can try txtplot with the below example that illustrates a plotting function.\nOutput:\nYou can also use the following command within the R interpreter to learn more about txtplot functions.\n\nConclusion\n\nThe method of installing R that we have explored here takes only a few minutes to have the language ready for use on your Ubuntu system and seems to work best for most programmers. You will now be able to perform statistical analysis of data using R.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "R has quickly established itself as a high-quality open-source programming language that can run on almost all operating systems. It can be used to analyze data, build statistical models, and make predictions. It also has a solid library of packages for data manipulation, statistical analysis and visualization, graphics, as well as data management.\nThe following tutorial will demonstrate the steps to install R on Ubuntu 20.04 and to add the most popular R packages from CRAN (Comprehensive R Archive Network)."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured with non-root sudo user privileges.\nAt least 1GB of RAM."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Install R\nThe latest stable version of R is available from CRAN, so we will use that as our starting point. But, before you install it on Ubuntu, be sure to add an external repository maintained by CRAN. This will ensure that you have access to the latest version of R without having to wait for it to be released into Ubuntu's repositories.\nAdd the appropriate GPG key to avoid any impersonation attacks:\nOutput:\nNow, that you have obtained the trusted key, you can add the repository using the following command:\nOutput:\nOnce the new repository is added, run the following command to incorporate the package manifest files from it.\nOutput:\nNote: The repository has been successfully added if you see the line ' https://cloud.r-project.org/bin/linux/ubuntu focal-cran40/ InRelease ' in the output of the update command.\nBegin with installing R using the following command:\nYou can start using R as root using the following command. As we need to install a sample package for each system user, this command will help users access all the libraries automatically.\nOutput:\nThis verifies that R was successfully installed, and we can access its interactive shell.\nStep 2: Install packages of R from CRAN\nNow that tools like txtplot enable the creation of clear data-driven graphs of one or more variables in only a few lines of code, conducting statistical research in R has become simple and clear. The txtplot package was designed to display data using ASCII graphs and its package includes line plots, density plots, acf, bar graphs, and scatterplots.\nTo install txtplot, use the following command:\nThe output displays the location of the package installation.\nAfter successful installation, load txtplot using the library command.\nStep 3: Demonstration\nIf the library is successful in loading, no error messages will be displayed, and you can try txtplot with the below example that illustrates a plotting function.\nOutput:\nYou can also use the following command within the R interpreter to learn more about txtplot functions."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "The method of installing R that we have explored here takes only a few minutes to have the language ready for use on your Ubuntu system and seems to work best for most programmers. You will now be able to perform statistical analysis of data using R."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-r-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-python-on-windows-10-using-ui-and-windows-command-prompt",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-rails-on-ubuntu-20.04"
+  ]
+}

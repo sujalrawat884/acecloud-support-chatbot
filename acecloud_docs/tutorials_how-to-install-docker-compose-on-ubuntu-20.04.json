@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-docker-compose-on-ubuntu-20.04",
+  "title": "How to install Docker Compose on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-docker-compose-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-docker-compose-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nDocker makes it easier to manage application processes in containers. While containers are similar to virtual machines in certain aspects, they are lighter and less resource-intensive. This enables developers to divide an application environment into several independent services.\nFor applications that rely on several services, orchestrating all of the containers to start up, communicate, and shut down at the same time can quickly become cumbersome. You can execute multi-container application setups based on YAML definitions using the Docker Compose tool. It creates fully customized environments with many containers that can share networks and data volumes via service definitions.\nThis tutorial will show you how to install Docker Compose on an Ubuntu 20.04 server and get started with it.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nDocker must be installed on your machine, follow the steps in our previous article.\n\nGet Started\n\n1. You should download Docker Compose from its official GitHub repository to ensure that you have the most recent stable version. Verify the most recent version on their releases website. The most recent stable version is 1.29.2 in reference to this tutorial. To make this program publicly accessible as docker-compose, run the command below to download the 1.29.2 version and save the executable file to \"/usr/local/bin/docker-compose\".\n2. Next, apply the necessary permissions to ensure that the docker-compose command is executable and confirm whether the installation was successful, using the following commands.\nYour output will turn out to be as mentioned.\n\nConclusion\n\nYour machine has now been successfully configured to run Docker Compose.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Docker makes it easier to manage application processes in containers. While containers are similar to virtual machines in certain aspects, they are lighter and less resource-intensive. This enables developers to divide an application environment into several independent services.\nFor applications that rely on several services, orchestrating all of the containers to start up, communicate, and shut down at the same time can quickly become cumbersome. You can execute multi-container application setups based on YAML definitions using the Docker Compose tool. It creates fully customized environments with many containers that can share networks and data volumes via service definitions.\nThis tutorial will show you how to install Docker Compose on an Ubuntu 20.04 server and get started with it."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nDocker must be installed on your machine, follow the steps in our previous article."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "1. You should download Docker Compose from its official GitHub repository to ensure that you have the most recent stable version. Verify the most recent version on their releases website. The most recent stable version is 1.29.2 in reference to this tutorial. To make this program publicly accessible as docker-compose, run the command below to download the 1.29.2 version and save the executable file to \"/usr/local/bin/docker-compose\".\n2. Next, apply the necessary permissions to ensure that the docker-compose command is executable and confirm whether the installation was successful, using the following commands.\nYour output will turn out to be as mentioned."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Your machine has now been successfully configured to run Docker Compose."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-docker-compose-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-django-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-elk-on-debian-10-or-debian-11"
+  ]
+}

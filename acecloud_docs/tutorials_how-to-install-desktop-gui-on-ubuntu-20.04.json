@@ -1,0 +1,58 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-desktop-gui-on-ubuntu-20.04",
+  "title": "How to install Desktop GUI on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-desktop-gui-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-desktop-gui-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAn Ubuntu instance is generally accessed through command line interface (CLI). But, you can install Ubuntu Desktop on your Ubuntu server and then access it through RDP using log Microsoft Remote Desktop app. Using GUI you can use and manage your server environment with ease.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or latest server with minimum 2 vCPUs, 4 GB RAM, and 25 GB storage.\nRemote Desktop on your local system.\n\nGet Started\n\nStep 1: Installing xrdp display server\n\nTo interact with the your local system, you need to install xrdp display server. Installing a display server allows RDP clients to read the mouse clicks and keyboard stokes.\nUpdate all dependencies by entering the below command:\nUse the following command to install xrdp application on your server.\nType the following command to enable xrdp on server boot.\nAllow traffic on port 3389, by using the following command and in your security group.\n\nStep 2: Installing Ubuntu Desktop GUI\n\nUse the following command to install the Ubuntu Desktop app (an official GUI program for Ubuntu).\n\nStep 3: Adding a User\n\nYou need to have root access to create a user, type the following command to enable root access:\nYou need to have a user ID and password to log in to Ubuntu remotely. Use the command given below to create a new user and enter a password for authentication.\nOptionally, you can fill in the details shown on the screen, and press Y to confirm.\nReboot the instance in order to apply the changes done.\n\nStep 4: Access the server through Remote Desktop\n\nAfter rebooting the instance, you can log in to your Ubuntu server via MS Remote Desktop application.\nOpen the MS Remote Desktop app on your local system.\nEnter the IP address of your instance in Computer.\nEnter your name of the user created in step 3 in Username field.\nPress Connect button.\nEnter the user credentials you created in step 3.\nAn RDP window with Ubuntu desktop GUI should open on your system. Follow the steps shown on screen to complete the first-time setup.\n\nConclusion\n\nNow you will be able to access your Ubuntu instance using GUI and easily use and manage your server. You can install the programs like any computer easily by downloading them from the browser and running the .exe installation.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "An Ubuntu instance is generally accessed through command line interface (CLI). But, you can install Ubuntu Desktop on your Ubuntu server and then access it through RDP using log Microsoft Remote Desktop app. Using GUI you can use and manage your server environment with ease."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or latest server with minimum 2 vCPUs, 4 GB RAM, and 25 GB storage.\nRemote Desktop on your local system."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Installing xrdp display server",
+      "level": 4,
+      "content": "To interact with the your local system, you need to install xrdp display server. Installing a display server allows RDP clients to read the mouse clicks and keyboard stokes.\nUpdate all dependencies by entering the below command:\nUse the following command to install xrdp application on your server.\nType the following command to enable xrdp on server boot.\nAllow traffic on port 3389, by using the following command and in your security group."
+    },
+    {
+      "heading": "Step 2: Installing Ubuntu Desktop GUI",
+      "level": 4,
+      "content": "Use the following command to install the Ubuntu Desktop app (an official GUI program for Ubuntu)."
+    },
+    {
+      "heading": "Step 3: Adding a User",
+      "level": 4,
+      "content": "You need to have root access to create a user, type the following command to enable root access:\nYou need to have a user ID and password to log in to Ubuntu remotely. Use the command given below to create a new user and enter a password for authentication.\nOptionally, you can fill in the details shown on the screen, and press Y to confirm.\nReboot the instance in order to apply the changes done."
+    },
+    {
+      "heading": "Step 4: Access the server through Remote Desktop",
+      "level": 4,
+      "content": "After rebooting the instance, you can log in to your Ubuntu server via MS Remote Desktop application.\nOpen the MS Remote Desktop app on your local system.\nEnter the IP address of your instance in Computer.\nEnter your name of the user created in step 3 in Username field.\nPress Connect button.\nEnter the user credentials you created in step 3.\nAn RDP window with Ubuntu desktop GUI should open on your system. Follow the steps shown on screen to complete the first-time setup."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Now you will be able to access your Ubuntu instance using GUI and easily use and manage your server. You can install the programs like any computer easily by downloading them from the browser and running the .exe installation."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-desktop-gui-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-curl-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-discord-on-ubuntu-22.04"
+  ]
+}

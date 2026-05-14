@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-flask-on-ubuntu-20.04",
+  "title": "How to install Flask on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-flask-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-flask-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOne of the most well-known Python web application frameworks is Flask. This microframework was created to be simple and quick to implement. Flask gains greater capabilities through extension with libraries and tools to support more complicated projects.\nIn this tutorial, we'll install Flask in a simulated testing environment and make a basic Flask application.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)\n\nGet Started\n\nStep 1: Virtual Environment Installation\nTo prevent conflicts across libraries, we will be installing Flask in a virtual environment.\nIn order to configure virtualenv on Ubuntu as well as other compatible distributions, start by launching the terminal and using the following apt command:\nWhen prompted to continue with the installation, press 'Y.'\nStep 2: Creating an Environment\nSet up a distinct directory for your project, then enter the directory:\nThe virtual Flask environment should be created inside the directory. In your project directory, a brand new folder bearing the environment's name appears once you create it.\nUse the venv script and give your Python 3 virtual environment a name to establish a virtual environment:\nStep 3: Activating the Environment\nInstall Flask after activating the virtual environment. After activation, the identity of the enabled environment appears in the CLI.\nLaunch Linux's virtual environment by using the following command:\nStep 4: Installing Flask\nUsing pip, install Flask in the activated environment:\nRun the command that gives the Flask version to confirm the installation:\nStep 5: Testing the Environment\nIn order to test the newly built development environment, design a basic Flask application. Create a file called hello.py and place it within the Flask project folder.\nYou can use the python editor using the following command:\nYou can exit the python editor by using the following command:\nAlternatively, open a nano editor.\nNow, enter the following code:\nReturn to your console after saving the file as hello.py.\nThe application will be run using the flask command, but first, we must instruct the shell which application to use by setting the environment variable FLASK APP:\nRun the Flask script by using:\nAfter finishing your work, just type deactivate to exit the environment and return to your default shell.\n\nConclusion\n\nOn your Ubuntu 20.04 system, we've shown you how to install Flask and set up a Python virtual environment. You can repeat the process to generate more Flask development environments.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "One of the most well-known Python web application frameworks is Flask. This microframework was created to be simple and quick to implement. Flask gains greater capabilities through extension with libraries and tools to support more complicated projects.\nIn this tutorial, we'll install Flask in a simulated testing environment and make a basic Flask application."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Virtual Environment Installation\nTo prevent conflicts across libraries, we will be installing Flask in a virtual environment.\nIn order to configure virtualenv on Ubuntu as well as other compatible distributions, start by launching the terminal and using the following apt command:\nWhen prompted to continue with the installation, press 'Y.'\nStep 2: Creating an Environment\nSet up a distinct directory for your project, then enter the directory:\nThe virtual Flask environment should be created inside the directory. In your project directory, a brand new folder bearing the environment's name appears once you create it.\nUse the venv script and give your Python 3 virtual environment a name to establish a virtual environment:\nStep 3: Activating the Environment\nInstall Flask after activating the virtual environment. After activation, the identity of the enabled environment appears in the CLI.\nLaunch Linux's virtual environment by using the following command:\nStep 4: Installing Flask\nUsing pip, install Flask in the activated environment:\nRun the command that gives the Flask version to confirm the installation:\nStep 5: Testing the Environment\nIn order to test the newly built development environment, design a basic Flask application. Create a file called hello.py and place it within the Flask project folder.\nYou can use the python editor using the following command:\nYou can exit the python editor by using the following command:\nAlternatively, open a nano editor.\nNow, enter the following code:\nReturn to your console after saving the file as hello.py.\nThe application will be run using the flask command, but first, we must instruct the shell which application to use by setting the environment variable FLASK APP:\nRun the Flask script by using:\nAfter finishing your work, just type deactivate to exit the environment and return to your default shell."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "On your Ubuntu 20.04 system, we've shown you how to install Flask and set up a Python virtual environment. You can repeat the process to generate more Flask development environments."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-flask-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ffmpeg-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fish-shell-in-ubuntu-20.04"
+  ]
+}

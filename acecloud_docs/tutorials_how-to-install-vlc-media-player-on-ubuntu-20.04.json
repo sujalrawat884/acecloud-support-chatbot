@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vlc-media-player-on-ubuntu-20.04",
+  "title": "How to install VLC Media Player on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-vlc-media-player-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-vlc-media-player-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nVLC or VideoLAN Client is a multimedia player application which works on most systems and can play and run many media formats. Multimedia files, DVDs, CDs, and numerous streaming protocols are among the many formats that are supported by this system. Additionally, VLC has advanced features like subtitle synchronization and video and sound filters in addition to basic video recording, editing, and cutting capabilities. In this tutorial, we will install VLC for Ubuntu 20.04 and later versions.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system or server.\nRoot access via sudo user.\n\nGet Started\n\nStep 1: Update dependencies\n\nType the following command to update all dependencies before installation.\n\nStep 2: Installing VLC Media Player\n\nType the following command to start installing VLC media player.\n\nStep 3: Running VLC Media Player\n\nType the following command to run the VLC application.\n\nConclusion\n\nYou have successfully installed VLC Media Player, now you can view any media files on this program. VLC media player supports majority of all media formats; hence it is also considered the best open-source media player by many users.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "VLC or VideoLAN Client is a multimedia player application which works on most systems and can play and run many media formats. Multimedia files, DVDs, CDs, and numerous streaming protocols are among the many formats that are supported by this system. Additionally, VLC has advanced features like subtitle synchronization and video and sound filters in addition to basic video recording, editing, and cutting capabilities. In this tutorial, we will install VLC for Ubuntu 20.04 and later versions."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system or server.\nRoot access via sudo user."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Update dependencies",
+      "level": 4,
+      "content": "Type the following command to update all dependencies before installation."
+    },
+    {
+      "heading": "Step 2: Installing VLC Media Player",
+      "level": 4,
+      "content": "Type the following command to start installing VLC media player."
+    },
+    {
+      "heading": "Step 3: Running VLC Media Player",
+      "level": 4,
+      "content": "Type the following command to run the VLC application."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed VLC Media Player, now you can view any media files on this program. VLC media player supports majority of all media formats; hence it is also considered the best open-source media player by many users."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vlc-media-player-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-virtualbox-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vmware-workstation-player-on-ubuntu-20.04"
+  ]
+}

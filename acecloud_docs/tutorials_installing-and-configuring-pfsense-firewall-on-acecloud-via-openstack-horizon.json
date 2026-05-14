@@ -1,0 +1,73 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/installing-and-configuring-pfsense-firewall-on-acecloud-via-openstack-horizon",
+  "title": "Installing and Configuring pfSense Firewall on AceCloud (via OpenStack Horizon) | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/installing-and-configuring-pfsense-firewall-on-acecloud-via-openstack-horizon",
+  "topic_path": [
+    "tutorials",
+    "installing-and-configuring-pfsense-firewall-on-acecloud-via-openstack-horizon"
+  ],
+  "category": "tutorials",
+  "content": "Step 1: Download pfSense ISO Image\n\nVisit the official pfSense download page: https://www.pfsense.org/download/\nSelect the following options:\nInstaller: CD Image (ISO) Installer\nProceed with checkout (amount will be $0). Create an account if prompted.\nOnce downloaded, extract the compressed file using 7-Zip to obtain the raw ISO image.\n\nStep 2: Upload ISO to AceCloud Horizon\n\nLog in to your AceCloud Horizon dashboard.\nNavigate to Project → Compute → Images.\nClick Create Image:\nName: pfSense ISO\nFormat: ISO\nImage Source: File\nUpload the extracted .iso file.\nComplete the creation process.\n\nStep 3: Launch an Instance for pfSense Installation\n\nNavigate to Project → Compute → Instances.\nClick Launch Instance:\na. Use the pfSense ISO as the source image.\nb. Select a flavor with a minimum of 2 vCPUs and 2 GB RAM.\nc. Attach two NICs:\n1. One public network interface (WAN)\n2. One private/VPC interface (LAN)\nd. Under Volumes, attach an additional blank volume (50 GB) for installation.\n\nStep 4: Install pfSense on Volume via Console\n\nOpen the console of the instance.\nFollow the installation steps as shown in the screenshots to install pfSense on the attached 50 GB volume.\nAfter successful installation, shut down the instance.\n\nStep 5: Create a Bootable pfSense Volume\n\nDetach the 50 GB volume from the instance.\nOptionally, create an image from this volume for future use.\nLaunch a new instance:\na. Source: Boot from Volume\nb. Use the 50 GB volume or image created from it\nc. Flavor: minimum 4 vCPUs, 8 GB RAM\nd. Root Disk: minimum 50 GB (resized volume)\n\nStep 6: Set up Networking for pfSense\n\nAttach a security group with all-allow rules.\nAssign a WAN interface (public network).\nCreate a private network (VPC) without a router via Horizon.\na. Navigate to Project → Network → Networks → Create Network.\nAttach this private network to the pfSense VM.\nSet the gateway IP manually from the console.\nDisable port security for this private interface.\n\nStep 7: pfSense Initial Console Configuration\n\nIn the console, identify LAN and WAN interfaces using MAC addresses from Horizon.\nSet LAN IP via Option 2.\nReset the default admin password via Option 3.\n\nStep 8: Connect a Windows VM Behind pfSense\n\nLaunch a Windows VM with only the private interface (same VPC as pfSense LAN).\nAccess the VM via console.\nOpen a browser and visit pfSense's LAN IP.\nLog in using default credentials (admin/pfsense) and follow the setup wizard.\n\nStep 9: Configure 1:1 NAT for Internal Machine\n\nAttach a new public interface to pfSense (for mapping a public IP).\nGo to Interfaces → Assignments and add the new interface.\nName and enable the interface.\nGo to Firewall → Rules → [New Interface] and allow all traffic.\nNavigate to Firewall → NAT → 1:1:\na. Interface: newly added interface\nb. External Subnet IP: new public IP\nc. Internal IP: Windows machine’s private IP\nd. Save and apply changes\n\nStep 10: Final Testing\n\nTest connectivity to the Windows VM using the new public IP.\nEnsure access to pfSense Web UI and confirm internet routing via the WAN interface.\n\npfSense Deployment Completed\n\nYou have now successfully:\nInstalled pfSense on a VM in AceCloud\nConfigured LAN/WAN interfaces\nDeployed a Windows machine behind the firewall\nMapped a public IP via 1:1 NAT",
+  "sections": [
+    {
+      "heading": "Step 1: Download pfSense ISO Image",
+      "level": 2,
+      "content": "Visit the official pfSense download page: https://www.pfsense.org/download/\nSelect the following options:\nInstaller: CD Image (ISO) Installer\nProceed with checkout (amount will be $0). Create an account if prompted.\nOnce downloaded, extract the compressed file using 7-Zip to obtain the raw ISO image."
+    },
+    {
+      "heading": "Step 2: Upload ISO to AceCloud Horizon",
+      "level": 2,
+      "content": "Log in to your AceCloud Horizon dashboard.\nNavigate to Project → Compute → Images.\nClick Create Image:\nName: pfSense ISO\nFormat: ISO\nImage Source: File\nUpload the extracted .iso file.\nComplete the creation process."
+    },
+    {
+      "heading": "Step 3: Launch an Instance for pfSense Installation",
+      "level": 2,
+      "content": "Navigate to Project → Compute → Instances.\nClick Launch Instance:\na. Use the pfSense ISO as the source image.\nb. Select a flavor with a minimum of 2 vCPUs and 2 GB RAM.\nc. Attach two NICs:\n1. One public network interface (WAN)\n2. One private/VPC interface (LAN)\nd. Under Volumes, attach an additional blank volume (50 GB) for installation."
+    },
+    {
+      "heading": "Step 4: Install pfSense on Volume via Console",
+      "level": 2,
+      "content": "Open the console of the instance.\nFollow the installation steps as shown in the screenshots to install pfSense on the attached 50 GB volume.\nAfter successful installation, shut down the instance."
+    },
+    {
+      "heading": "Step 5: Create a Bootable pfSense Volume",
+      "level": 2,
+      "content": "Detach the 50 GB volume from the instance.\nOptionally, create an image from this volume for future use.\nLaunch a new instance:\na. Source: Boot from Volume\nb. Use the 50 GB volume or image created from it\nc. Flavor: minimum 4 vCPUs, 8 GB RAM\nd. Root Disk: minimum 50 GB (resized volume)"
+    },
+    {
+      "heading": "Step 6: Set up Networking for pfSense",
+      "level": 2,
+      "content": "Attach a security group with all-allow rules.\nAssign a WAN interface (public network).\nCreate a private network (VPC) without a router via Horizon.\na. Navigate to Project → Network → Networks → Create Network.\nAttach this private network to the pfSense VM.\nSet the gateway IP manually from the console.\nDisable port security for this private interface."
+    },
+    {
+      "heading": "Step 7: pfSense Initial Console Configuration",
+      "level": 3,
+      "content": "In the console, identify LAN and WAN interfaces using MAC addresses from Horizon.\nSet LAN IP via Option 2.\nReset the default admin password via Option 3."
+    },
+    {
+      "heading": "Step 8: Connect a Windows VM Behind pfSense",
+      "level": 3,
+      "content": "Launch a Windows VM with only the private interface (same VPC as pfSense LAN).\nAccess the VM via console.\nOpen a browser and visit pfSense's LAN IP.\nLog in using default credentials (admin/pfsense) and follow the setup wizard."
+    },
+    {
+      "heading": "Step 9: Configure 1:1 NAT for Internal Machine",
+      "level": 3,
+      "content": "Attach a new public interface to pfSense (for mapping a public IP).\nGo to Interfaces → Assignments and add the new interface.\nName and enable the interface.\nGo to Firewall → Rules → [New Interface] and allow all traffic.\nNavigate to Firewall → NAT → 1:1:\na. Interface: newly added interface\nb. External Subnet IP: new public IP\nc. Internal IP: Windows machine’s private IP\nd. Save and apply changes"
+    },
+    {
+      "heading": "Step 10: Final Testing",
+      "level": 3,
+      "content": "Test connectivity to the Windows VM using the new public IP.\nEnsure access to pfSense Web UI and confirm internet routing via the WAN interface."
+    },
+    {
+      "heading": "pfSense Deployment Completed",
+      "level": 3,
+      "content": "You have now successfully:\nInstalled pfSense on a VM in AceCloud\nConfigured LAN/WAN interfaces\nDeployed a Windows machine behind the firewall\nMapped a public IP via 1:1 NAT"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/installing-and-configuring-pfsense-firewall-on-acecloud-via-openstack-horizon",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-configure-ssl-certificates-in-apache",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-attach-multiple-interfaces-to-an-instance"
+  ]
+}

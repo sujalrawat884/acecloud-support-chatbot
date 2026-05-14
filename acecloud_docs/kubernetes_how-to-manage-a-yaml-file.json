@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-yaml-file",
+  "title": "How to Manage a YAML File? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-manage-a-yaml-file",
+  "topic_path": [
+    "kubernetes",
+    "how-to-manage-a-yaml-file"
+  ],
+  "category": "kubernetes",
+  "content": "a. How to View a YAML File?\n\nTo view the YAML file, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the kebab menu corresponding to the cluster for which you want to view the YAML file and select View YAML.\n\nb. How to Download a YAML File?\n\nTo download a YAML file:\nClick on the Kebab menu corresponding to the cluster for which you want to download the YAML file and select Download YAML.",
+  "sections": [
+    {
+      "heading": "a. How to View a YAML File?",
+      "level": 3,
+      "content": "To view the YAML file, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the kebab menu corresponding to the cluster for which you want to view the YAML file and select View YAML."
+    },
+    {
+      "heading": "b. How to Download a YAML File?",
+      "level": 3,
+      "content": "To download a YAML file:\nClick on the Kebab menu corresponding to the cluster for which you want to download the YAML file and select Download YAML."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-yaml-file",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-a-cluster-overview"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-poetry-on-ubuntu-22.04",
+  "title": "How to install Poetry on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-poetry-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-poetry-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPoetry is a manager of dependencies in Python that is designed to make your project more flexible, efficient, and maintainable. It allows you to easily upgrade and downgrade Python project dependencies at any time. It offers simple and various tools and a consistent interface for you to work easily in a virtual environment.\nThis tutorial will help you with the installation of Poetry on Ubuntu 22.04, create a Poetry project, and manage its dependencies.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nPython 3 configuration programming environment.\nNon-root sudo user privileges\n\nGet Started\n\nStep 1: Installation The Poetry website offers an official installation script that is used to set up Poetry.\nRun this command to initiate the download of the installation script and Poetry installation.\nOnce the installation is complete, modify your PATH environment variable so that you can use Poetry from the command line. For this, open the ~/.bashrc file using nano.\nAt the end of the file, add the following path:\nIncorporate and save the changes into your current session:\nPrint the current version of Poetry to verify if you can run its commands:\nStep 2: Project Setup A new Poetry project offers an ideal virtual environment for installing and managing your dependencies.\nCreate a new project, followed by the project name.\nEnter into the project directory:\nYou can now view the recently created boilerplate files for your project.\nStep 3: Managing Dependencies\nPoetry utilizes an auto-generated file to store all the project dependencies, known as pyproject.toml.\nOpen the pyproject file to examine it:\nIn addition to the dependencies listed under tool.poetry.dependencies, tool.poetry also contains metadata that you can modify by adding your own data, such as your name, email address, or project details. Also, your project currently only depends on Python itself and has no other dependencies. Poetry, on the other hand, can perform addition and direct installation of new dependencies to your project via the command line.\nNow, run the following command to add and install the dependencies concurrently as well as initialize the virtual environment.\nYou can view the recent updates in the file:\nPoetry uses a lock file to maintain consistency between the dependencies that are currently installed and the ones that are listed in your pyproject.toml file. During installation, Poetry reads directly from this file, so it is advisable to not make any changes to this file to avoid any errors / warnings. As a result, you should use the remove command to get rid of any dependency or modify its version.\nAfter removing requests, you can re-add it as a pinned dependency. With dependencies, you frequently want to maintain a library for your project at a particular version. This can help you maintain consistency in your project because compatibility problems arise frequently as libraries age and change.\nPin requests to a different version with the following command:\nYou can view the recent updates in the file:\n\nConclusion\n\nWith the help of this tutorial, you were able to successfully install Poetry, create a project in it, and manage all project dependencies by adding, installing, or removing them.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Poetry is a manager of dependencies in Python that is designed to make your project more flexible, efficient, and maintainable. It allows you to easily upgrade and downgrade Python project dependencies at any time. It offers simple and various tools and a consistent interface for you to work easily in a virtual environment.\nThis tutorial will help you with the installation of Poetry on Ubuntu 22.04, create a Poetry project, and manage its dependencies."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nPython 3 configuration programming environment.\nNon-root sudo user privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installation The Poetry website offers an official installation script that is used to set up Poetry.\nRun this command to initiate the download of the installation script and Poetry installation.\nOnce the installation is complete, modify your PATH environment variable so that you can use Poetry from the command line. For this, open the ~/.bashrc file using nano.\nAt the end of the file, add the following path:\nIncorporate and save the changes into your current session:\nPrint the current version of Poetry to verify if you can run its commands:\nStep 2: Project Setup A new Poetry project offers an ideal virtual environment for installing and managing your dependencies.\nCreate a new project, followed by the project name.\nEnter into the project directory:\nYou can now view the recently created boilerplate files for your project.\nStep 3: Managing Dependencies\nPoetry utilizes an auto-generated file to store all the project dependencies, known as pyproject.toml.\nOpen the pyproject file to examine it:\nIn addition to the dependencies listed under tool.poetry.dependencies, tool.poetry also contains metadata that you can modify by adding your own data, such as your name, email address, or project details. Also, your project currently only depends on Python itself and has no other dependencies. Poetry, on the other hand, can perform addition and direct installation of new dependencies to your project via the command line.\nNow, run the following command to add and install the dependencies concurrently as well as initialize the virtual environment.\nYou can view the recent updates in the file:\nPoetry uses a lock file to maintain consistency between the dependencies that are currently installed and the ones that are listed in your pyproject.toml file. During installation, Poetry reads directly from this file, so it is advisable to not make any changes to this file to avoid any errors / warnings. As a result, you should use the remove command to get rid of any dependency or modify its version.\nAfter removing requests, you can re-add it as a pinned dependency. With dependencies, you frequently want to maintain a library for your project at a particular version. This can help you maintain consistency in your project because compatibility problems arise frequently as libraries age and change.\nPin requests to a different version with the following command:\nYou can view the recent updates in the file:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "With the help of this tutorial, you were able to successfully install Poetry, create a project in it, and manage all project dependencies by adding, installing, or removing them."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-poetry-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-podman-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-postman-on-ubuntu-20.04"
+  ]
+}

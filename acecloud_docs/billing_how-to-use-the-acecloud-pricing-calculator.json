@@ -1,0 +1,21 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/billing/how-to-use-the-acecloud-pricing-calculator",
+  "title": "How to Use the AceCloud Pricing Calculator? | Billing | Knowledge Base",
+  "path": "/knowledge-base/billing/how-to-use-the-acecloud-pricing-calculator",
+  "topic_path": [
+    "billing",
+    "how-to-use-the-acecloud-pricing-calculator"
+  ],
+  "category": "billing",
+  "content": "Step 1: Log in to the AceCloud Portal using your registered credentials.\nStep 2: From the left-hand side navigation menu, click on Billing, and then select Estimate.\nStep 3: On the Estimate page, select your preferred currency (USD or INR) and then click on Open Pricing Calculator.\nStep 4: In the Pricing Calculator, choose the service for which you want to calculate the price. Available services include Instance, Volumes, Networks, Public IPs, Floating IPs, Routers, Snapshots, Images, Load Balancers, and Object Storage.\nStep 5: After selecting the required service, enter the necessary details based on the chosen service configuration. Once all details are filled in, click Add and View Summary to review the estimated pricing.\nNote: You can also access the AceCloud Pricing Calculator directly from here.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Step 1: Log in to the AceCloud Portal using your registered credentials.\nStep 2: From the left-hand side navigation menu, click on Billing, and then select Estimate.\nStep 3: On the Estimate page, select your preferred currency (USD or INR) and then click on Open Pricing Calculator.\nStep 4: In the Pricing Calculator, choose the service for which you want to calculate the price. Available services include Instance, Volumes, Networks, Public IPs, Floating IPs, Routers, Snapshots, Images, Load Balancers, and Object Storage.\nStep 5: After selecting the required service, enter the necessary details based on the chosen service configuration. Once all details are filled in, click Add and View Summary to review the estimated pricing.\nNote: You can also access the AceCloud Pricing Calculator directly from here."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-check-your-consumption-in-the-acecloud-portal"
+  ]
+}

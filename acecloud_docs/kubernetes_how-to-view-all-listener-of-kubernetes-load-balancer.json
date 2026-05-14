@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-all-listener-of-kubernetes-load-balancer",
+  "title": "How to View all Listener of Kubernetes Load Balancer? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-view-all-listener-of-kubernetes-load-balancer",
+  "topic_path": [
+    "kubernetes",
+    "how-to-view-all-listener-of-kubernetes-load-balancer"
+  ],
+  "category": "kubernetes",
+  "content": "To view all listener of Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to view the listeners.\nStep 6: Go to Listener tab and here you can view all listener.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view all listener of Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to view the listeners.\nStep 6: Go to Listener tab and here you can view all listener."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-kubernetes-load-balancer-overview",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-create-a-listener-in-kubernetes-load-balancer"
+  ]
+}

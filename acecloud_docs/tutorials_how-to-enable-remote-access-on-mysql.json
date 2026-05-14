@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-enable-remote-access-on-mysql",
+  "title": "How to enable remote access on MySQL? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-enable-remote-access-on-mysql",
+  "topic_path": [
+    "tutorials",
+    "how-to-enable-remote-access-on-mysql"
+  ],
+  "category": "tutorials",
+  "content": "Introduction\n\nWhen a website or application initially opens, database backend and server are typically hosted on the common system. However over time, this setup may become overwhelming and hard to scale. By creating a remote database, which enables the database and server to develop separately on their own machines, it is easy to split these functions.\nThe most typical issues that clients face is when trying to set up a remote MySQL database are fact that by default a MySQL server is only setup to search for local connections. The setting configuration will not function for remote database configuration since MySQL has to search for an external IP address, so that server may be accessed.\n\nPrerequisite\n\nYou need to have the following setup on your system and knowledge of using them:\nAn Ubuntu 20.04 server\nMySQL installed on your Ubuntu system\nKnowledge of CLI\n\nStep-1: Changing the bind address\n\nTo enable remote access, open the mysqld.cnf file:\nMove down to the bind-address directive. It will look like this:\nSave the file using CTRL + X, Y, then press ENTER. After, making the required changes.\nAfter this restart MySQL, to see changes you made to mysqld.cnf file working:\nYou must modify a current MySQL user account to connect from the remote server rather than localhost if you intend to connect to the database using that account from your remote host. Access the MySQL client in this manner when logged in as the root MySQL account or some other privileged user:\n\nStep-2: Creating new user and giving access priveleges\n\nType the following command to create a new user that will accept connections from remote host only:\nGive the user the rights that are necessary for your requirements.\nUse the FLUSH PRIVILEGES command after that to clear the memory used:\nexit your MySQL client:\nIf a firewall set up on the database server being used. To enable traffic to MySQL, you have to open the port 3306, the default port for MySQL.\nUsing the following command, you may give a certain computer exclusive access to connect to the database remotely if you intend to gain access to the server from that machine only. Ensure that remote IP address is changed to the precise IP of the device you wish to connect to:\nYou can use this command to provide other machines temporary access to the database if you ever need to use it from another system. Just make sure to provide each IP address's location.\nAs an alternative, you may use the command below to permit connection to your database from any other IP address:\nCaution: Anybody will be able to access your MySQL database with this command. If your database contains any sensitive information, do not execute it.\nThereafter, try remote database access from a different machine.\nIt should be noted that you must try to open database using the computer associated with the specified IP address if you created a firewall rule to only accept connections from that address.\n\nConclusion\n\nNow, as we have configured the required settings on in MySQL and can access it remotely from any IP, then bind-address rule in the configuration was the problem if you can access your database. Worth noting that setting it as 0.0.0.0 makes your server vulnerable as it accepts connections from all IP addresses.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "level": 4,
+      "content": "When a website or application initially opens, database backend and server are typically hosted on the common system. However over time, this setup may become overwhelming and hard to scale. By creating a remote database, which enables the database and server to develop separately on their own machines, it is easy to split these functions.\nThe most typical issues that clients face is when trying to set up a remote MySQL database are fact that by default a MySQL server is only setup to search for local connections. The setting configuration will not function for remote database configuration since MySQL has to search for an external IP address, so that server may be accessed."
+    },
+    {
+      "heading": "Prerequisite",
+      "level": 4,
+      "content": "You need to have the following setup on your system and knowledge of using them:\nAn Ubuntu 20.04 server\nMySQL installed on your Ubuntu system\nKnowledge of CLI"
+    },
+    {
+      "heading": "Step-1: Changing the bind address",
+      "level": 4,
+      "content": "To enable remote access, open the mysqld.cnf file:\nMove down to the bind-address directive. It will look like this:\nSave the file using CTRL + X, Y, then press ENTER. After, making the required changes.\nAfter this restart MySQL, to see changes you made to mysqld.cnf file working:\nYou must modify a current MySQL user account to connect from the remote server rather than localhost if you intend to connect to the database using that account from your remote host. Access the MySQL client in this manner when logged in as the root MySQL account or some other privileged user:"
+    },
+    {
+      "heading": "Step-2: Creating new user and giving access priveleges",
+      "level": 4,
+      "content": "Type the following command to create a new user that will accept connections from remote host only:\nGive the user the rights that are necessary for your requirements.\nUse the FLUSH PRIVILEGES command after that to clear the memory used:\nexit your MySQL client:\nIf a firewall set up on the database server being used. To enable traffic to MySQL, you have to open the port 3306, the default port for MySQL.\nUsing the following command, you may give a certain computer exclusive access to connect to the database remotely if you intend to gain access to the server from that machine only. Ensure that remote IP address is changed to the precise IP of the device you wish to connect to:\nYou can use this command to provide other machines temporary access to the database if you ever need to use it from another system. Just make sure to provide each IP address's location.\nAs an alternative, you may use the command below to permit connection to your database from any other IP address:\nCaution: Anybody will be able to access your MySQL database with this command. If your database contains any sensitive information, do not execute it.\nThereafter, try remote database access from a different machine.\nIt should be noted that you must try to open database using the computer associated with the specified IP address if you created a firewall rule to only accept connections from that address."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 4,
+      "content": "Now, as we have configured the required settings on in MySQL and can access it remotely from any IP, then bind-address rule in the configuration was the problem if you can access your database. Worth noting that setting it as 0.0.0.0 makes your server vulnerable as it accepts connections from all IP addresses."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-enable-remote-access-on-mysql",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-git-repository-using-linux-cli",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-mount-a-s3-bucket-on-linux-instance"
+  ]
+}

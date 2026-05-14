@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-a-new-user-and-manage-permissions-in-mysql",
+  "title": "How to create a new user and manage permissions in MySQL? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-create-a-new-user-and-manage-permissions-in-mysql",
+  "topic_path": [
+    "tutorials",
+    "how-to-create-a-new-user-and-manage-permissions-in-mysql"
+  ],
+  "category": "tutorials",
+  "content": "In this tutorial, we will learn how to create and manage new and existing users using CLI (command line interface). These commands will function on any platform.\nThere are certain prerequisites that need to be met before you begin:\nAn Ubuntu 20.04 server\nMySQL installed on your Ubuntu system\nKnowledge of CLI\n\nGet Sarted\n\n1. Follow these steps to setup a password-based access by creating an account to login:\n2. Check access levels of existing accounts by using the below command:\n3. To setup a password for root account, use the below command.\nOr if you have an older version try:\n4. Now, check the list of existing accounts to confirm.\n5. Follow these steps for making a separate user access than root.\nOr if you have a password setup, use:\n6. Type this command to create a user.\nAgain, if you have an older version, try:\n7. To grant suitable privileges to your user, type the following command:\n8. Exit mysql.\nIn this tutorial, we have created a new user and granted privileges to the user in MySQL client. These commands will work on any operating system and let you manage the user in MySQL.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "In this tutorial, we will learn how to create and manage new and existing users using CLI (command line interface). These commands will function on any platform.\nThere are certain prerequisites that need to be met before you begin:\nAn Ubuntu 20.04 server\nMySQL installed on your Ubuntu system\nKnowledge of CLI"
+    },
+    {
+      "heading": "Get Sarted",
+      "level": 3,
+      "content": "1. Follow these steps to setup a password-based access by creating an account to login:\n2. Check access levels of existing accounts by using the below command:\n3. To setup a password for root account, use the below command.\nOr if you have an older version try:\n4. Now, check the list of existing accounts to confirm.\n5. Follow these steps for making a separate user access than root.\nOr if you have a password setup, use:\n6. Type this command to create a user.\nAgain, if you have an older version, try:\n7. To grant suitable privileges to your user, type the following command:\n8. Exit mysql.\nIn this tutorial, we have created a new user and granted privileges to the user in MySQL client. These commands will work on any operating system and let you manage the user in MySQL."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-a-new-user-and-manage-permissions-in-mysql",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-a-cli-with-python-fire-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-instance-with-terraform"
+  ]
+}

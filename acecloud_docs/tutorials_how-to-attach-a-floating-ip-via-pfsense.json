@@ -1,0 +1,63 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-attach-a-floating-ip-via-pfsense",
+  "title": "How to Attach a Floating IP via pfSense? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-attach-a-floating-ip-via-pfsense",
+  "topic_path": [
+    "tutorials",
+    "how-to-attach-a-floating-ip-via-pfsense"
+  ],
+  "category": "tutorials",
+  "content": "This SOP provides step-by-step instructions to configure pfSense firewall, including attaching and using a Floating IP via a dedicated network interface. This allows the internal VM to be reachable via public IP using 1:1 NAT.\n\nPre-requisites:\n\npfSense VM deployed and accessible\nFloating IP is available in the public pool\nVM created and reachable from pfSense LAN\n\nSTEPS TO FOLLOW:\n\nStep 1: Assign the New Public Interface to pfSense\n\nAttach a floating IP or public interface to the pfsense VM.\nAccess pfSense Web GUI:\nUse a VM (e.g., a Windows or Linux VM) that is created from the same internal VPC/subnet as pfSense's LAN interface\nOpen a browser on that VM via console\nGo to: https://<pfSense-LAN-IP>\nExample: https://192.168.7.1\nAccessing pfSense GUI in Browser\nLog in to the pfSense Web UI.\nGo to: Interfaces > Assignments\nUnder Available Network Ports, click Add next to the newly attached public (Floating IP) network interface.\n\nStep 2: Configure the New Interface (e.g., OPT1)\n\nNavigate to: Interfaces > OPT1 (or whatever the new interface is named)\nCheck Enable Interface.\nChange the description to a client-specific name, such as Client1_FloatingIP_Interface. (Optional)\nSet:\na. IPv4 Configuration Type: DHCP\nScroll down, click Save, then Apply Changes.\n\nStep 3: Create Firewall Rule to Allow Traffic on New Interface\n\nGo to: Firewall > Rules\nSelect the tab for the new interface (e.g., OPT1) and click + Add rule.\na. Action: Pass\nb. Interface: OPT1\nc. Source: Any\nd. Destination: Any\ne. Add Description: Allow Public Access for Client. (Optional)\nClick Save, then Apply Changes\nThis allows incoming traffic to the Floating IP for the client VM. You can restrict it to specific IPs later.\n\nStep 4: Configure 1:1 NAT to Internal VM\n\nNavigate to: Firewall > NAT > 1:1\nClick + Add\nFill in:\nInterface: OPT1(Newly added—eg windowsvm1)\nExternal Subnet IP: The Floating IP assigned via DHCP\nInternal IP: Private IP of the internal VM (e.g., 192.168.7.10)\nDescription: e.g., Client1_Floating_NAT\nClick Save, then Apply Changes\nThis sets up a 1:1 mapping between the public IP and the internal VM.\n\nStep 5: Validate Connectivity\n\nPing or browse to the Floating IP\nEnsure it forwards correctly to the internal VM (e.g., RDP, HTTP, SSH)\n\nAdditional Notes\n\nYou can configure multiple NAT rules if the client has more internal VMs and Floating IPs.\npfSense's firewall rules work similarly to Security Groups — restrict access as needed by source IP, port, or protocol.\nEnsure that the internal VM has pfSense's LAN IP as the gateway.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This SOP provides step-by-step instructions to configure pfSense firewall, including attaching and using a Floating IP via a dedicated network interface. This allows the internal VM to be reachable via public IP using 1:1 NAT."
+    },
+    {
+      "heading": "Pre-requisites:",
+      "level": 2,
+      "content": "pfSense VM deployed and accessible\nFloating IP is available in the public pool\nVM created and reachable from pfSense LAN"
+    },
+    {
+      "heading": "STEPS TO FOLLOW:",
+      "level": 2,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Assign the New Public Interface to pfSense",
+      "level": 3,
+      "content": "Attach a floating IP or public interface to the pfsense VM.\nAccess pfSense Web GUI:\nUse a VM (e.g., a Windows or Linux VM) that is created from the same internal VPC/subnet as pfSense's LAN interface\nOpen a browser on that VM via console\nGo to: https://<pfSense-LAN-IP>\nExample: https://192.168.7.1\nAccessing pfSense GUI in Browser\nLog in to the pfSense Web UI.\nGo to: Interfaces > Assignments\nUnder Available Network Ports, click Add next to the newly attached public (Floating IP) network interface."
+    },
+    {
+      "heading": "Step 2: Configure the New Interface (e.g., OPT1)",
+      "level": 3,
+      "content": "Navigate to: Interfaces > OPT1 (or whatever the new interface is named)\nCheck Enable Interface.\nChange the description to a client-specific name, such as Client1_FloatingIP_Interface. (Optional)\nSet:\na. IPv4 Configuration Type: DHCP\nScroll down, click Save, then Apply Changes."
+    },
+    {
+      "heading": "Step 3: Create Firewall Rule to Allow Traffic on New Interface",
+      "level": 3,
+      "content": "Go to: Firewall > Rules\nSelect the tab for the new interface (e.g., OPT1) and click + Add rule.\na. Action: Pass\nb. Interface: OPT1\nc. Source: Any\nd. Destination: Any\ne. Add Description: Allow Public Access for Client. (Optional)\nClick Save, then Apply Changes\nThis allows incoming traffic to the Floating IP for the client VM. You can restrict it to specific IPs later."
+    },
+    {
+      "heading": "Step 4: Configure 1:1 NAT to Internal VM",
+      "level": 3,
+      "content": "Navigate to: Firewall > NAT > 1:1\nClick + Add\nFill in:\nInterface: OPT1(Newly added—eg windowsvm1)\nExternal Subnet IP: The Floating IP assigned via DHCP\nInternal IP: Private IP of the internal VM (e.g., 192.168.7.10)\nDescription: e.g., Client1_Floating_NAT\nClick Save, then Apply Changes\nThis sets up a 1:1 mapping between the public IP and the internal VM."
+    },
+    {
+      "heading": "Step 5: Validate Connectivity",
+      "level": 3,
+      "content": "Ping or browse to the Floating IP\nEnsure it forwards correctly to the internal VM (e.g., RDP, HTTP, SSH)"
+    },
+    {
+      "heading": "Additional Notes",
+      "level": 2,
+      "content": "You can configure multiple NAT rules if the client has more internal VMs and Floating IPs.\npfSense's firewall rules work similarly to Security Groups — restrict access as needed by source IP, port, or protocol.\nEnsure that the internal VM has pfSense's LAN IP as the gateway."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-attach-a-floating-ip-via-pfsense",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pfsense-from-iso-on-acecloud",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-configure-ssl-certificates-in-apache"
+  ]
+}

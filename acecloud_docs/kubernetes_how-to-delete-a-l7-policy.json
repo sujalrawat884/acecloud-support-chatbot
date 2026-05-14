@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-l7-policy",
+  "title": "How to Delete a L7 Policy? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-delete-a-l7-policy",
+  "topic_path": [
+    "kubernetes",
+    "how-to-delete-a-l7-policy"
+  ],
+  "category": "kubernetes",
+  "content": "To delete a L7 Policy in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to delete L7 Policy.\nStep 6: Go to Listener tab and click on the listener's name for which you want to delete L7 Policy.\nStep 7: Go to the L7 Policies tab and click on three dots against the policy you want to delete.\nStep 8: Click on Delete L7 Policy.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a L7 Policy in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to delete L7 Policy.\nStep 6: Go to Listener tab and click on the listener's name for which you want to delete L7 Policy.\nStep 7: Go to the L7 Policies tab and click on three dots against the policy you want to delete.\nStep 8: Click on Delete L7 Policy."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-l7-policy",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-l7-policy-overview"
+  ]
+}

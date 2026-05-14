@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-a-cluster-overview",
+  "title": "How to View a Cluster Overview? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-view-a-cluster-overview",
+  "topic_path": [
+    "kubernetes",
+    "how-to-view-a-cluster-overview"
+  ],
+  "category": "kubernetes",
+  "content": "To view a cluster overview, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view the overview.\nStep 4: Here, you can view the cluster overview.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view a cluster overview, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view the overview.\nStep 4: Here, you can view the cluster overview."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-yaml-file",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-download-a-kubeconfig-file"
+  ]
+}

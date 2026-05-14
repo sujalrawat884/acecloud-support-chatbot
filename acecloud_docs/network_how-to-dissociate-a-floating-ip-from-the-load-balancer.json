@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-dissociate-a-floating-ip-from-the-load-balancer",
+  "title": "How to dissociate a floating IP from the load balancer? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-dissociate-a-floating-ip-from-the-load-balancer",
+  "topic_path": [
+    "network",
+    "how-to-dissociate-a-floating-ip-from-the-load-balancer"
+  ],
+  "category": "network",
+  "content": "To dissociate a floating IP from the load balancer, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Choose the load balancer in which you want to dissociate a floating IP, click on Actions, and choose Dissociate Floating IP from the drop-down.\nStep 4: Click Confirm to dissociate the floating IP.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To dissociate a floating IP from the load balancer, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Choose the load balancer in which you want to dissociate a floating IP, click on Actions, and choose Dissociate Floating IP from the drop-down.\nStep 4: Click Confirm to dissociate the floating IP."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-delete-a-pool",
+    "https://docs.acecloud.ai/knowledge-base/network/how-do-i-troubleshoot-internal-to-external-targets-brute-force-attack"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-static-ip-on-ubuntu",
+  "title": "How to configure static IP on Ubuntu? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-configure-static-ip-on-ubuntu",
+  "topic_path": [
+    "tutorials",
+    "how-to-configure-static-ip-on-ubuntu"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThis is a step-by-step tutorial on how to configure a static IP address on an Ubuntu server using netplan and a desktop computer with NetworkManager. For servers, a static IP address is advised since it is more reliable than a dynamic IP address assigned by a DHCP server.\nSome service providers may provide two separate customers the same IP address due to a lack of IP addresses or to cut costs. In this case, the customer might face some connection issues. While static IP numbers are user-specific, they do not result in the same issues, but you should still be cautious because your IP address might be used inappropriately in a number of ways.\nAll recent Ubuntu releases, including the most current are compatible with this guide. Both the GUI and command line methods for setting a static IP address that Ubuntu provides are discussed here.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nAn ubuntu system or server\nRoot privilege or access via sudo command\n\nGet Started\n\nStep-1: Accessing the .yaml file\n\nType the following command to check the name of your system network interface:\nType the following command to go to the netplan directory:\nType the following command to list the files in the netplan directory:\n\nStep-2: Changing the network configuration in .yaml file\n\nType the following command to open the configuration file, replace the file name with your .yaml file:\nChange the following configurations in the file.\nAfter making the modifications shown above, press ctrl+x then Y and press enter to save the changes done.\nApply the changes using the following command:\nType the following command to verify the changes and network configuration.\n\nConclusion\n\nNow you can access your Ubuntu server using the static IP you have set in this process. You can also set up multiple IPs using this process.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "This is a step-by-step tutorial on how to configure a static IP address on an Ubuntu server using netplan and a desktop computer with NetworkManager. For servers, a static IP address is advised since it is more reliable than a dynamic IP address assigned by a DHCP server.\nSome service providers may provide two separate customers the same IP address due to a lack of IP addresses or to cut costs. In this case, the customer might face some connection issues. While static IP numbers are user-specific, they do not result in the same issues, but you should still be cautious because your IP address might be used inappropriately in a number of ways.\nAll recent Ubuntu releases, including the most current are compatible with this guide. Both the GUI and command line methods for setting a static IP address that Ubuntu provides are discussed here."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nAn ubuntu system or server\nRoot privilege or access via sudo command"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step-1: Accessing the .yaml file",
+      "level": 4,
+      "content": "Type the following command to check the name of your system network interface:\nType the following command to go to the netplan directory:\nType the following command to list the files in the netplan directory:"
+    },
+    {
+      "heading": "Step-2: Changing the network configuration in .yaml file",
+      "level": 4,
+      "content": "Type the following command to open the configuration file, replace the file name with your .yaml file:\nChange the following configurations in the file.\nAfter making the modifications shown above, press ctrl+x then Y and press enter to save the changes done.\nApply the changes using the following command:\nType the following command to verify the changes and network configuration."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Now you can access your Ubuntu server using the static IP you have set in this process. You can also set up multiple IPs using this process."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-static-ip-on-ubuntu",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-additional-ssh-keys-to-your-public-cloud-instance",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-a-cli-with-python-fire-on-ubuntu-22.04"
+  ]
+}

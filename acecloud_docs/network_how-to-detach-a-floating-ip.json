@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-detach-a-floating-ip",
+  "title": "How to detach a floating IP? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-detach-a-floating-ip",
+  "topic_path": [
+    "network",
+    "how-to-detach-a-floating-ip"
+  ],
+  "category": "network",
+  "content": "To detach a floating IP, follow the steps below:\nStep 1: Login with your username and password.\nStep 2: From the left navigation, select Networks and then select Floating IP.\nStep 3: Select the IP Address, click on the drop-down menu, and choose Detach IP from Instance.\nStep 4: Confirm the IP Address and click on Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To detach a floating IP, follow the steps below:\nStep 1: Login with your username and password.\nStep 2: From the left navigation, select Networks and then select Floating IP.\nStep 3: Select the IP Address, click on the drop-down menu, and choose Detach IP from Instance.\nStep 4: Confirm the IP Address and click on Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-block-all-the-outbound-traffic-while-allowing-ssh-connections",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group"
+  ]
+}

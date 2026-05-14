@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-access-postgresql-image",
+  "title": "How to access PostgreSQL Image? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-access-postgresql-image",
+  "topic_path": [
+    "tutorials",
+    "how-to-access-postgresql-image"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPostgreSQL, also termed as Postgres, can be considered as a more efficient and relied upon open-source relational database management system (RDBMS) which enables extensibility and SQL compliance. PostgreSQL initially evolved from Ingres database but later named as PostgreSQL to define its support for SQL.\nThousands of businesses utilize PostgreSQL to support payment transactions, heavy website traffic, e-commerce systems, etc. You can also add your own unique functions that you've created using a variety of programming languages, including Java, Python, C++, and others.\n\nConfiguring Remote Connections for Hosts\n\nUbuntu's PostgreSQL 13 default installation only allows connections from localhost. Ideally, distant clients would connect to a central database server in a production environment, but only over a private network. (LAN). In this article, you will find steps to establish remote connections to local hosts using PostgreSQL image file.\n1. Complete SSH using your machine IP Address, then login using your credentials for the PostgreSQL server.\n2. Your local machine contains the username and password for the PostgreSQL database.\n3. In the local machine, postgresql.service has been renamed to bitnami.postgresql.service for establishing remote connection. For enabling remote connection, navigate to PostgreSQL directory which is stored at opt/bitnami/postgresql/conf, and edit PostgreSQL configuration file.\n4. Inside PostgreSQL configuration file, you can find Listen address for remotely accessing database, change the Listen address to any particular IP address for connections to a remote server, by default it is set as \"*\" which means accessible from all servers.\n5. Also configure PostgreSQL to accept remote connections from allowed hosts.\n6. After updating the required changes, restart the PostgreSQL service.\n7. Check for status of PostgreSQL service, it will active and running.\nWe recommend using a security group and allowing remote access only to that subnet.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "PostgreSQL, also termed as Postgres, can be considered as a more efficient and relied upon open-source relational database management system (RDBMS) which enables extensibility and SQL compliance. PostgreSQL initially evolved from Ingres database but later named as PostgreSQL to define its support for SQL.\nThousands of businesses utilize PostgreSQL to support payment transactions, heavy website traffic, e-commerce systems, etc. You can also add your own unique functions that you've created using a variety of programming languages, including Java, Python, C++, and others."
+    },
+    {
+      "heading": "Configuring Remote Connections for Hosts",
+      "level": 3,
+      "content": "Ubuntu's PostgreSQL 13 default installation only allows connections from localhost. Ideally, distant clients would connect to a central database server in a production environment, but only over a private network. (LAN). In this article, you will find steps to establish remote connections to local hosts using PostgreSQL image file.\n1. Complete SSH using your machine IP Address, then login using your credentials for the PostgreSQL server.\n2. Your local machine contains the username and password for the PostgreSQL database.\n3. In the local machine, postgresql.service has been renamed to bitnami.postgresql.service for establishing remote connection. For enabling remote connection, navigate to PostgreSQL directory which is stored at opt/bitnami/postgresql/conf, and edit PostgreSQL configuration file.\n4. Inside PostgreSQL configuration file, you can find Listen address for remotely accessing database, change the Listen address to any particular IP address for connections to a remote server, by default it is set as \"*\" which means accessible from all servers.\n5. Also configure PostgreSQL to accept remote connections from allowed hosts.\n6. After updating the required changes, restart the PostgreSQL service.\n7. Check for status of PostgreSQL service, it will active and running.\nWe recommend using a security group and allowing remote access only to that subnet."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-access-postgresql-image",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-employ-docker-containers",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-add-and-delete-users-on-ubuntu-20.04"
+  ]
+}

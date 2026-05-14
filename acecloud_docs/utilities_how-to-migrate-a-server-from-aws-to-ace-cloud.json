@@ -1,0 +1,79 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/utilities/how-to-migrate-a-server-from-aws-to-ace-cloud",
+  "title": "How to Migrate a Server from AWS to Ace Cloud? | Utilities | Knowledge Base",
+  "path": "/knowledge-base/utilities/how-to-migrate-a-server-from-aws-to-ace-cloud",
+  "topic_path": [
+    "utilities",
+    "how-to-migrate-a-server-from-aws-to-ace-cloud"
+  ],
+  "category": "utilities",
+  "content": "This document outlines the step-by-step process of migrating a Ubuntu server from AWS to Ace Cloud.\n\nStep 1: Create a Bucket in AWS\n\na. Navigate to the AWS Management Console.\nb. Select S3 from the list of services.\nc. Click on Create Bucket.\n\nStep 2: Name the Bucket and Enable ACLs\n\na. Give your bucket a unique name.\nb. Under Object Ownership, choose ACLs enabled.\nc. Click Next to proceed.\n\nStep 3: Configure Permissions for the Bucket\n\na. Go to the Permissions tab.\nb. Scroll down to the Access Control List (ACL) section and click on Edit.\nc. Click on Add grantee.\nd. Provide the below permission and grantee ID for your region.\nREAD_ACP (In the Amazon S3 console, Bucket ACL should have the Read permission)\nWRITE (In the Amazon S3 console, Objects should have the Write permission)\nNote: Click here to find the grantee ID for your region.\ne. Review the settings and click on Create Bucket.\n\nStep 4: Set Up AWS CLI on the Server\n\nInstall and configure AWS CLI on the server where you want to temporarily store your server image.\na. Run the below commands to install AWS CLI:\nb. Run the following command to configure AWS CLI:\nc. Enter your AWS credentials and set the default region.\nd. Run the below command to find your bucket:\n\nStep 5: Export the VM to the S3 Bucket\n\na. Run the below command to export your Ubuntu server as an image to the S3 bucket created in Step 1:\nGet the instance ID from the instance overview.\nb. To see the progress and state of VM export, use the command below. Make changes to the export ID given by the previous command.\n\nStep 6: Download the VM Image to the Server\n\nOnce the export task is complete, download the VM image to the server using the following command:\n\nStep 7: Install OpenStack CLI\n\nOn the same server, install the OpenStack CLI using the below command:\n\nStep 8: Download RC File\n\nYou need an RC file to work with OpenStack CLI. This file contains the environment variables necessary to interact with your OpenStack environment.\nTo download the RC file, follow the below steps:\na. Log in to the Customer portal.\nb. Navigate to Services and then click on My Services.\nc. Click on your project.\nd. Click on Utilities, then on User.\ne. Click on Create User.\nf. Enter the Username and Description for the user and click on Create User.\ng. Click on Download to save the user credential.\nh. Login to the horizon portal with the credential created above.\ni. Click on the region in the top-left corner and select the region.\nj. Click on the user icon in the top-right corner.\nk. Click on OpenStack RC File to download the RC file.\n\nStep 9: Upload the RC File to the Server\n\na. Transfer the downloaded RC file to the server where OpenStack CLI is installed.\nb. You can use scp or any other file transfer method.\n\nStep 10: Source the RC File and Upload the Image\n\na. Source the RC file to load the environment variables using the below command:\nNote: Enter the path location in place of </path/to/<RCFileName>>\nb. Use the following command to upload the image downloaded from the AWS S3 bucket to Ace Cloud:\nAs per volume size, it will take time. Once it is active, launch a VM.\nc. Check image status using the below command:\n\nStep 11: Launch a VM with the Uploaded Image\n\na. Navigate to Compute and then click on Instances. Here, you can view the list of all instances.\nb. Click on Create Instance.\nc. Enter the instance details and hit Next.\nd. Click on Select Source, then select Image from the Boot Source drop-down.\ne. Click on Custom Images and select your image.\nf. Select Flavor and hit Next.\ng. Select the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nh. Choose a network of your own choice. Select the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\ni. Review the details and click on Launch Instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This document outlines the step-by-step process of migrating a Ubuntu server from AWS to Ace Cloud."
+    },
+    {
+      "heading": "Step 1: Create a Bucket in AWS",
+      "level": 3,
+      "content": "a. Navigate to the AWS Management Console.\nb. Select S3 from the list of services.\nc. Click on Create Bucket."
+    },
+    {
+      "heading": "Step 2: Name the Bucket and Enable ACLs",
+      "level": 3,
+      "content": "a. Give your bucket a unique name.\nb. Under Object Ownership, choose ACLs enabled.\nc. Click Next to proceed."
+    },
+    {
+      "heading": "Step 3: Configure Permissions for the Bucket",
+      "level": 3,
+      "content": "a. Go to the Permissions tab.\nb. Scroll down to the Access Control List (ACL) section and click on Edit.\nc. Click on Add grantee.\nd. Provide the below permission and grantee ID for your region.\nREAD_ACP (In the Amazon S3 console, Bucket ACL should have the Read permission)\nWRITE (In the Amazon S3 console, Objects should have the Write permission)\nNote: Click here to find the grantee ID for your region.\ne. Review the settings and click on Create Bucket."
+    },
+    {
+      "heading": "Step 4: Set Up AWS CLI on the Server",
+      "level": 3,
+      "content": "Install and configure AWS CLI on the server where you want to temporarily store your server image.\na. Run the below commands to install AWS CLI:\nb. Run the following command to configure AWS CLI:\nc. Enter your AWS credentials and set the default region.\nd. Run the below command to find your bucket:"
+    },
+    {
+      "heading": "Step 5: Export the VM to the S3 Bucket",
+      "level": 3,
+      "content": "a. Run the below command to export your Ubuntu server as an image to the S3 bucket created in Step 1:\nGet the instance ID from the instance overview.\nb. To see the progress and state of VM export, use the command below. Make changes to the export ID given by the previous command."
+    },
+    {
+      "heading": "Step 6: Download the VM Image to the Server",
+      "level": 3,
+      "content": "Once the export task is complete, download the VM image to the server using the following command:"
+    },
+    {
+      "heading": "Step 7: Install OpenStack CLI",
+      "level": 3,
+      "content": "On the same server, install the OpenStack CLI using the below command:"
+    },
+    {
+      "heading": "Step 8: Download RC File",
+      "level": 3,
+      "content": "You need an RC file to work with OpenStack CLI. This file contains the environment variables necessary to interact with your OpenStack environment.\nTo download the RC file, follow the below steps:\na. Log in to the Customer portal.\nb. Navigate to Services and then click on My Services.\nc. Click on your project.\nd. Click on Utilities, then on User.\ne. Click on Create User.\nf. Enter the Username and Description for the user and click on Create User.\ng. Click on Download to save the user credential.\nh. Login to the horizon portal with the credential created above.\ni. Click on the region in the top-left corner and select the region.\nj. Click on the user icon in the top-right corner.\nk. Click on OpenStack RC File to download the RC file."
+    },
+    {
+      "heading": "Step 9: Upload the RC File to the Server",
+      "level": 3,
+      "content": "a. Transfer the downloaded RC file to the server where OpenStack CLI is installed.\nb. You can use scp or any other file transfer method."
+    },
+    {
+      "heading": "Step 10: Source the RC File and Upload the Image",
+      "level": 3,
+      "content": "a. Source the RC file to load the environment variables using the below command:\nNote: Enter the path location in place of </path/to/<RCFileName>>\nb. Use the following command to upload the image downloaded from the AWS S3 bucket to Ace Cloud:\nAs per volume size, it will take time. Once it is active, launch a VM.\nc. Check image status using the below command:"
+    },
+    {
+      "heading": "Step 11: Launch a VM with the Uploaded Image",
+      "level": 3,
+      "content": "a. Navigate to Compute and then click on Instances. Here, you can view the list of all instances.\nb. Click on Create Instance.\nc. Enter the instance details and hit Next.\nd. Click on Select Source, then select Image from the Boot Source drop-down.\ne. Click on Custom Images and select your image.\nf. Select Flavor and hit Next.\ng. Select the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nh. Choose a network of your own choice. Select the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\ni. Review the details and click on Launch Instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-migrate-a-server-from-aws-to-ace-cloud",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-do-you-upload-a-custom-image-to-glance-in-openstack",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-schedule-a-backup-in-ace-public-cloud-backup-center"
+  ]
+}

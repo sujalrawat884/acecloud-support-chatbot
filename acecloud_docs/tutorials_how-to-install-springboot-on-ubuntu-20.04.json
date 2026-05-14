@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-springboot-on-ubuntu-20.04",
+  "title": "How to install Springboot on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-springboot-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-springboot-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nSpring Boot is a well-known Java-based framework for building web applications. It provides an easy and fast way to create production-grade and stand-alone Spring-based applications that can be run on your Ubuntu 20.04 system. In this guide, we will show you how to install Spring Boot on Ubuntu version 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI\n\nGet Started\n\nStep 1: Spring Boot requires Java to be installed on your system. You can install it by running the following command in the terminal.\nWhen prompted to continue, enter 'y'.\nStep 2: Install zip and unzip packages.\nStep 3: Install SDKMAN!, a program that allows you to manage \"candidates\"—concurrent versions of several SDKs. It enables the installation of JVM-based SDKs for languages like Java, Kotlin, and Ceylon, etc. Additionally, it supports Maven, Gradle, Spring Boot, and several other tools.\nStep 4: Follow the instruction printed on the console and enter into the terminal.\nNote: You can simply copy and enter the command given on the terminal or type the command mentioned above, where you can enter your own username in place of Ubuntu.\nStep 5: Verify SDKMAN! installation.\nStep 6: Install Spring CLI.\n\nConclusion\n\nSpring Boot is a powerful Java-based framework that can help you develop web applications quickly and easily. With the steps outlined in this guide, you can install Spring Boot on your Ubuntu 20.04 system and start building your web applications right away. Remember to keep your Spring Boot installation up to date to take advantage of the latest features and bug fixes.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Spring Boot is a well-known Java-based framework for building web applications. It provides an easy and fast way to create production-grade and stand-alone Spring-based applications that can be run on your Ubuntu 20.04 system. In this guide, we will show you how to install Spring Boot on Ubuntu version 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Spring Boot requires Java to be installed on your system. You can install it by running the following command in the terminal.\nWhen prompted to continue, enter 'y'.\nStep 2: Install zip and unzip packages.\nStep 3: Install SDKMAN!, a program that allows you to manage \"candidates\"—concurrent versions of several SDKs. It enables the installation of JVM-based SDKs for languages like Java, Kotlin, and Ceylon, etc. Additionally, it supports Maven, Gradle, Spring Boot, and several other tools.\nStep 4: Follow the instruction printed on the console and enter into the terminal.\nNote: You can simply copy and enter the command given on the terminal or type the command mentioned above, where you can enter your own username in place of Ubuntu.\nStep 5: Verify SDKMAN! installation.\nStep 6: Install Spring CLI."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Spring Boot is a powerful Java-based framework that can help you develop web applications quickly and easily. With the steps outlined in this guide, you can install Spring Boot on your Ubuntu 20.04 system and start building your web applications right away. Remember to keep your Spring Boot installation up to date to take advantage of the latest features and bug fixes."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-springboot-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-slack-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-spyder-ide-in-ubuntu"
+  ]
+}

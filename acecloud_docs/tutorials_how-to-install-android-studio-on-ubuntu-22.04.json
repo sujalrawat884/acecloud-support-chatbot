@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-android-studio-on-ubuntu-22.04",
+  "title": "How to install Android Studio on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-android-studio-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-android-studio-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAmong the various tools available for developing Android is Android Studio. This multi-platform tool offers a variety of layouts for creating aesthetically pleasing GUIs, operates on a broad range of operating infrastructure, and has a ton of built-in capabilities. These features enabled this solution to displace the formerly well-liked Eclipse IDE tool.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Colour: Input\nGreen Colour: Output\n\nCommon prompts\n\nWhen using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Java Development Kit\nUse the following command to install Java Development Kit (JDK):\nStep 4: Install Android Studio\nExecute the Android Studio installation command as:\n\nConclusion\n\nOn Ubuntu 22.04, Snap can be used to install Android Studio.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Among the various tools available for developing Android is Android Studio. This multi-platform tool offers a variety of layouts for creating aesthetically pleasing GUIs, operates on a broad range of operating infrastructure, and has a ton of built-in capabilities. These features enabled this solution to displace the formerly well-liked Eclipse IDE tool."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Colour: Input\nGreen Colour: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "When using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Java Development Kit\nUse the following command to install Java Development Kit (JDK):\nStep 4: Install Android Studio\nExecute the Android Studio installation command as:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "On Ubuntu 22.04, Snap can be used to install Android Studio."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-android-studio-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-angular-on-ubuntu-20.04"
+  ]
+}

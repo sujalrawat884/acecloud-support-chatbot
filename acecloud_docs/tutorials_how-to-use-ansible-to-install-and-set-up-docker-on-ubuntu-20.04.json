@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-20.04",
+  "title": "How to Use Ansible to Install and Set Up Docker on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAnsible is a free tool for managing configuration that automates the installation and administration of software programs, infrastructure, and systems. It makes it easier to manage complicated infrastructure and automate tedious processes by using straightforward yet effective language to create and describe IT workflows.\nUsing Ansible to install Docker provides a reliable, scalable, and reproducible way to manage Docker installations on multiple servers, which can help reduce operational overhead and ensure consistency and reliability across your infrastructure.\nIn this tutorial, we will cover the steps required to use Ansible to install and set up Docker on Ubuntu 20.04.\n\nPrerequisites\n\nThere are some prerequisties that need to be met before you begin:\nUbuntu 20.04 server with SSH access\nUser with sudo privileges\nAn SSH key pair for authentication with the remote server\nStable internet connection\n\nGet Started\n\nStep 1: Update and upgrade the system's packages and software.\nStep 2: Install Ansible on your local machine.\nStep 3: Create an Ansible playbook file. In this example, we will name it docker.yml.\nStep 4: Open the docker.yml file in your preferred text editor and paste the following code:\nThe code above performs the following tasks:\nInstalls dependencies needed for Docker installation\nAdds Docker's GPG key\nAdds Docker repository\nInstalls Docker\nAdds the current user to the Docker group\nStarts the Docker service\nStep 5: Save and close the docker.yml file.\nStep 6: Create an Ansible inventory file. In this example, we will name it inventory.ini.\nStep 7: Open the inventory.ini file in your preferred text editor and add the IP address of the target Ubuntu 20.04 machine., username, and key pair file name.\nStep 8: Save and close the inventory.ini file.\nStep 9: Run the Ansible playbook.\nStep 10: Initiate the connection to the remote server.\nssh -i <Key_Pair.pem> <username>@<ip address>\nStep 11: After the playbook finishes executing, verify that Docker is installed and running on the target machine by running the following command:\n\nConclusion\n\nBy following the steps outlined in this tutorial, you can quickly and easily install Docker on Ubuntu 20.04 using Ansible and take advantage of the many benefits that Docker provides for application deployment and man",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Ansible is a free tool for managing configuration that automates the installation and administration of software programs, infrastructure, and systems. It makes it easier to manage complicated infrastructure and automate tedious processes by using straightforward yet effective language to create and describe IT workflows.\nUsing Ansible to install Docker provides a reliable, scalable, and reproducible way to manage Docker installations on multiple servers, which can help reduce operational overhead and ensure consistency and reliability across your infrastructure.\nIn this tutorial, we will cover the steps required to use Ansible to install and set up Docker on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are some prerequisties that need to be met before you begin:\nUbuntu 20.04 server with SSH access\nUser with sudo privileges\nAn SSH key pair for authentication with the remote server\nStable internet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update and upgrade the system's packages and software.\nStep 2: Install Ansible on your local machine.\nStep 3: Create an Ansible playbook file. In this example, we will name it docker.yml.\nStep 4: Open the docker.yml file in your preferred text editor and paste the following code:\nThe code above performs the following tasks:\nInstalls dependencies needed for Docker installation\nAdds Docker's GPG key\nAdds Docker repository\nInstalls Docker\nAdds the current user to the Docker group\nStarts the Docker service\nStep 5: Save and close the docker.yml file.\nStep 6: Create an Ansible inventory file. In this example, we will name it inventory.ini.\nStep 7: Open the inventory.ini file in your preferred text editor and add the IP address of the target Ubuntu 20.04 machine., username, and key pair file name.\nStep 8: Save and close the inventory.ini file.\nStep 9: Run the Ansible playbook.\nStep 10: Initiate the connection to the remote server.\nssh -i <Key_Pair.pem> <username>@<ip address>\nStep 11: After the playbook finishes executing, verify that Docker is installed and running on the target machine by running the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "By following the steps outlined in this tutorial, you can quickly and easily install Docker on Ubuntu 20.04 using Ansible and take advantage of the many benefits that Docker provides for application deployment and man"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-ssh-terminal-through-mobaxterm-and-putty-in-windows",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-view-system-users-on-ubuntu-20.04"
+  ]
+}

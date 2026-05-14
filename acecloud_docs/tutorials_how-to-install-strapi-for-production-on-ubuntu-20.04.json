@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-strapi-for-production-on-ubuntu-20.04",
+  "title": "How to install Strapi for Production on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-strapi-for-production-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-strapi-for-production-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nStrapi was built using JavaScript to create an open-source, headless Content Management System (CMS). Like other headless CMSs, Strapi is delivered without a front end. Instead, it uses an API that lets you design your own content architecture. Strapi also provides numerous ways to develop your website, integrating with well-known frameworks like React and Next.js. Additionally, you can use GraphQL or a REST API to consume an API.\nWe will be installing Strapi and setting up a production environment in this tutorial so that you can start producing content. In its development mode, Strapi uses SQLite, but you can set it up to utilize PostgreSQL instead.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system with at least 2 CPU cores and 4GB ram as recommended by Strapi.\nNon-root sudo user privileges.\nNode.js version 16.xx or higher must be installed on your machine. Configure it using our Node.js Guide.\nPostgreSQL must be installed on your machine. Configure it using our PostgreSQL Guide.\nNginx must be installed and configured as a reverse proxy. Configure it using our Nginx Guide.\n\nGet Started\n\nStep 1: Create a database using Postgres\n\nAny project using Strapi needs a database. It currently supports PostgreSQL, MariaDB, MySQL, and SQLite. You cannot link an existing database to your Strapi installation instance because Strapi requires a new database. First, create a database and add a new user to it.\nThen, set a strong password for this PostgreSQL user which will allow Strapi to connect to your database. For doing so, go to the PostgreSQL terminal prompt.\nNow, update the user profile with a password of your choice and exit the prompt.\n\nStep 2: Strapi Installation on Your Machine\n\nAfter the creation of your database and credentials, you can start installing Strapi on your machine.\nConfirm your installation. Then, choose custom installation settings and fill in the following options.\nYou can begin building your Strapi project as soon as the installation is finished by changing your directory to \"my-project\" and executing the following command. With this command, your Strapi project will be created, along with the Strapi admin UI.\nYour Strapi server is now ready for testing. To directly start your Strapi server, enter the following command.\n\nConclusion\n\nYou have successfully set up a production environment for Strapi using a PostgreSQL database. Additionally, you utilized an Nginx reverse proxy to deliver your Strapi application.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Strapi was built using JavaScript to create an open-source, headless Content Management System (CMS). Like other headless CMSs, Strapi is delivered without a front end. Instead, it uses an API that lets you design your own content architecture. Strapi also provides numerous ways to develop your website, integrating with well-known frameworks like React and Next.js. Additionally, you can use GraphQL or a REST API to consume an API.\nWe will be installing Strapi and setting up a production environment in this tutorial so that you can start producing content. In its development mode, Strapi uses SQLite, but you can set it up to utilize PostgreSQL instead."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system with at least 2 CPU cores and 4GB ram as recommended by Strapi.\nNon-root sudo user privileges.\nNode.js version 16.xx or higher must be installed on your machine. Configure it using our Node.js Guide.\nPostgreSQL must be installed on your machine. Configure it using our PostgreSQL Guide.\nNginx must be installed and configured as a reverse proxy. Configure it using our Nginx Guide."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Create a database using Postgres",
+      "level": 3,
+      "content": "Any project using Strapi needs a database. It currently supports PostgreSQL, MariaDB, MySQL, and SQLite. You cannot link an existing database to your Strapi installation instance because Strapi requires a new database. First, create a database and add a new user to it.\nThen, set a strong password for this PostgreSQL user which will allow Strapi to connect to your database. For doing so, go to the PostgreSQL terminal prompt.\nNow, update the user profile with a password of your choice and exit the prompt."
+    },
+    {
+      "heading": "Step 2: Strapi Installation on Your Machine",
+      "level": 3,
+      "content": "After the creation of your database and credentials, you can start installing Strapi on your machine.\nConfirm your installation. Then, choose custom installation settings and fill in the following options.\nYou can begin building your Strapi project as soon as the installation is finished by changing your directory to \"my-project\" and executing the following command. With this command, your Strapi project will be created, along with the Strapi admin UI.\nYour Strapi server is now ready for testing. To directly start your Strapi server, enter the following command."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully set up a production environment for Strapi using a PostgreSQL database. Additionally, you utilized an Nginx reverse proxy to deliver your Strapi application."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-strapi-for-production-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-steam-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-teamviewer-on-ubuntu-20.04"
+  ]
+}

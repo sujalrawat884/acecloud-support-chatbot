@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-add-a-node-group-in-a-cluster",
+  "title": "How to Add a Node Group in a Cluster? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-add-a-node-group-in-a-cluster",
+  "topic_path": [
+    "kubernetes",
+    "how-to-add-a-node-group-in-a-cluster"
+  ],
+  "category": "kubernetes",
+  "content": "To add a node group, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to add a node group.\nStep 4: Click the Compute tab.\nStep 5: Click Add Node Group.\nStep 6: Enter the details and click on Submit.\nName\nEnter name for worker node group.\nFlavor Type\nSelect your flavor type from the dropdown.\nFlavor Name\nSelect your flavor from the dropdown.\nQuantity\nEnter the number of worker nodes in a node group within the Kubernetes cluster.\nVolume\nEnter the storage volume attached to each node.\nSecurity Group\nSelect security group from the dropdown.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To add a node group, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to add a node group.\nStep 4: Click the Compute tab.\nStep 5: Click Add Node Group.\nStep 6: Enter the details and click on Submit.\nName\nEnter name for worker node group.\nFlavor Type\nSelect your flavor type from the dropdown.\nFlavor Name\nSelect your flavor from the dropdown.\nQuantity\nEnter the number of worker nodes in a node group within the Kubernetes cluster.\nVolume\nEnter the storage volume attached to each node.\nSecurity Group\nSelect security group from the dropdown."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-nodes-and-node-groups",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-cluster-network"
+  ]
+}

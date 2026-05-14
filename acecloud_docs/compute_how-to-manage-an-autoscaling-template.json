@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-manage-an-autoscaling-template",
+  "title": "How to Manage an Autoscaling Template? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-manage-an-autoscaling-template",
+  "topic_path": [
+    "compute",
+    "how-to-manage-an-autoscaling-template"
+  ],
+  "category": "compute",
+  "content": "a. How to view the list of all Autoscaling Templates?\n\nTo view a list of all autoscaling templates, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then Autoscaling, and then click on Templates. Here, you can view all your templates.\n\nb. How to create an Autoscaling Template?\n\nTo create an autoscaling template, follow the steps given below:\nStep 1: Click on the Template button.\nStep 2: Enter Basic Details and Source Details for the Autoscaling Template and click on Next.\nField\nDescription\nName\nEnter name for the autoscaling template.\nDescription\nEnter description for the autoscaling template.\nImage Type\nSelect image type for the autoscaling template.\nImage\nSelect image for the autoscaling template.\nFlavor Type\nSelect flavor type for the autoscaling template.\nFlavor\nSelect flavor for the autoscaling template.\nStep 3: Select Networking Details, enter Block Storage, and click on Next.\nField\nDescription\nSelect a Network\nSelect a network for the autoscaling template.\nNote: If you want to create a new network, click on Create Network.\nSelect a Security Group\nSelect a security group for the autoscaling template.\nNote: If you want to create a new security group, click on Create Security Group.\nRequire Key Pair\nIf you want a key pair, select Yes otherwise select NO.\nSelect a Key Pair\nSelect a key pair for the autoscaling template.\nNote: If you want to create a new key pair, click on Create Key Pair.\nVolume Size (GB)\nThe volume size is filled automatically according to the flavor selected. Note: You can increase the volume size, but you can’t decrease the volume size.\nStep 4: Review the template details and click Save.\nYou have Successfully created an Autoscaling Template.\n\nc. How to delete an Autoscaling Template?\n\nTo delete an autoscaling template, follow the steps given below:\ni. For single template deletion:\nStep 1: Choose the template you want to delete, click on Select, and choose Delete from the drop-down menu.\nStep 2: Click on Delete Template to confirm the deletion.\nii. For multiple template deletion:\nStep 1: Select the checkbox as shown in the below image and click on the Delete button.\nStep 2: Click on Delete Templates to confirm the deletion\n\nd. How to update an Autoscaling Template name?\n\nTo update an autoscaling template name, follow the steps given below:\nStep 1: Choose the template that you want to update and click on Select and choose Update Details from the drop-down.\nStep 2: Enter the updated name and click on Update Details.\n\ne. How to view an Autoscaling Template overview?\n\nTo view an autoscaling template overview, follow the steps given below:\nStep 1: Choose the template for which you want to view the overview and click on Template Name.\nStep 2: Here, you can view the template overview.",
+  "sections": [
+    {
+      "heading": "a. How to view the list of all Autoscaling Templates?",
+      "level": 3,
+      "content": "To view a list of all autoscaling templates, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then Autoscaling, and then click on Templates. Here, you can view all your templates."
+    },
+    {
+      "heading": "b. How to create an Autoscaling Template?",
+      "level": 3,
+      "content": "To create an autoscaling template, follow the steps given below:\nStep 1: Click on the Template button.\nStep 2: Enter Basic Details and Source Details for the Autoscaling Template and click on Next.\nField\nDescription\nName\nEnter name for the autoscaling template.\nDescription\nEnter description for the autoscaling template.\nImage Type\nSelect image type for the autoscaling template.\nImage\nSelect image for the autoscaling template.\nFlavor Type\nSelect flavor type for the autoscaling template.\nFlavor\nSelect flavor for the autoscaling template.\nStep 3: Select Networking Details, enter Block Storage, and click on Next.\nField\nDescription\nSelect a Network\nSelect a network for the autoscaling template.\nNote: If you want to create a new network, click on Create Network.\nSelect a Security Group\nSelect a security group for the autoscaling template.\nNote: If you want to create a new security group, click on Create Security Group.\nRequire Key Pair\nIf you want a key pair, select Yes otherwise select NO.\nSelect a Key Pair\nSelect a key pair for the autoscaling template.\nNote: If you want to create a new key pair, click on Create Key Pair.\nVolume Size (GB)\nThe volume size is filled automatically according to the flavor selected. Note: You can increase the volume size, but you can’t decrease the volume size.\nStep 4: Review the template details and click Save.\nYou have Successfully created an Autoscaling Template."
+    },
+    {
+      "heading": "c. How to delete an Autoscaling Template?",
+      "level": 3,
+      "content": "To delete an autoscaling template, follow the steps given below:\ni. For single template deletion:\nStep 1: Choose the template you want to delete, click on Select, and choose Delete from the drop-down menu.\nStep 2: Click on Delete Template to confirm the deletion.\nii. For multiple template deletion:\nStep 1: Select the checkbox as shown in the below image and click on the Delete button.\nStep 2: Click on Delete Templates to confirm the deletion"
+    },
+    {
+      "heading": "d. How to update an Autoscaling Template name?",
+      "level": 3,
+      "content": "To update an autoscaling template name, follow the steps given below:\nStep 1: Choose the template that you want to update and click on Select and choose Update Details from the drop-down.\nStep 2: Enter the updated name and click on Update Details."
+    },
+    {
+      "heading": "e. How to view an Autoscaling Template overview?",
+      "level": 3,
+      "content": "To view an autoscaling template overview, follow the steps given below:\nStep 1: Choose the template for which you want to view the overview and click on Template Name.\nStep 2: Here, you can view the template overview."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-manage-an-autoscaling-template",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-a-snapshot-of-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-manage-autoscaling-deployments"
+  ]
+}

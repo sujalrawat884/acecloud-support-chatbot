@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-postman-on-ubuntu-20.04",
+  "title": "How to install Postman on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-postman-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-postman-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPostman is a popular API development tool that simplifies the process of creating, testing, and documenting APIs. It is available as a desktop application for Windows, macOS, and Linux, as well as a web-based application.\nIn this tutorial, we will focus on installing and using Postman on Ubuntu 20.04\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nTo install Postman on Ubuntu 20.04, follow the steps below:\nStep 1: Install Snap\nUpgrade the ubuntu package index:\nTo install Snap, run the following command:\nStep 2: Install Postman\nTo install Postman, run the following command:\nThis command will download and install the latest version of Postman from the Snap store.\nYou have successfully installed Postman on Ubuntu 20.04.\nYou can now start using it to create, test, and document APIs.\nPostman CLI is a command-line interface for Postman that allows you to run collections, environments, and monitors from the command line. To run Postman CLI, use the following command:\nTo check the version of Postman installed on your system, run the following command:\nTo view the help section of Postman, run the following command:\nTo remove Postman from your Ubuntu 20.04 system, run the following command:\n\nConclusion\n\nThis tutorial is a guide to installing Postman on Ubuntu 20.04 that can be completed in a few simple steps using Snap. Once installed, you can start using it to develop and test APIs.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Postman is a popular API development tool that simplifies the process of creating, testing, and documenting APIs. It is available as a desktop application for Windows, macOS, and Linux, as well as a web-based application.\nIn this tutorial, we will focus on installing and using Postman on Ubuntu 20.04"
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "To install Postman on Ubuntu 20.04, follow the steps below:\nStep 1: Install Snap\nUpgrade the ubuntu package index:\nTo install Snap, run the following command:\nStep 2: Install Postman\nTo install Postman, run the following command:\nThis command will download and install the latest version of Postman from the Snap store.\nYou have successfully installed Postman on Ubuntu 20.04.\nYou can now start using it to create, test, and document APIs.\nPostman CLI is a command-line interface for Postman that allows you to run collections, environments, and monitors from the command line. To run Postman CLI, use the following command:\nTo check the version of Postman installed on your system, run the following command:\nTo view the help section of Postman, run the following command:\nTo remove Postman from your Ubuntu 20.04 system, run the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial is a guide to installing Postman on Ubuntu 20.04 that can be completed in a few simple steps using Snap. Once installed, you can start using it to develop and test APIs."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-postman-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-poetry-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-processwire-on-ubuntu-20.04"
+  ]
+}

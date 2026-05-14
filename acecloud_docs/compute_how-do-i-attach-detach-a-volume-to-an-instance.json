@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-do-i-attach-detach-a-volume-to-an-instance",
+  "title": "How do I attach/detach a volume to an instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-do-i-attach-detach-a-volume-to-an-instance",
+  "topic_path": [
+    "compute",
+    "how-do-i-attach-detach-a-volume-to-an-instance"
+  ],
+  "category": "compute",
+  "content": "a. How do I attach a volume to an instance?\n\nFollow the steps below to learn how to attach a volume:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down against the instance for which you want to attach a volume.\nStep 4: Choose Attach Volume from the drop-down menu.\nStep 5: Choose a volume from the drop-down and hit Submit.\nNote: Select the checkbox if you want to delete the volume when the instance is terminated.\n\nb. How do I detach a volume from an instance?\n\nFollow the steps below to learn how to detach a volume:\nStep 1: Click on Select against the instance for which you want to detach a volume.\nStep 2: Choose Detach Volume from the drop-down menu.\nStep 3: Choose a volume from the drop-down that you want to remove and hit Submit.",
+  "sections": [
+    {
+      "heading": "a. How do I attach a volume to an instance?",
+      "level": 3,
+      "content": "Follow the steps below to learn how to attach a volume:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down against the instance for which you want to attach a volume.\nStep 4: Choose Attach Volume from the drop-down menu.\nStep 5: Choose a volume from the drop-down and hit Submit.\nNote: Select the checkbox if you want to delete the volume when the instance is terminated."
+    },
+    {
+      "heading": "b. How do I detach a volume from an instance?",
+      "level": 3,
+      "content": "Follow the steps below to learn how to detach a volume:\nStep 1: Click on Select against the instance for which you want to detach a volume.\nStep 2: Choose Detach Volume from the drop-down menu.\nStep 3: Choose a volume from the drop-down that you want to remove and hit Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-i-attach-detach-a-volume-to-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-attach-detach-an-interface-on-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-an-instance-with-the-snapshot-image"
+  ]
+}

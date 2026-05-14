@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-site-connections",
+  "title": "How to Manage IPsec Site Connections? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-ipsec-site-connections",
+  "topic_path": [
+    "network",
+    "how-to-manage-ipsec-site-connections"
+  ],
+  "category": "network",
+  "content": "a. How do I view all of my IPsec site connections?\n\nTo view all of your IPsec site connections, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks, then click on VPN.\nStep 3: Click on the IPsec Site Connections tab to view all of your IPsec site connections.\n\nb. How do I create an IPsec site connection?\n\nTo create an IPsec site connection, follow the steps below:\nStep 1: Click Create IPsec Site Connection.\nStep 2: Enter the details and click Submit.\nName\nEnter the name assigned to the IPsec site connection.\nDescription\nEnter a short explanation or notes about the IPsec site connection, providing context or purpose.\nVPN service associated with this connection\nSelect the VPN service that this IPsec site connection will utilize.\nEndpoint group for local subnet(s)\nSelect the group of local subnets that will be the part of this IPsec site connection.\nIKE policy associated with this connection\nSelect the IKE policy that will be used for negotiating the security association for the connection.\nIPsec policy associated with this connection\nSelect the IPsec policy that will dictates the encryption and authentication methods for the connection.\nPeer gateway public IPv4/IPv6 Address or FQDN\nEnter the public IP address or Fully Qualified Domain Name (FQDN) of the remote peer gateway.\nPeer router identity for authentication (Peer ID)\nEnter the identity of the remote peer router used for authentication purposes in the connection.\nEndpoint group for remote peer CIDR(s)\nSelect the group of CIDR blocks representing the remote peer’s network.\nRemote peer subnet(s)\nEnter the specific subnets on the remote peer side that are accessible via this IPsec site connection.\nPre-Shared Key (PSK) string\nEnter the secret key used for authenticating the connection between the local and remote peers.\nMaximum Transmission Unit size for the connection\nEnter the maximum size of a packet that can be transmitted over the connection, affecting performance and fragmentation.\nDead peer detection interval\nEnter the interval at which the system checks if the peer is still alive (in seconds)\nDead peer detection timeout\nEnter the timeout duration after which a peer is considered dead if no response is received (in seconds).\nDead peer detection actions\nSelect the actions to be taken when a peer is detected as dead, such as hold, clear, disabled, restart and restart-by-peer.\nInitiator state\nSelect the current state of the connection initiator from the below option: 1. Bi-directional 2. Response-only\nAdmin State\nEnable the administrative state to make the connection in operational state.\n\nc. How do I edit an IPsec site connection?\n\nTo edit an IPsec site connection, follow the steps below:\nStep 1: Choose the IPsec site connection you want to edit, click on Select, and choose Edit connection from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit.\n\nd. How do I delete an IPsec site connection?\n\nYou can delete an IPsec site connection by clicking on Select and then selecting Delete connection from the drop-down menu.\n\ne. How do I view an overview of the IPsec site connection?\n\nTo view an overview of the IPsec site connection, follow the below steps:\nStep 1: Click on the IPsec site connection name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IPsec site connection.",
+  "sections": [
+    {
+      "heading": "a. How do I view all of my IPsec site connections?",
+      "level": 3,
+      "content": "To view all of your IPsec site connections, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks, then click on VPN.\nStep 3: Click on the IPsec Site Connections tab to view all of your IPsec site connections."
+    },
+    {
+      "heading": "b. How do I create an IPsec site connection?",
+      "level": 3,
+      "content": "To create an IPsec site connection, follow the steps below:\nStep 1: Click Create IPsec Site Connection.\nStep 2: Enter the details and click Submit.\nName\nEnter the name assigned to the IPsec site connection.\nDescription\nEnter a short explanation or notes about the IPsec site connection, providing context or purpose.\nVPN service associated with this connection\nSelect the VPN service that this IPsec site connection will utilize.\nEndpoint group for local subnet(s)\nSelect the group of local subnets that will be the part of this IPsec site connection.\nIKE policy associated with this connection\nSelect the IKE policy that will be used for negotiating the security association for the connection.\nIPsec policy associated with this connection\nSelect the IPsec policy that will dictates the encryption and authentication methods for the connection.\nPeer gateway public IPv4/IPv6 Address or FQDN\nEnter the public IP address or Fully Qualified Domain Name (FQDN) of the remote peer gateway.\nPeer router identity for authentication (Peer ID)\nEnter the identity of the remote peer router used for authentication purposes in the connection.\nEndpoint group for remote peer CIDR(s)\nSelect the group of CIDR blocks representing the remote peer’s network.\nRemote peer subnet(s)\nEnter the specific subnets on the remote peer side that are accessible via this IPsec site connection.\nPre-Shared Key (PSK) string\nEnter the secret key used for authenticating the connection between the local and remote peers.\nMaximum Transmission Unit size for the connection\nEnter the maximum size of a packet that can be transmitted over the connection, affecting performance and fragmentation.\nDead peer detection interval\nEnter the interval at which the system checks if the peer is still alive (in seconds)\nDead peer detection timeout\nEnter the timeout duration after which a peer is considered dead if no response is received (in seconds).\nDead peer detection actions\nSelect the actions to be taken when a peer is detected as dead, such as hold, clear, disabled, restart and restart-by-peer.\nInitiator state\nSelect the current state of the connection initiator from the below option: 1. Bi-directional 2. Response-only\nAdmin State\nEnable the administrative state to make the connection in operational state."
+    },
+    {
+      "heading": "c. How do I edit an IPsec site connection?",
+      "level": 3,
+      "content": "To edit an IPsec site connection, follow the steps below:\nStep 1: Choose the IPsec site connection you want to edit, click on Select, and choose Edit connection from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit."
+    },
+    {
+      "heading": "d. How do I delete an IPsec site connection?",
+      "level": 3,
+      "content": "You can delete an IPsec site connection by clicking on Select and then selecting Delete connection from the drop-down menu."
+    },
+    {
+      "heading": "e. How do I view an overview of the IPsec site connection?",
+      "level": 3,
+      "content": "To view an overview of the IPsec site connection, follow the below steps:\nStep 1: Click on the IPsec site connection name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IPsec site connection."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-site-connections",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-endpoint-groups",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-create-a-firewall-in-acecloud"
+  ]
+}

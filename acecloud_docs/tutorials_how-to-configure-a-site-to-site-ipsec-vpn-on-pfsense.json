@@ -1,0 +1,63 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense",
+  "title": "How to Configure a Site-to-Site IPsec VPN on pfSense? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense",
+  "topic_path": [
+    "tutorials",
+    "how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense"
+  ],
+  "category": "tutorials",
+  "content": "Objective\n\nTo establish a secure IPsec Site-to-Site VPN tunnel between two pfSense firewalls.\n\nPrerequisites\n\nNon-overlapping LAN subnets.\nPre-Shared Key (PSK).\nInternet connectivity on both sites.\n\nClient-Side Requirements\n\nWAN IP address.\nLAN subnet(s) for Phase 2.\nMatching Phase 1 settings (IKE version, PSK, encryption).\nMatching Phase 2 settings (subnets, encryption, PFS).\nConfirm NAT or routing requirements.\n\nStep 1: Configure Phase 1 (IKE)\n\nNavigate to VPN > IPsec > Add P1.\nSet Key Exchange Version: IKEv2.\nRemote Gateway: Client WAN IP.\nAuthentication Method: Mutual PSK.\nPre-Shared Key: [Client-provided key].\nEncryption: AES-256, SHA256, DH Group 20, Lifetime: 28800 seconds.\nSave and Apply.\n\nStep 2: Configure Phase 2 (ESP)\n\nLocal Network: Site A LAN subnet.\nRemote Network: Site B LAN subnet.\nEncryption: AES-256, SHA256.\nLifetime: 3600 seconds.\nSave and Apply.\n\nStep 3: Firewall Rules\n\nNavigate to Firewall > Rules > IPsec.\nAdd rules to allow traffic between LAN subnets.\nAction: Pass, Interface: IPsec, Protocol: Any, Source: Local LAN subnet, Destination: Remote LAN subnet.\nSave and Apply.\n\nStep 4: Test the Tunnel\n\nGo to Status > IPsec and verify the tunnel is established.\nTest connectivity: Ping from Site A LAN to Site B LAN.\nUse Diagnostics > Traceroute if needed.\n\nTroubleshooting\n\nEnsure Phase 1 and Phase 2 settings match exactly on both ends.\nCheck firewall rules and NAT settings.\nVerify routing and DNS.\n\nBest Practices\n\nUse strong encryption (AES-256, SHA256).\nEnable Dead Peer Detection.\nMonitor tunnel status regularly.",
+  "sections": [
+    {
+      "heading": "Objective",
+      "level": 2,
+      "content": "To establish a secure IPsec Site-to-Site VPN tunnel between two pfSense firewalls."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 2,
+      "content": "Non-overlapping LAN subnets.\nPre-Shared Key (PSK).\nInternet connectivity on both sites."
+    },
+    {
+      "heading": "Client-Side Requirements",
+      "level": 2,
+      "content": "WAN IP address.\nLAN subnet(s) for Phase 2.\nMatching Phase 1 settings (IKE version, PSK, encryption).\nMatching Phase 2 settings (subnets, encryption, PFS).\nConfirm NAT or routing requirements."
+    },
+    {
+      "heading": "Step 1: Configure Phase 1 (IKE)",
+      "level": 2,
+      "content": "Navigate to VPN > IPsec > Add P1.\nSet Key Exchange Version: IKEv2.\nRemote Gateway: Client WAN IP.\nAuthentication Method: Mutual PSK.\nPre-Shared Key: [Client-provided key].\nEncryption: AES-256, SHA256, DH Group 20, Lifetime: 28800 seconds.\nSave and Apply."
+    },
+    {
+      "heading": "Step 2: Configure Phase 2 (ESP)",
+      "level": 2,
+      "content": "Local Network: Site A LAN subnet.\nRemote Network: Site B LAN subnet.\nEncryption: AES-256, SHA256.\nLifetime: 3600 seconds.\nSave and Apply."
+    },
+    {
+      "heading": "Step 3: Firewall Rules",
+      "level": 2,
+      "content": "Navigate to Firewall > Rules > IPsec.\nAdd rules to allow traffic between LAN subnets.\nAction: Pass, Interface: IPsec, Protocol: Any, Source: Local LAN subnet, Destination: Remote LAN subnet.\nSave and Apply."
+    },
+    {
+      "heading": "Step 4: Test the Tunnel",
+      "level": 2,
+      "content": "Go to Status > IPsec and verify the tunnel is established.\nTest connectivity: Ping from Site A LAN to Site B LAN.\nUse Diagnostics > Traceroute if needed."
+    },
+    {
+      "heading": "Troubleshooting",
+      "level": 2,
+      "content": "Ensure Phase 1 and Phase 2 settings match exactly on both ends.\nCheck firewall rules and NAT settings.\nVerify routing and DNS."
+    },
+    {
+      "heading": "Best Practices",
+      "level": 2,
+      "content": "Use strong encryption (AES-256, SHA256).\nEnable Dead Peer Detection.\nMonitor tunnel status regularly."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-nginx-reverse-proxy-with-ssl"
+  ]
+}

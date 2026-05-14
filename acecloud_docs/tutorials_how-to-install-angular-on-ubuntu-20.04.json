@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-angular-on-ubuntu-20.04",
+  "title": "How to install Angular on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-angular-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-angular-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAngular is a widely used front-end web development framework. It is built on top of the JavaScript programming language and provides a robust framework for creating dynamic and interactive web applications. This tutorial will walk you through installing Angular on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nNode.js (How to install Node.js)\nUbuntu equipped system\nKnowledge of Command Line Interface (CLI)\n\nGet Started\n\nStep 1: Run the following command to check the version of Node.js installed in your system.\nStep 2: Update the Node.js version to the latest one.\nStep 2: Run the following command to install angular on Ubuntu.\nStep 3: To verify that Angular has been installed successfully, you can run the following command to check the version of Angular CLI installed.\nThis should display the version of Angular CLI that has been installed on your system.\n\nConclusion\n\nIn this tutorial, we have covered the steps to install Angular on Ubuntu with pre-requisites. Angular is a powerful framework that allows developers to create dynamic and interactive web applications. By following the above steps, you can get started with Angular development on your Ubuntu system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Angular is a widely used front-end web development framework. It is built on top of the JavaScript programming language and provides a robust framework for creating dynamic and interactive web applications. This tutorial will walk you through installing Angular on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nNode.js (How to install Node.js)\nUbuntu equipped system\nKnowledge of Command Line Interface (CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Run the following command to check the version of Node.js installed in your system.\nStep 2: Update the Node.js version to the latest one.\nStep 2: Run the following command to install angular on Ubuntu.\nStep 3: To verify that Angular has been installed successfully, you can run the following command to check the version of Angular CLI installed.\nThis should display the version of Angular CLI that has been installed on your system."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we have covered the steps to install Angular on Ubuntu with pre-requisites. Angular is a powerful framework that allows developers to create dynamic and interactive web applications. By following the above steps, you can get started with Angular development on your Ubuntu system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-angular-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-android-studio-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ansible-on-ubuntu-20.04"
+  ]
+}

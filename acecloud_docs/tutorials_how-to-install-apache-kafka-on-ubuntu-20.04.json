@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-apache-kafka-on-ubuntu-20.04",
+  "title": "How to install Apache Kafka on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-apache-kafka-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-apache-kafka-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nApache Kafka is an open-source distributed event streaming platform that is widely used for real-time data processing and analysis. Kafka is designed to handle large volumes of real-time data from multiple sources and distribute them to various applications and systems. It is a distributed system, meaning that it can run on a cluster of servers, allowing for increased scalability, fault tolerance, high throughput and low latency. In this tutorial, we'll walk you through the process of how to install Apache Kafka on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nServer running Ubuntu 20.04\nAccess to SSH-connected text editor\nUser account with root or sudo access\nInternet connection\n\nKey\n\n· Red box- Input\n· Green box- Output\n\nGet Started\n\nStep 1: Update your System\n· Before installing Kafka, it is recommended to update your system to ensure that all the necessary packages are up to date. You can do this by running the following command:\nStep 2: Install Stable Java Version\n· To run Kafka, you'll need to install Java on your system. Fortunately, you can easily install the open-source implementation of Java, called OpenJDK, by running the following command:\n· Verify the installed java version, with the following command:\nNote: If the above command throws you the following error:\nYou may try executing the following command:\nStep 3: Download latest Apache Kafka\nNext, you need to download Kafka. You can do this by visiting the Kafka downloads page on the Apache website and selecting the latest stable release. At the time of writing, the latest version is 3.4.0. Copy the download link for the binary tarball file.\nStep 4: Extract Kafka\nAfter downloading the archive file, create a new directory and then extract its contents, by the following commands:\nNow, move the extracted files to the /usr/local/kafka directory, by executing the following command:\nStep 5: Configure Zookeeper\nZookeeper is a distributed coordination service that is often used with Kafka to manage various aspects of the Kafka cluster.\nCreate systemd files, for controlling the startup and management of system services, daemons, for both Zookeeper and Kafka separately, with the following command:\nAdd the following lines in the Zookeeper systemd file to setup the configuration:\nSave and exit by entering Ctrl+ O and Ctrl + X.\nStep 5: Configure Kafka\nLet's now create a systemd file for Kafka service, using the following command:\nMention the following lines of code in the Kafka systemd file, while ensuring that you have set the correct JAVA_HOME path that matches the version of Java installed on your system:\nSave and exit by entering Ctrl+ O and Ctrl + X.\nTo apply the new changes, reload the systemd daemon, with the following command:\nThis will cause all the systemd files in the system environment to be reloaded.\nStep 6: Start Zookeeper and Kafka service\nKafka uses ZooKeeper to manage and coordinate its brokers.\nYou can start and enable the ZooKeeper service using the following command:\nThen, start and enable the Kafka service by running the following command in a separate terminal window:\nVerify the running status of both Zookeeper and Apache Kafka services, by the following command:\n\nConclusion\n\nYou now have Kafka installed and running on your Ubuntu 20.04 system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Apache Kafka is an open-source distributed event streaming platform that is widely used for real-time data processing and analysis. Kafka is designed to handle large volumes of real-time data from multiple sources and distribute them to various applications and systems. It is a distributed system, meaning that it can run on a cluster of servers, allowing for increased scalability, fault tolerance, high throughput and low latency. In this tutorial, we'll walk you through the process of how to install Apache Kafka on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nServer running Ubuntu 20.04\nAccess to SSH-connected text editor\nUser account with root or sudo access\nInternet connection"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "· Red box- Input\n· Green box- Output"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update your System\n· Before installing Kafka, it is recommended to update your system to ensure that all the necessary packages are up to date. You can do this by running the following command:\nStep 2: Install Stable Java Version\n· To run Kafka, you'll need to install Java on your system. Fortunately, you can easily install the open-source implementation of Java, called OpenJDK, by running the following command:\n· Verify the installed java version, with the following command:\nNote: If the above command throws you the following error:\nYou may try executing the following command:\nStep 3: Download latest Apache Kafka\nNext, you need to download Kafka. You can do this by visiting the Kafka downloads page on the Apache website and selecting the latest stable release. At the time of writing, the latest version is 3.4.0. Copy the download link for the binary tarball file.\nStep 4: Extract Kafka\nAfter downloading the archive file, create a new directory and then extract its contents, by the following commands:\nNow, move the extracted files to the /usr/local/kafka directory, by executing the following command:\nStep 5: Configure Zookeeper\nZookeeper is a distributed coordination service that is often used with Kafka to manage various aspects of the Kafka cluster.\nCreate systemd files, for controlling the startup and management of system services, daemons, for both Zookeeper and Kafka separately, with the following command:\nAdd the following lines in the Zookeeper systemd file to setup the configuration:\nSave and exit by entering Ctrl+ O and Ctrl + X.\nStep 5: Configure Kafka\nLet's now create a systemd file for Kafka service, using the following command:\nMention the following lines of code in the Kafka systemd file, while ensuring that you have set the correct JAVA_HOME path that matches the version of Java installed on your system:\nSave and exit by entering Ctrl+ O and Ctrl + X.\nTo apply the new changes, reload the systemd daemon, with the following command:\nThis will cause all the systemd files in the system environment to be reloaded.\nStep 6: Start Zookeeper and Kafka service\nKafka uses ZooKeeper to manage and coordinate its brokers.\nYou can start and enable the ZooKeeper service using the following command:\nThen, start and enable the Kafka service by running the following command in a separate terminal window:\nVerify the running status of both Zookeeper and Apache Kafka services, by the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You now have Kafka installed and running on your Ubuntu 20.04 system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-apache-kafka-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ansible-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-apache-maven-on-ubuntu-20.04"
+  ]
+}

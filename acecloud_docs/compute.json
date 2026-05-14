@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute",
+  "title": "How to Manage a compute instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute",
+  "topic_path": [
+    "compute"
+  ],
+  "category": "compute",
+  "content": "a. How to view a list of all instances?\n\nTo view a list of all compute instances, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances. Here, you can view the list of all instances.\n\nb. How to create an instance?\n\nTo create an instance, follow the steps given below:\nStep 1: Click on Create Instance.\nStep 2: Enter the instance details and hit Next.\nStep 3: Click on Select Source, then select the source type from the drop-down.\nStep 4: Choose your source specification, select your flavor, and click on Next.\nNote: If your flavor is unavailable, create a ticket with your specifications.\nStep 5: Select the Key Pair, upload your script file or write it manually, and click Next. (If no Key Pair is available, click here to view how to create one.)\nNote: The volume size will be automatically filled based on the specification selected. Select Delete boot volume on instance delete to delete the volume on instance deletion.\nStep 6: Choose a network, select the Security Groups, and click Next. (You can also create a security group. Click here to learn how.)\nStep 7: Review your details and click on Launch Instance.\n\nc. How to Use an Inactive Subscription?\n\nStep 1: After selecting the required source, a panel will appear on the right-hand side displaying the available Inactive Subscriptions for the same operating system (OS) images.\nStep 2: From this list, select the appropriate inactive subscription and proceed to complete the remaining configuration steps as required.\nNote: You can also reuse an inactive subscription by navigating to Billing → Subscriptions. Select the inactive subscription you want to reuse, click Actions, choose Reuse Resource, and then fill in the required details to proceed.\nNote: Only inactive subscriptions with a billing cycle of monthly or higher are eligible for use.\n\nd. How do I update the name of an instance?\n\nTo edit the name of an instance, follow the steps given below:\nStep 1: Choose the instance that you want to update, and click on the action icon.\nStep 2: Choose Edit Instance from the drop-down.\nStep 3: Enter the updated Name and click on Submit.\n\ne. How to delete an instance?\n\nTo delete an instance, follow the steps given below:\nStep 1: Select the checkbox against the instance that you want to delete.\nStep 2: Click on the Delete icon.\nStep 3: Click Delete to confirm the deletion.\n\nf. How to view an Instance overview?\n\nTo view an instance overview, follow the steps given below:\nStep 1: Choose the instance for which you want to view the overview and click on the Instance Name.\nStep 2: Here, you can view the instance overview.",
+  "sections": [
+    {
+      "heading": "a. How to view a list of all instances?",
+      "level": 3,
+      "content": "To view a list of all compute instances, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances. Here, you can view the list of all instances."
+    },
+    {
+      "heading": "b. How to create an instance?",
+      "level": 3,
+      "content": "To create an instance, follow the steps given below:\nStep 1: Click on Create Instance.\nStep 2: Enter the instance details and hit Next.\nStep 3: Click on Select Source, then select the source type from the drop-down.\nStep 4: Choose your source specification, select your flavor, and click on Next.\nNote: If your flavor is unavailable, create a ticket with your specifications.\nStep 5: Select the Key Pair, upload your script file or write it manually, and click Next. (If no Key Pair is available, click here to view how to create one.)\nNote: The volume size will be automatically filled based on the specification selected. Select Delete boot volume on instance delete to delete the volume on instance deletion.\nStep 6: Choose a network, select the Security Groups, and click Next. (You can also create a security group. Click here to learn how.)\nStep 7: Review your details and click on Launch Instance."
+    },
+    {
+      "heading": "c. How to Use an Inactive Subscription?",
+      "level": 3,
+      "content": "Step 1: After selecting the required source, a panel will appear on the right-hand side displaying the available Inactive Subscriptions for the same operating system (OS) images.\nStep 2: From this list, select the appropriate inactive subscription and proceed to complete the remaining configuration steps as required.\nNote: You can also reuse an inactive subscription by navigating to Billing → Subscriptions. Select the inactive subscription you want to reuse, click Actions, choose Reuse Resource, and then fill in the required details to proceed.\nNote: Only inactive subscriptions with a billing cycle of monthly or higher are eligible for use."
+    },
+    {
+      "heading": "d. How do I update the name of an instance?",
+      "level": 3,
+      "content": "To edit the name of an instance, follow the steps given below:\nStep 1: Choose the instance that you want to update, and click on the action icon.\nStep 2: Choose Edit Instance from the drop-down.\nStep 3: Enter the updated Name and click on Submit."
+    },
+    {
+      "heading": "e. How to delete an instance?",
+      "level": 3,
+      "content": "To delete an instance, follow the steps given below:\nStep 1: Select the checkbox against the instance that you want to delete.\nStep 2: Click on the Delete icon.\nStep 3: Click Delete to confirm the deletion."
+    },
+    {
+      "heading": "f. How to view an Instance overview?",
+      "level": 3,
+      "content": "To view an instance overview, follow the steps given below:\nStep 1: Choose the instance for which you want to view the overview and click on the Instance Name.\nStep 2: Here, you can view the instance overview."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group",
+    "https://docs.acecloud.ai/knowledge-base/compute/what-is-the-difference-between-pausing-and-suspending-an-instance"
+  ]
+}

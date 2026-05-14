@@ -1,0 +1,73 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-download-an-image-from-ace-cloud",
+  "title": "How to Download an Image from Ace Cloud? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-download-an-image-from-ace-cloud",
+  "topic_path": [
+    "compute",
+    "how-to-download-an-image-from-ace-cloud"
+  ],
+  "category": "compute",
+  "content": "Overview\n\nThis document provides step-by-step instructions on how to download an image from Ace Cloud. The process involves creating a snapshot of a volume, uploading it to the image service, and then downloading the image using the OpenStack Command-Line Interface (CLI).\n\nPrerequisites\n\nAccess to an OpenStack project with the necessary permissions to create snapshots, manage volumes, and download images.\nOpenStack CLI is installed on your machine.\nPython3-glanceclient installed on your machine.\n\nProcess\n\nStep 1: Create a Snapshot\n\nTo create a snapshot, follow the below steps:\na. Login to your account.\nb. Navigate to Compute and then click on Instances.\nc. Select the Instance from the list and click on the action icon.\nd. Choose Create Snapshot.\ne. Enter the Snapshot Name and hit Submit.\n\nStep 2: Upload the Volume to an Image\n\nFollow the steps below to learn how to upload the volume to an image:\na. Navigate to Storage, then click on Volumes, and locate the volume created from the snapshot.\nb. Click the actions icon next to the volume and select Upload to Image.\nc. Enter the Image Name, select the Disk Format (e.g., QCOW2, VDI), and click on Upload.\n\nStep 3: Locate Your Image in the Image Section\n\na. Navigate to Storage and then click on Images.\nb. Find the image you just uploaded and note the image name for use in the following steps.\n\nStep 4: Access the OpenStack CLI\n\na. Open a terminal on your local machine.\nb. Ensure you have the OpenStack CLI installed and configured with your OpenStack credentials.\n\nStep 5: List Available Images\n\na. Run the following command to list all images and filter for your specific image:\nNote:\nEnter your image name in place of \"your-image\".\nNote the Image ID associated with your image, which you will need in the below step.\n\nStep 6: Install the Python3 Glance Client\n\nRun the below command to install the Glance client:\nThis client is necessary to interact with the OpenStack Image service.\n\nStep 7: Download the Image\n\na. Use the following command to download the image:\nNote: Replace 'your-image-name' with the name you want for the downloaded file and <image-id> with the ID of the image you fetched in the above step.\nb. The image will be downloaded to the current directory with the specified file name.\n\nConclusion\n\nFollowing these steps, you can successfully create a snapshot of an instance, upload it to the Ace Cloud Image service, and download it to your local machine using the OpenStack CLI. This process helps back up instances, migrating them between environments, or obtaining a copy of an instance's image.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "This document provides step-by-step instructions on how to download an image from Ace Cloud. The process involves creating a snapshot of a volume, uploading it to the image service, and then downloading the image using the OpenStack Command-Line Interface (CLI)."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Access to an OpenStack project with the necessary permissions to create snapshots, manage volumes, and download images.\nOpenStack CLI is installed on your machine.\nPython3-glanceclient installed on your machine."
+    },
+    {
+      "heading": "Process",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Create a Snapshot",
+      "level": 4,
+      "content": "To create a snapshot, follow the below steps:\na. Login to your account.\nb. Navigate to Compute and then click on Instances.\nc. Select the Instance from the list and click on the action icon.\nd. Choose Create Snapshot.\ne. Enter the Snapshot Name and hit Submit."
+    },
+    {
+      "heading": "Step 2: Upload the Volume to an Image",
+      "level": 4,
+      "content": "Follow the steps below to learn how to upload the volume to an image:\na. Navigate to Storage, then click on Volumes, and locate the volume created from the snapshot.\nb. Click the actions icon next to the volume and select Upload to Image.\nc. Enter the Image Name, select the Disk Format (e.g., QCOW2, VDI), and click on Upload."
+    },
+    {
+      "heading": "Step 3: Locate Your Image in the Image Section",
+      "level": 4,
+      "content": "a. Navigate to Storage and then click on Images.\nb. Find the image you just uploaded and note the image name for use in the following steps."
+    },
+    {
+      "heading": "Step 4: Access the OpenStack CLI",
+      "level": 4,
+      "content": "a. Open a terminal on your local machine.\nb. Ensure you have the OpenStack CLI installed and configured with your OpenStack credentials."
+    },
+    {
+      "heading": "Step 5: List Available Images",
+      "level": 4,
+      "content": "a. Run the following command to list all images and filter for your specific image:\nNote:\nEnter your image name in place of \"your-image\".\nNote the Image ID associated with your image, which you will need in the below step."
+    },
+    {
+      "heading": "Step 6: Install the Python3 Glance Client",
+      "level": 4,
+      "content": "Run the below command to install the Glance client:\nThis client is necessary to interact with the OpenStack Image service."
+    },
+    {
+      "heading": "Step 7: Download the Image",
+      "level": 4,
+      "content": "a. Use the following command to download the image:\nNote: Replace 'your-image-name' with the name you want for the downloaded file and <image-id> with the ID of the image you fetched in the above step.\nb. The image will be downloaded to the current directory with the specified file name."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Following these steps, you can successfully create a snapshot of an instance, upload it to the Ace Cloud Image service, and download it to your local machine using the OpenStack CLI. This process helps back up instances, migrating them between environments, or obtaining a copy of an instance's image."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-download-an-image-from-ace-cloud",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-access-windows-through-the-console-and-rdp",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-migrate-a-server-from-ace-cloud-to-aws"
+  ]
+}

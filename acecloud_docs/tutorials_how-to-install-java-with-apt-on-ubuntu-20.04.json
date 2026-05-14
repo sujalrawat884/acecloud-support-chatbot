@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-java-with-apt-on-ubuntu-20.04",
+  "title": "How to install JAVA with APT on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-java-with-apt-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-java-with-apt-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIt's no secret that Java is one of the most widely used programming languages, which requires Java Virtual Machine (JVM) as its run-time environment for executing Java applications.\nHere, we'll install JAVA using APT, which simplifies system administration and facilitates software installation. Given that application software in Linux is packaged, package managers are used for their management, of which APT (Advanced Packaging Tool) is the package manager by default.\nIn this tutorial, we’ll tell you how to use Ubuntu 20.04's default APT package manager to install JRE (Java Runtime Environment) and JDK (Java Development Kit).\n\nPrerequisites\n\nConfigured Ace compute instance\nSSH connected Text editor\nInternet connectivity\n\nGet Started\n\nStep 1: JRE installation:\nUbuntu 20.04 comes pre-installed with the default Open-source JDK-11 version. Since we are using the default JDK version, we must first update the package index using the command:\nLet’s check if Java is installed already or not:\nYou'll be prompted to the following output if java is currently not installed.\nFor successful Java installation, we need to install Java Runtime Environment (JRE), which is a software layer that runs on the top of each Java application and fulfils its need for the run-time libraries and dependencies.\nRun the command below, to install Java Runtime Environment (JRE) from OpenJDK 11:\nOnce installed, you can again verify the java installation using the command below:\nStep 2: JDK installation:\nIn addition to JRE, java applications need Java Development Kit (JDK) to compile, debug and run platform-specific java-based applications.\nTo install JDK, run the following command:\nLet’s verify the JDK installation, using the command below:\nAfter the successful JDK installation, you’ll get the following output:\nStep 3: JAVA_HOME Environment Setup:\nMost Java programs and applications use the JAVA_HOME Environment variable for determining the Java installation location.\nFor setting up JAVA_HOME Environment, first, you need to locate, where Java is installed, using the command below:\nYou’ll get the following output, resulting in each installed java and its installation path:\nCopy this path, as we need to put it into the file, in the upcoming steps:\nNow, you need to open the /etc/environment file using any text editor.\nHere we are using nano text editor.\nPaste the following command at the end of the /etc/environment file.\nThe JAVA HOME path for each user on your system will be set by now.\nSave and exit the text editor.\nNow, reload this file to apply the changes to the current session.\nUsing the following command, you may check if the environment is set up correctly:\nYou’ll get the following output:",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "It's no secret that Java is one of the most widely used programming languages, which requires Java Virtual Machine (JVM) as its run-time environment for executing Java applications.\nHere, we'll install JAVA using APT, which simplifies system administration and facilitates software installation. Given that application software in Linux is packaged, package managers are used for their management, of which APT (Advanced Packaging Tool) is the package manager by default.\nIn this tutorial, we’ll tell you how to use Ubuntu 20.04's default APT package manager to install JRE (Java Runtime Environment) and JDK (Java Development Kit)."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Configured Ace compute instance\nSSH connected Text editor\nInternet connectivity"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: JRE installation:\nUbuntu 20.04 comes pre-installed with the default Open-source JDK-11 version. Since we are using the default JDK version, we must first update the package index using the command:\nLet’s check if Java is installed already or not:\nYou'll be prompted to the following output if java is currently not installed.\nFor successful Java installation, we need to install Java Runtime Environment (JRE), which is a software layer that runs on the top of each Java application and fulfils its need for the run-time libraries and dependencies.\nRun the command below, to install Java Runtime Environment (JRE) from OpenJDK 11:\nOnce installed, you can again verify the java installation using the command below:\nStep 2: JDK installation:\nIn addition to JRE, java applications need Java Development Kit (JDK) to compile, debug and run platform-specific java-based applications.\nTo install JDK, run the following command:\nLet’s verify the JDK installation, using the command below:\nAfter the successful JDK installation, you’ll get the following output:\nStep 3: JAVA_HOME Environment Setup:\nMost Java programs and applications use the JAVA_HOME Environment variable for determining the Java installation location.\nFor setting up JAVA_HOME Environment, first, you need to locate, where Java is installed, using the command below:\nYou’ll get the following output, resulting in each installed java and its installation path:\nCopy this path, as we need to put it into the file, in the upcoming steps:\nNow, you need to open the /etc/environment file using any text editor.\nHere we are using nano text editor.\nPaste the following command at the end of the /etc/environment file.\nThe JAVA HOME path for each user on your system will be set by now.\nSave and exit the text editor.\nNow, reload this file to apply the changes to the current session.\nUsing the following command, you may check if the environment is set up correctly:\nYou’ll get the following output:"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-java-with-apt-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-homebrew-on-linux",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-julia-on-ubuntu-20.04"
+  ]
+}

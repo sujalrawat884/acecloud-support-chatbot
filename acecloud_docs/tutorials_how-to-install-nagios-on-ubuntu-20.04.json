@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nagios-on-ubuntu-20.04",
+  "title": "How to install Nagios on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-nagios-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-nagios-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nNagios is an open-source monitoring tool. It helps monitor all your network, servers, services, apps, and processes, which also keeps an inventory of your whole IT infrastructure. This tutorial demonstrates the installation of Nagios on Ubuntu server.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 20.04\nNon-root sudo user privileges\n\nGet Started\n\nStep 1 - Setting up Nagios on Ubuntu 20.04\nExecute the below commands as a user with sudo permissions to install Nagios:\nThe Apache configuration file requires the mod_auth_digest and mod_authz_groupfile modules which are used to grant or restrict access to users who have provided proof of group membership. So, to enable these modules, execute the below commands:\nNagios can only be accessed by localhost and private IP addresses under the default configuration of Apache. We will now modify the configuration so that only the users who have been authenticated will be able to view the interface and run commands.\nLocate the lines beginning with \"Require ip\" and \"Require all granted\" and comment them. Next, navigate to the line \"Require valid-user\" and uncomment it, as shown below:\nOnce you are done with the modifications, restart Apache:\nBy examining their status, you can confirm that Nagios and Apache are both operating correctly:\nPress q or Ctrl+z to exit.\nStep 2 - Setting Up a User Account\nBy default, Nagios is set up to give the user \"nagiosadmin\" administrative rights. You can access the Nagios web interface and control your inventory using this user. To create the user, enter the following htdigest command:\nTo make modifications effective, restart the Apache service:\nStep 3 - Setting Up the Firewall\nUFW firewall setup software is included in Ubuntu. Ensure that the HTTP/HTTPS ports are open if your system has a firewall enabled:\nStep 4 - Getting to the Nagios Web Interface\nOpen your preferred browser and enter your IP address, and then type /nagios (version number) to access the Nagios web interface:\n\nConclusion\n\nWe have successfully demonstrated how to set up Nagios on Ubuntu system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Nagios is an open-source monitoring tool. It helps monitor all your network, servers, services, apps, and processes, which also keeps an inventory of your whole IT infrastructure. This tutorial demonstrates the installation of Nagios on Ubuntu server."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 20.04\nNon-root sudo user privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1 - Setting up Nagios on Ubuntu 20.04\nExecute the below commands as a user with sudo permissions to install Nagios:\nThe Apache configuration file requires the mod_auth_digest and mod_authz_groupfile modules which are used to grant or restrict access to users who have provided proof of group membership. So, to enable these modules, execute the below commands:\nNagios can only be accessed by localhost and private IP addresses under the default configuration of Apache. We will now modify the configuration so that only the users who have been authenticated will be able to view the interface and run commands.\nLocate the lines beginning with \"Require ip\" and \"Require all granted\" and comment them. Next, navigate to the line \"Require valid-user\" and uncomment it, as shown below:\nOnce you are done with the modifications, restart Apache:\nBy examining their status, you can confirm that Nagios and Apache are both operating correctly:\nPress q or Ctrl+z to exit.\nStep 2 - Setting Up a User Account\nBy default, Nagios is set up to give the user \"nagiosadmin\" administrative rights. You can access the Nagios web interface and control your inventory using this user. To create the user, enter the following htdigest command:\nTo make modifications effective, restart the Apache service:\nStep 3 - Setting Up the Firewall\nUFW firewall setup software is included in Ubuntu. Ensure that the HTTP/HTTPS ports are open if your system has a firewall enabled:\nStep 4 - Getting to the Nagios Web Interface\nOpen your preferred browser and enter your IP address, and then type /nagios (version number) to access the Nagios web interface:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to set up Nagios on Ubuntu system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nagios-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mysql-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nginx-on-centos-8"
+  ]
+}

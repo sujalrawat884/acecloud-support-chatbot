@@ -1,0 +1,31 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network",
+  "title": "How to create a Router? | Network | Knowledge Base",
+  "path": "/knowledge-base/network",
+  "topic_path": [
+    "network"
+  ],
+  "category": "network",
+  "content": "We use a virtual router to connect the private network to the public provider network. Let's look at the steps below to do so.\n\na. How to view the list of all the routers?\n\nTo view the list of routers, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Routers. Here, you can view the list of all routers.\n\nb. How to create a router?\n\nTo create a router, follow the steps below:\nStep 1: Click on Create Routers.\nStep 2: Enter the router Name, select External VPC from the drop-down, and click Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "We use a virtual router to connect the private network to the public provider network. Let's look at the steps below to do so."
+    },
+    {
+      "heading": "a. How to view the list of all the routers?",
+      "level": 3,
+      "content": "To view the list of routers, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Routers. Here, you can view the list of all routers."
+    },
+    {
+      "heading": "b. How to create a router?",
+      "level": 3,
+      "content": "To create a router, follow the steps below:\nStep 1: Click on Create Routers.\nStep 2: Enter the router Name, select External VPC from the drop-down, and click Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ike-policy"
+  ]
+}

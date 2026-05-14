@@ -1,0 +1,18 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/account",
+  "title": "How can I change my Horizon portal password? | Account | Knowledge Base",
+  "path": "/knowledge-base/account",
+  "topic_path": [
+    "account"
+  ],
+  "category": "account",
+  "content": "To change your Horizon portal password, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to your profile and select Settings.\nStep 3: Select Change Password.\nStep 4: Enter your new password along with the current password and hit Change.\nIn case you do not remember your password, please raise a ticket. Once we verify your details, we will send an email with password reset instructions.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To change your Horizon portal password, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to your profile and select Settings.\nStep 3: Select Change Password.\nStep 4: Enter your new password along with the current password and hit Change.\nIn case you do not remember your password, please raise a ticket. Once we verify your details, we will send an email with password reset instructions."
+    }
+  ],
+  "links": []
+}

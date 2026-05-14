@@ -1,0 +1,21 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support/why-does-my-ace-linux-instance-keep-stopping",
+  "title": "Why does my Ace Linux Instance keep stopping? | Support | Knowledge Base",
+  "path": "/knowledge-base/support/why-does-my-ace-linux-instance-keep-stopping",
+  "topic_path": [
+    "support",
+    "why-does-my-ace-linux-instance-keep-stopping"
+  ],
+  "category": "support",
+  "content": "If your instance is overused, it may fail health checks. If you over-utilize resources, there are several reasons why your health check might fail. There are a few common reasons for an instance's inactivity:\nCPU: All the preceding processes necessitate CPU time to work. The kernel cannot perform standard operating system activities if the CPU is used at 100% for an extended period of time.\nNetworking: Your system won't be able to respond to ARP requests from status checks without networking. If this happens, your instance cannot communicate with other hosts.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "If your instance is overused, it may fail health checks. If you over-utilize resources, there are several reasons why your health check might fail. There are a few common reasons for an instance's inactivity:\nCPU: All the preceding processes necessitate CPU time to work. The kernel cannot perform standard operating system activities if the CPU is used at 100% for an extended period of time.\nNetworking: Your system won't be able to respond to ARP requests from status checks without networking. If this happens, your instance cannot communicate with other hosts."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/support/how-do-i-view-my-resources"
+  ]
+}

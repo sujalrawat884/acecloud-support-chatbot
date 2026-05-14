@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/utilities/how-do-you-upload-a-custom-image-to-glance-in-openstack",
+  "title": "How do you upload a custom image to Glance in OpenStack? | Utilities | Knowledge Base",
+  "path": "/knowledge-base/utilities/how-do-you-upload-a-custom-image-to-glance-in-openstack",
+  "topic_path": [
+    "utilities",
+    "how-do-you-upload-a-custom-image-to-glance-in-openstack"
+  ],
+  "category": "utilities",
+  "content": "This document provides step-by-step instructions for uploading an image to Glance. It includes setting up an Ubuntu server to access the OpenStack CLI, creating a new user, downloading the RC file, and uploading the image.\nFollow the below steps to upload a custom image to Glance:\nStep 1: Create a New User\na. Log in to the Customer portal.\nb. Navigate to Services and then click on My Services.\nc. Click on your project.\nd. Click on Utilities, then on User.\ne. Click on Create User.\nf. Enter the Username and Description for the user and click on Create User.\ng. Click on Download to save the user credential.\nStep 2: Download RC File\nTo learn how to download a RC file, follow the below steps:\na. Login to the horizon portal with the credential created above.\nb. Click on the region on top-left corner and select the region in which you want to upload your image.\nc. Click on the user icon in the top-right corner.\nd. Click on OpenStack RC File to download the RC file.\nStep 3: Set Up Ubuntu Server to Access OpenStack CLI\na. Run the below command to install the OpenStack CLI on your Ubuntu server:\nb. Upload the downloaded RC file to your server and source it to use the OpenStack CLI environment:\nNote: Enter the path location in place of </path/to/your/openstack.rc>\nc. Enter your Password.\nYou can now use the OpenStack CLI on your Ubuntu server to interact with your OpenStack environment.\nStep 4: Upload Your Image:\na. Copy the image to the Ubuntu server using SCP/SFTP/Mobaxterm.\nb. Use the below command to upload the image in your desired format (iso, vmdk, raw etc.)\nStep 5: Verify Image Upload:\nNavigate to Storage and click on Images, here you can view the uploaded image.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This document provides step-by-step instructions for uploading an image to Glance. It includes setting up an Ubuntu server to access the OpenStack CLI, creating a new user, downloading the RC file, and uploading the image.\nFollow the below steps to upload a custom image to Glance:\nStep 1: Create a New User\na. Log in to the Customer portal.\nb. Navigate to Services and then click on My Services.\nc. Click on your project.\nd. Click on Utilities, then on User.\ne. Click on Create User.\nf. Enter the Username and Description for the user and click on Create User.\ng. Click on Download to save the user credential.\nStep 2: Download RC File\nTo learn how to download a RC file, follow the below steps:\na. Login to the horizon portal with the credential created above.\nb. Click on the region on top-left corner and select the region in which you want to upload your image.\nc. Click on the user icon in the top-right corner.\nd. Click on OpenStack RC File to download the RC file.\nStep 3: Set Up Ubuntu Server to Access OpenStack CLI\na. Run the below command to install the OpenStack CLI on your Ubuntu server:\nb. Upload the downloaded RC file to your server and source it to use the OpenStack CLI environment:\nNote: Enter the path location in place of </path/to/your/openstack.rc>\nc. Enter your Password.\nYou can now use the OpenStack CLI on your Ubuntu server to interact with your OpenStack environment.\nStep 4: Upload Your Image:\na. Copy the image to the Ubuntu server using SCP/SFTP/Mobaxterm.\nb. Use the below command to upload the image in your desired format (iso, vmdk, raw etc.)\nStep 5: Verify Image Upload:\nNavigate to Storage and click on Images, here you can view the uploaded image."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-migrate-a-server-from-aws-to-ace-cloud"
+  ]
+}

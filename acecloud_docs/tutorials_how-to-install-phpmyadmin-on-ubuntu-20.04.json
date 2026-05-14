@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-phpmyadmin-on-ubuntu-20.04",
+  "title": "How to install phpMyAdmin on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-phpmyadmin-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-phpmyadmin-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMany customers need the functionalities that a DBMS like MySQL has to offer as they might not feel safe using the server simply through the MySQL client.\nUsers may communicate with MySQL using a website interface, thanks to phpMyAdmin. We'll go through how to set up phpMyAdmin on Ubuntu Linux 20.04 server, secure it, and then utilize it to safely manage your databases.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA system installed with Ubuntu Linux 20.04 or later\nLAMP stack configured on your Linux serverMySQL installation guideApache web server installation guide\nMySQL installation guide\nApache web server installation guide\nKnowledge of Linux CLI\n\nGet Started\n\nStep 1: Configuring phpMyAdmin\n\nphpMyAdmin may be installed from the standard Ubuntu repositories using APT.\na. If you are a non-root user, use sudo command to upgrade the package index on your server:\nb. Run the below command to install these packages onto your system. First, we have to install php (if not already installed) using the following command:\nc. Use the following command to download package and start phpMyAdmin installation.\nImportant: If you have enabled Validate Password plugin for MySQL, you will encounter this error. In order to resolve this, you need to disable password for mySQL and try again.\nChoose abort and do the following process after exit.\nNow open MySQL in your terminal.\nOr if you have set a password on MySQL then, use the following command:\nUse this command to uninstall the password component to prevent it from being started.\nNow exit your mysql client.\nRun the installation command again.\nUse this command to enable the password component again in MySQL.\nd. To setup the mbstring PHP extension, type the following command:\ne. You need to restart your Apache server by running the following command.\nphpMyAdmin is installed and set up to pair with Apache. You now have to make sure that users in your MySQL have the permissions necessary for working with the application before you can log in and start working with your MySQL databases.\n\nStep 2 : Initial Setup and User Authentication\n\na. To open phpMyAdmin in your browser, follow these steps to setup a password-based access by creating an account to login:-\nb. Check access levels of existing accounts by using the below command:\nc. To setup a password for root account, use the below commands.\nOr if you have an older version try:\nd. Now, check again the list of existing accounts to confirm.\ne. Follow these steps for making a user for separate access to phpMyAdmin.\nOr if you have a password setup use:\nf. Type this command to create a user.\nAgain, if you have an older version try:\ng. To grant suitable privileges to your user, type the following command:\nh. After this you can exit MySQL and run phpMyAdmin in your browser.\ni. To access phpMyAdmin interface from your browser, type your IP address, or your server's IP address, or your domain followed by /phpMyAdmin.\n\nConclusion\n\nAfter it has been set up, your Ubuntu 20.04 server must now be prepared to use phpMyAdmin. Using this interface, you may do common tasks including deleting and altering present structures and data in addition to creating databases, users, and tables.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Many customers need the functionalities that a DBMS like MySQL has to offer as they might not feel safe using the server simply through the MySQL client.\nUsers may communicate with MySQL using a website interface, thanks to phpMyAdmin. We'll go through how to set up phpMyAdmin on Ubuntu Linux 20.04 server, secure it, and then utilize it to safely manage your databases."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA system installed with Ubuntu Linux 20.04 or later\nLAMP stack configured on your Linux serverMySQL installation guideApache web server installation guide\nMySQL installation guide\nApache web server installation guide\nKnowledge of Linux CLI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Configuring phpMyAdmin",
+      "level": 4,
+      "content": "phpMyAdmin may be installed from the standard Ubuntu repositories using APT.\na. If you are a non-root user, use sudo command to upgrade the package index on your server:\nb. Run the below command to install these packages onto your system. First, we have to install php (if not already installed) using the following command:\nc. Use the following command to download package and start phpMyAdmin installation.\nImportant: If you have enabled Validate Password plugin for MySQL, you will encounter this error. In order to resolve this, you need to disable password for mySQL and try again.\nChoose abort and do the following process after exit.\nNow open MySQL in your terminal.\nOr if you have set a password on MySQL then, use the following command:\nUse this command to uninstall the password component to prevent it from being started.\nNow exit your mysql client.\nRun the installation command again.\nUse this command to enable the password component again in MySQL.\nd. To setup the mbstring PHP extension, type the following command:\ne. You need to restart your Apache server by running the following command.\nphpMyAdmin is installed and set up to pair with Apache. You now have to make sure that users in your MySQL have the permissions necessary for working with the application before you can log in and start working with your MySQL databases."
+    },
+    {
+      "heading": "Step 2 : Initial Setup and User Authentication",
+      "level": 4,
+      "content": "a. To open phpMyAdmin in your browser, follow these steps to setup a password-based access by creating an account to login:-\nb. Check access levels of existing accounts by using the below command:\nc. To setup a password for root account, use the below commands.\nOr if you have an older version try:\nd. Now, check again the list of existing accounts to confirm.\ne. Follow these steps for making a user for separate access to phpMyAdmin.\nOr if you have a password setup use:\nf. Type this command to create a user.\nAgain, if you have an older version try:\ng. To grant suitable privileges to your user, type the following command:\nh. After this you can exit MySQL and run phpMyAdmin in your browser.\ni. To access phpMyAdmin interface from your browser, type your IP address, or your server's IP address, or your domain followed by /phpMyAdmin."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "After it has been set up, your Ubuntu 20.04 server must now be prepared to use phpMyAdmin. Using this interface, you may do common tasks including deleting and altering present structures and data in addition to creating databases, users, and tables."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-phpmyadmin-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pacman-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pip-on-centos-8"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-sublime-text-editor-on-ubuntu-20.04",
+  "title": "How to install Sublime Text Editor on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-sublime-text-editor-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-sublime-text-editor-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nSublime Text is a widely used and highly customizable text editor loved by developers for its speed, simplicity, and powerful features. This tutorial will guide you through the process of installing Sublime Text on Ubuntu 20.04, ensuring you have everything you need to get started with this popular editor.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA system running Ubuntu 20.04\nAccess to a terminal with sudo privileges\nStable internet connection\n\nGet Started\n\nStep 1: Add the Sublime Text GPG key to your system by running the following command:\nStep 2: Add the Sublime Text APT repository to the package sources list by executing the following command:\nStep 3: Update the package list to include the Sublime Text repository by running the following command:\nStep 4: Install Sublime Text by executing the following command:\nStep 5: Launch Sublime Text by running the following command in the terminal:\n\nConclusion\n\nYou have successfully installed Sublime Text Editor on your Ubuntu 20.04 system. You can now explore and take advantage of its powerful features, extensive customization options, and efficient workflow. Sublime Text provides an excellent environment for coding, text editing, and project management. Enjoy your experience with Sublime Text as you embark on your coding journey!",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Sublime Text is a widely used and highly customizable text editor loved by developers for its speed, simplicity, and powerful features. This tutorial will guide you through the process of installing Sublime Text on Ubuntu 20.04, ensuring you have everything you need to get started with this popular editor."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA system running Ubuntu 20.04\nAccess to a terminal with sudo privileges\nStable internet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Add the Sublime Text GPG key to your system by running the following command:\nStep 2: Add the Sublime Text APT repository to the package sources list by executing the following command:\nStep 3: Update the package list to include the Sublime Text repository by running the following command:\nStep 4: Install Sublime Text by executing the following command:\nStep 5: Launch Sublime Text by running the following command in the terminal:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed Sublime Text Editor on your Ubuntu 20.04 system. You can now explore and take advantage of its powerful features, extensive customization options, and efficient workflow. Sublime Text provides an excellent environment for coding, text editing, and project management. Enjoy your experience with Sublime Text as you embark on your coding journey!"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-sublime-text-editor-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-open-litespeed-web-server-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tix-package-on-ubuntu-20.04"
+  ]
+}

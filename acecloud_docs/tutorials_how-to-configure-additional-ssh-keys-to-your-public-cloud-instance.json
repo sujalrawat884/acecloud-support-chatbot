@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-additional-ssh-keys-to-your-public-cloud-instance",
+  "title": "How to configure additional SSH keys to your public cloud instance? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-configure-additional-ssh-keys-to-your-public-cloud-instance",
+  "topic_path": [
+    "tutorials",
+    "how-to-configure-additional-ssh-keys-to-your-public-cloud-instance"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOnly one SSH key can be set up when creating an instance for the initial connection. To allow other users to access your instance, additional keys can be added by configuring the authorized keys file.\nIn the previous article, the user generated a key on one server, used SSH copy id to paste the key on the second server. Then accessed the second server from the first server itself.\nThis guide explains how to configure additional SSH keys for connections to your instance.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nA Public Cloud Instance\nAdministrative access (root) to your instance via SSH\nAccess to Openstack Portal GUI\nSecond server to access the user account\n\nGet Started\n\nStep 1: Create a new public cloud instance\nClick here to learn how to create a new public cloud instance.\nStep 2: Generate a new SSH keypair to your instance\nEnter the below command to generate a new key pair.\nStep 3: You can now enter a file path or press enter to select default path (~/. ssh directory) to save your keypair.\nStep 4: If you want to overwrite your existing key, enter Y. This process is not reversable.\nStep 5: Your keypair’s fingerprint and random art image is now generated.\nStep 6: Navigate to your .sh directory using the below command to access/view your keys:\nStep 7: Enter ls to view the files present in the above directory.\nYou will now see two key files listed in the directory\nid_rsa – Private authorized key of the pair.\nId_rsa.pub - Public authorized key of the pair.\nStep 8: Enter the below command to view and copy the id_rsa.pub file (public authorized key).\nStep 9: Copy the public authorized key and paste it in the authorized_keys folder (home/user/.ssh/authorized_keys). Enter the below command to make changes in authorized_keys file.\nStep 10: Enter the below command to access the private authorized key (id_rsa), copy and save the key in your local system (save the file in pem format).\nNote: This will be the additional key that will be used to access this server.\nStep 11: Now open a new session and access the same server using the new additional key.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Only one SSH key can be set up when creating an instance for the initial connection. To allow other users to access your instance, additional keys can be added by configuring the authorized keys file.\nIn the previous article, the user generated a key on one server, used SSH copy id to paste the key on the second server. Then accessed the second server from the first server itself.\nThis guide explains how to configure additional SSH keys for connections to your instance."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nA Public Cloud Instance\nAdministrative access (root) to your instance via SSH\nAccess to Openstack Portal GUI\nSecond server to access the user account"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Create a new public cloud instance\nClick here to learn how to create a new public cloud instance.\nStep 2: Generate a new SSH keypair to your instance\nEnter the below command to generate a new key pair.\nStep 3: You can now enter a file path or press enter to select default path (~/. ssh directory) to save your keypair.\nStep 4: If you want to overwrite your existing key, enter Y. This process is not reversable.\nStep 5: Your keypair’s fingerprint and random art image is now generated.\nStep 6: Navigate to your .sh directory using the below command to access/view your keys:\nStep 7: Enter ls to view the files present in the above directory.\nYou will now see two key files listed in the directory\nid_rsa – Private authorized key of the pair.\nId_rsa.pub - Public authorized key of the pair.\nStep 8: Enter the below command to view and copy the id_rsa.pub file (public authorized key).\nStep 9: Copy the public authorized key and paste it in the authorized_keys folder (home/user/.ssh/authorized_keys). Enter the below command to make changes in authorized_keys file.\nStep 10: Enter the below command to access the private authorized key (id_rsa), copy and save the key in your local system (save the file in pem format).\nNote: This will be the additional key that will be used to access this server.\nStep 11: Now open a new session and access the same server using the new additional key."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-additional-ssh-keys-to-your-public-cloud-instance",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-back-up-restore-and-migrate-a-mongodb-database-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-static-ip-on-ubuntu"
+  ]
+}

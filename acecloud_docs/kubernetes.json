@@ -1,0 +1,31 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes",
+  "title": "How to Manage Kubernetes Cluster? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes",
+  "topic_path": [
+    "kubernetes"
+  ],
+  "category": "kubernetes",
+  "content": "a. How to view the list of Kubernetes clusters?\n\nTo view the list of Kubernetes clusters, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Here, you can view all your Kubernetes clusters.\n\nb. How to create a Kubernetes cluster?\n\nTo create a Kubernetes Cluster, follow the steps given below:\nStep 1: Click on the Create button.\nStep 2: Enter the cluster Name, select the Kubernetes Version, and click Next.\nStep 3: Select your network specification.\nNetwork Provider\nSelect your network provider from the below options: 1. Flannel 2. Calico 3. Canal\nProject Network Isolation\nSelect Enabled if you want to provide project network isolation, otherwise select Disabled. Note: Project network isolation is not available for Flannel network provider.\nCluster Endpoint Access\nSelect cluster endpoint access as Public or Private.\nCIDR block\nEnter IP address to define your IP range. Note: It is only available when you select a private cluster endpoint access.\nAdd Source\nClick on Add Source to add more CIDR block.\nStep 4: Select Cluster Options and click Next.\nNginx Ingress\nSelect Enabled to opt-in for Nginx Ingress otherwise choose Disabled.\nNginx Default Backend\nSelect Enabled to opt-in for Nginx Default Backend otherwise choose Disabled.\nSecrets Encryption\nSelect Enabled to opt-in for Secrets Encryption otherwise choose Disabled.\netcd Snapshot Backup\nSelect Yes to opt-in for etcd Snapshot Backup otherwise choose No.\nRecurring etcd Snapshot Enabled\nSelect Yes to opt-in for Recurring etcd Snapshot Enabled otherwise choose No.\nRecurring etcd Snapshot Interval\nEnter the frequency in hours at which you want to take snapshots.\nRecurring etcd Snapshot Retention\nEnter the number of recurring snapshots to be retained before being deleted.\nMaximum Worker Nodes Unavailable\nEnter the maximum number of worker nodes that can be unavailable.\nDrain nodes\nSelect Yes to opt-in for Drain nodes otherwise choose No.\nStep 5: Enter Worker Node Configuration and click Next.\nWorker node group name\nEnter name for worker node group.\nFlavor Type\nSelect your flavor type from the dropdown.\nFlavor Name\nSelect your flavor from the dropdown.\nQuantity of worker nodes\nEnter the number of worker nodes in a node group within the Kubernetes cluster.\nVolume\nEnter the storage volume attached to each node.\nSecurity Group\nSelect security group from the dropdown.\nStep 6: Review the cluster details and click Create.\n\nc. How to delete a Kubernetes cluster?\n\nTo delete a cluster, follow the steps given below:\nStep 1: Click the kebab menu corresponding to the cluster you want to delete and select Delete.\nStep 4: Click Confirm to complete the deletion.",
+  "sections": [
+    {
+      "heading": "a. How to view the list of Kubernetes clusters?",
+      "level": 3,
+      "content": "To view the list of Kubernetes clusters, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Here, you can view all your Kubernetes clusters."
+    },
+    {
+      "heading": "b. How to create a Kubernetes cluster?",
+      "level": 3,
+      "content": "To create a Kubernetes Cluster, follow the steps given below:\nStep 1: Click on the Create button.\nStep 2: Enter the cluster Name, select the Kubernetes Version, and click Next.\nStep 3: Select your network specification.\nNetwork Provider\nSelect your network provider from the below options: 1. Flannel 2. Calico 3. Canal\nProject Network Isolation\nSelect Enabled if you want to provide project network isolation, otherwise select Disabled. Note: Project network isolation is not available for Flannel network provider.\nCluster Endpoint Access\nSelect cluster endpoint access as Public or Private.\nCIDR block\nEnter IP address to define your IP range. Note: It is only available when you select a private cluster endpoint access.\nAdd Source\nClick on Add Source to add more CIDR block.\nStep 4: Select Cluster Options and click Next.\nNginx Ingress\nSelect Enabled to opt-in for Nginx Ingress otherwise choose Disabled.\nNginx Default Backend\nSelect Enabled to opt-in for Nginx Default Backend otherwise choose Disabled.\nSecrets Encryption\nSelect Enabled to opt-in for Secrets Encryption otherwise choose Disabled.\netcd Snapshot Backup\nSelect Yes to opt-in for etcd Snapshot Backup otherwise choose No.\nRecurring etcd Snapshot Enabled\nSelect Yes to opt-in for Recurring etcd Snapshot Enabled otherwise choose No.\nRecurring etcd Snapshot Interval\nEnter the frequency in hours at which you want to take snapshots.\nRecurring etcd Snapshot Retention\nEnter the number of recurring snapshots to be retained before being deleted.\nMaximum Worker Nodes Unavailable\nEnter the maximum number of worker nodes that can be unavailable.\nDrain nodes\nSelect Yes to opt-in for Drain nodes otherwise choose No.\nStep 5: Enter Worker Node Configuration and click Next.\nWorker node group name\nEnter name for worker node group.\nFlavor Type\nSelect your flavor type from the dropdown.\nFlavor Name\nSelect your flavor from the dropdown.\nQuantity of worker nodes\nEnter the number of worker nodes in a node group within the Kubernetes cluster.\nVolume\nEnter the storage volume attached to each node.\nSecurity Group\nSelect security group from the dropdown.\nStep 6: Review the cluster details and click Create."
+    },
+    {
+      "heading": "c. How to delete a Kubernetes cluster?",
+      "level": 3,
+      "content": "To delete a cluster, follow the steps given below:\nStep 1: Click the kebab menu corresponding to the cluster you want to delete and select Delete.\nStep 4: Click Confirm to complete the deletion."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-yaml-file"
+  ]
+}

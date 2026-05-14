@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04",
+  "title": "How to import and export a MongoDB database on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMongoDB database is created and managed by MongoDB. It is widely recognized as a NoSQL database system renowned for its scalability, robustness, dependability, and user-friendly nature.\nThis tutorial aims to demonstrate the process of importing and exporting MongoDB databases, emphasizing that these operations involve handling data in format that humans can easily read and is compatible with various other software applications.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nA server running Ubuntu version 20.04 with sudo access and a UFW firewall is turned on.\nEnsure that MongoDB is installed.\nComprehending the disparities between JSON data and BSON data.\n\nGet Started\n\nStep 1 - Import data into MongoDB\n\nFor importing data into MongoDB, let's use a widely used MongoDB database containing restaurant's information. You can download this database in the .json format by running the following wget command:\nOnce it is downloaded, you will get a file named primer-dataset located in current directory. To import data from the downloaded file into newly created database, newdb and in a collection named restaurants, employ the following command:\nTo confirm the successful import, establish a connection to newdb database:\nDetermine the number of documents in restaurants collection by executing the following command:\nRetrieve the initial document from restaurants collection using the following query:\nTo exit, type the following command:\n\nStep 2 - Export data from MongoDB\n\nTo extract data from MongoDB, execute the mongoexport command. This command provides the flexibility to perform detailed exports by specifying the database, collection, field and incorporating a query.\nLet's consider the collection of restaurants from newdb that we previously imported as an example. The export can be executed in the following way:\nIn certain situations, it might be necessary to export a specific subset of your database collection. Given the structure as well as data within JSON file of restaurants, our objective is to export all restaurants that fulfill the conditions of being located in Bronx borough as well as specializing in Chinese cuisine. For direct retrieval of information from MongoDB while maintaining an active connection, simply reconnect to database.\nExecute the following query:\nTo exit, enter the following command:\nIf you prefer to export data using sudo command rather than maintaining a database connection, you can incorporate previous query into mongoexport command in the following manner:\nUse the commands cat and less to scan through the data:\n\nConclusion\n\nWe have successfully demonstrated how to import and export a MongoDB Database on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "MongoDB database is created and managed by MongoDB. It is widely recognized as a NoSQL database system renowned for its scalability, robustness, dependability, and user-friendly nature.\nThis tutorial aims to demonstrate the process of importing and exporting MongoDB databases, emphasizing that these operations involve handling data in format that humans can easily read and is compatible with various other software applications."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nA server running Ubuntu version 20.04 with sudo access and a UFW firewall is turned on.\nEnsure that MongoDB is installed.\nComprehending the disparities between JSON data and BSON data."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1 - Import data into MongoDB",
+      "level": 4,
+      "content": "For importing data into MongoDB, let's use a widely used MongoDB database containing restaurant's information. You can download this database in the .json format by running the following wget command:\nOnce it is downloaded, you will get a file named primer-dataset located in current directory. To import data from the downloaded file into newly created database, newdb and in a collection named restaurants, employ the following command:\nTo confirm the successful import, establish a connection to newdb database:\nDetermine the number of documents in restaurants collection by executing the following command:\nRetrieve the initial document from restaurants collection using the following query:\nTo exit, type the following command:"
+    },
+    {
+      "heading": "Step 2 - Export data from MongoDB",
+      "level": 4,
+      "content": "To extract data from MongoDB, execute the mongoexport command. This command provides the flexibility to perform detailed exports by specifying the database, collection, field and incorporating a query.\nLet's consider the collection of restaurants from newdb that we previously imported as an example. The export can be executed in the following way:\nIn certain situations, it might be necessary to export a specific subset of your database collection. Given the structure as well as data within JSON file of restaurants, our objective is to export all restaurants that fulfill the conditions of being located in Bronx borough as well as specializing in Chinese cuisine. For direct retrieval of information from MongoDB while maintaining an active connection, simply reconnect to database.\nExecute the following query:\nTo exit, enter the following command:\nIf you prefer to export data using sudo command rather than maintaining a database connection, you can incorporate previous query into mongoexport command in the following manner:\nUse the commands cat and less to scan through the data:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to import and export a MongoDB Database on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-instance-with-terraform",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-7zip-on-ubuntu-20.04"
+  ]
+}

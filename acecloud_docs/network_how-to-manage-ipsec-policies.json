@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-policies",
+  "title": "How to Manage IPsec Policies? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-ipsec-policies",
+  "topic_path": [
+    "network",
+    "how-to-manage-ipsec-policies"
+  ],
+  "category": "network",
+  "content": "a. How do I view all of my IPsec policies?\n\nTo view all of your IPsec policies, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the IPsec Policies tab to view all of your IPsec policies.\n\nb. How do I create an IPsec policy?\n\nTo create an IPsec policy, follow the steps below:\nStep 1: Click Create IPSec Policy.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the IPsec policy.\nDescription\nEnter a short explanation of the purpose or usage of the policy.\nAuthorization algorithm\nSelect the algorithm used for authenticating data during transmission. Common options include SHA1, SHA256, SHA384 and SHA512.\nEncapsulation Mode\nSelect the mode used to encapsulate the data packets. Common modes include tunnel and transport.\nEncryption algorithm\nSelect the algorithm used to encrypt the data being transmitted. Common choices are 3DES, AES128, AES192 and AES256.\nLifetime units\nSelect the unit of time that specifies the duration for which the IPsec Security Association (SA) is valid.\nLifetime value for IPSEC keys\nEnter the value that defines how long the IPsec keys should be valid before they need to be refreshed or re-established\nPerfect Forward Secrecy\nSelect the group. This feature ensures that the compromise of one key does not compromise past session keys. Common options are Group 2, Group 5, and Group 14.\nTransform Protocol\nSelect the protocol used for transforming and securing the data. Common protocols include ESP, AH, and AH-ESP.\n\nc. How do I edit an IPsec policy?\n\nTo edit an IPsec policy, follow the steps below:\nStep 1: Choose the IPsec policy you want to edit, click on Actions, and choose Edit IPsec Policy from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit.\n\nd. How do I delete an IPsec policy?\n\nYou can delete an IPsec policy by clicking Actions and then selecting Delete IPsec Policy from the drop-down menu.\n\ne. How do I view an overview of IPsec policy?\n\nTo view an overview of IPsec policy, follow the steps below:\nStep 1: Click on the IPsec policy name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IPsec policy.",
+  "sections": [
+    {
+      "heading": "a. How do I view all of my IPsec policies?",
+      "level": 3,
+      "content": "To view all of your IPsec policies, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the IPsec Policies tab to view all of your IPsec policies."
+    },
+    {
+      "heading": "b. How do I create an IPsec policy?",
+      "level": 3,
+      "content": "To create an IPsec policy, follow the steps below:\nStep 1: Click Create IPSec Policy.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the IPsec policy.\nDescription\nEnter a short explanation of the purpose or usage of the policy.\nAuthorization algorithm\nSelect the algorithm used for authenticating data during transmission. Common options include SHA1, SHA256, SHA384 and SHA512.\nEncapsulation Mode\nSelect the mode used to encapsulate the data packets. Common modes include tunnel and transport.\nEncryption algorithm\nSelect the algorithm used to encrypt the data being transmitted. Common choices are 3DES, AES128, AES192 and AES256.\nLifetime units\nSelect the unit of time that specifies the duration for which the IPsec Security Association (SA) is valid.\nLifetime value for IPSEC keys\nEnter the value that defines how long the IPsec keys should be valid before they need to be refreshed or re-established\nPerfect Forward Secrecy\nSelect the group. This feature ensures that the compromise of one key does not compromise past session keys. Common options are Group 2, Group 5, and Group 14.\nTransform Protocol\nSelect the protocol used for transforming and securing the data. Common protocols include ESP, AH, and AH-ESP."
+    },
+    {
+      "heading": "c. How do I edit an IPsec policy?",
+      "level": 3,
+      "content": "To edit an IPsec policy, follow the steps below:\nStep 1: Choose the IPsec policy you want to edit, click on Actions, and choose Edit IPsec Policy from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit."
+    },
+    {
+      "heading": "d. How do I delete an IPsec policy?",
+      "level": 3,
+      "content": "You can delete an IPsec policy by clicking Actions and then selecting Delete IPsec Policy from the drop-down menu."
+    },
+    {
+      "heading": "e. How do I view an overview of IPsec policy?",
+      "level": 3,
+      "content": "To view an overview of IPsec policy, follow the steps below:\nStep 1: Click on the IPsec policy name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IPsec policy."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-policies",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ike-policy",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-virtual-private-cloud-vpc"
+  ]
+}

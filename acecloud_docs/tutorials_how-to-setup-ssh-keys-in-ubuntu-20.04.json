@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-ssh-keys-in-ubuntu-20.04",
+  "title": "How to setup SSH keys in Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-setup-ssh-keys-in-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-setup-ssh-keys-in-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIn the SSH protocol, an access credential is known as an SSH key. It serves a similar purpose as usernames and passwords, although system administrators and power users typically use the keys to automate procedures and achieve single sign-on. This is one of the best ways to keep your server secured whilst being able to access it from multiple other VMs.\nLet us see how to generate a keypair for Ubuntu 20.04 and then use it to access the host server.\n\nPrerequisites\n\nUbuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nSecond server to access the user account.\nWorking knowledge of the Linux command line.\n\nGet Started\n\nThis is the host server that we are trying to access.\nThis is the server from which we are trying to access the main server.\nStep 1:\nEnter the following command to generate a key pair.\nStep 2:\nYou can now enter a file path or press enter to select default path to save your keypair.\nIf you want to overwrite your existing key, press y. This process is not reversable.\nYour keypair’s fingerprint and random art image is now generated.\nStep 3:\nEnter the command ‘ssh-copy-id username@remote_host’ or ‘ssh-copy-id root@remote_host’ to get the root access.\nStep 4:\nEnter your host server’s password to continue. Once entered you are now connected.\nStep 5:\nUse the command ‘ ssh username@remote_host’ or 'ssh root@remote_host' depending on the acccess you specified to login to the host server.\nYou are now logged in to your host server.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "In the SSH protocol, an access credential is known as an SSH key. It serves a similar purpose as usernames and passwords, although system administrators and power users typically use the keys to automate procedures and achieve single sign-on. This is one of the best ways to keep your server secured whilst being able to access it from multiple other VMs.\nLet us see how to generate a keypair for Ubuntu 20.04 and then use it to access the host server."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Ubuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nSecond server to access the user account.\nWorking knowledge of the Linux command line."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "This is the host server that we are trying to access.\nThis is the server from which we are trying to access the main server.\nStep 1:\nEnter the following command to generate a key pair.\nStep 2:\nYou can now enter a file path or press enter to select default path to save your keypair.\nIf you want to overwrite your existing key, press y. This process is not reversable.\nYour keypair’s fingerprint and random art image is now generated.\nStep 3:\nEnter the command ‘ssh-copy-id username@remote_host’ or ‘ssh-copy-id root@remote_host’ to get the root access.\nStep 4:\nEnter your host server’s password to continue. Once entered you are now connected.\nStep 5:\nUse the command ‘ ssh username@remote_host’ or 'ssh root@remote_host' depending on the acccess you specified to login to the host server.\nYou are now logged in to your host server."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-ssh-keys-in-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-setup-a-ufw-on-an-ubuntu-or-debian-cloud-server",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-ssh-terminal-through-mobaxterm-and-putty-in-windows"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-cluster-using-cli",
+  "title": "How to Manage a Cluster Using CLI? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-manage-a-cluster-using-cli",
+  "topic_path": [
+    "kubernetes",
+    "how-to-manage-a-cluster-using-cli"
+  ],
+  "category": "kubernetes",
+  "content": "To manage a cluster using CLI, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to manage the cluster using CLI.\nStep 4: Click on the Shell tab.\nStep 5: You can now manage the cluster using the CLI.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To manage a cluster using CLI, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to manage the cluster using CLI.\nStep 4: Click on the Shell tab.\nStep 5: You can now manage the cluster using the CLI."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-cluster-network",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-cpu-and-memory-utilization"
+  ]
+}

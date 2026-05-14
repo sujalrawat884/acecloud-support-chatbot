@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment",
+  "title": "How to install Ruby on Ubuntu 20.04 and setup programming environment? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nRuby is a popular programming language used for web development, data analysis, and many other applications. It serves as the basis for Ruby on Rails infrastructure. If you're using Ubuntu, you can install Ruby using the RVM (Ruby Version Manager). This tutorial will guide you throughout the installation process and will create a sample program to check its proper functioning. Here's how to do it:\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\n1. Server running Ubuntu 20.04\n2. Access to SSH-connected text editor\n3. User account with root or sudo access\n4. Internet connection\n\nKey\n\n· Red box- input.\n· Green box- Output.\n\nGet Started\n\nStep 1: Enter as Root User\nStep 2: Update the system\nBegin by updating the system repositories using the following command:\nStep 3: Install the Dependencies\nBefore installing RVM, you need to install the dependencies it requires. Open a terminal window and enter the following command:\nYou can confirm the installation by typing \"Y\" and pressing the Enter key when asked.\nStep 4: Installing RVM\nUse the GPG command to access the public key server which will verify the RVM installation releases. This command also provides legitimate sources for downloading the latest RVM releases. To install GPG, use the following command:\nOnce you have the dependencies installed, you can install RVM. Enter the following command in your terminal:\nThis command will download and install RVM on your system.\nStep 5: Loading RVM\nNext, you need to load RVM. Enter the following command in your terminal:\nThis command will load RVM into your shell session.\nNote: If you get the following error:\nYou may try using the following command to load rvm files:\nStep 6: Installing Ruby\nNow that RVM is installed and loaded, you can install Ruby by entering the following command in your terminal:\nThis command will download and install Ruby's latest version. By stating the version number, you can also specify a specific Ruby version. For example, to install Ruby 3.0.2, enter the following command:\nStep 7: Setting the default Ruby version\nYou can set the default version of Ruby, if you've installed multiple versions, using the following command:\nIn case, you have downloaded the default ruby version, use the following command to set the default:\nStep 8: Verifying the installation\nTo verify that Ruby is installed and working correctly, enter the following command in your terminal:\nStep 9: Testing the Ruby Environment\nWe can start by creating a simple program, which will verify that your environment is properly configured and help you become familiar with creating and executing a Ruby program. Create a new file using your preferred text editor, with the command below:\nType the following lines in the recently created file:\nSave and exit by pressing Ctrl + O and then Ctrl + X. Now, let's run the program, using the following command:\n\nConclusion\n\nYou now have Ruby installed on your Ubuntu system using RVM.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Ruby is a popular programming language used for web development, data analysis, and many other applications. It serves as the basis for Ruby on Rails infrastructure. If you're using Ubuntu, you can install Ruby using the RVM (Ruby Version Manager). This tutorial will guide you throughout the installation process and will create a sample program to check its proper functioning. Here's how to do it:"
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\n1. Server running Ubuntu 20.04\n2. Access to SSH-connected text editor\n3. User account with root or sudo access\n4. Internet connection"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "· Red box- input.\n· Green box- Output."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Enter as Root User\nStep 2: Update the system\nBegin by updating the system repositories using the following command:\nStep 3: Install the Dependencies\nBefore installing RVM, you need to install the dependencies it requires. Open a terminal window and enter the following command:\nYou can confirm the installation by typing \"Y\" and pressing the Enter key when asked.\nStep 4: Installing RVM\nUse the GPG command to access the public key server which will verify the RVM installation releases. This command also provides legitimate sources for downloading the latest RVM releases. To install GPG, use the following command:\nOnce you have the dependencies installed, you can install RVM. Enter the following command in your terminal:\nThis command will download and install RVM on your system.\nStep 5: Loading RVM\nNext, you need to load RVM. Enter the following command in your terminal:\nThis command will load RVM into your shell session.\nNote: If you get the following error:\nYou may try using the following command to load rvm files:\nStep 6: Installing Ruby\nNow that RVM is installed and loaded, you can install Ruby by entering the following command in your terminal:\nThis command will download and install Ruby's latest version. By stating the version number, you can also specify a specific Ruby version. For example, to install Ruby 3.0.2, enter the following command:\nStep 7: Setting the default Ruby version\nYou can set the default version of Ruby, if you've installed multiple versions, using the following command:\nIn case, you have downloaded the default ruby version, use the following command to set the default:\nStep 8: Verifying the installation\nTo verify that Ruby is installed and working correctly, enter the following command in your terminal:\nStep 9: Testing the Ruby Environment\nWe can start by creating a simple program, which will verify that your environment is properly configured and help you become familiar with creating and executing a Ruby program. Create a new file using your preferred text editor, with the command below:\nType the following lines in the recently created file:\nSave and exit by pressing Ctrl + O and then Ctrl + X. Now, let's run the program, using the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You now have Ruby installed on your Ubuntu system using RVM."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-rails-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rust-on-ubuntu-22.04"
+  ]
+}

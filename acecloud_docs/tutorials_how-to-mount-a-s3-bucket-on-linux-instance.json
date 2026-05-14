@@ -1,0 +1,63 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-mount-a-s3-bucket-on-linux-instance",
+  "title": "How to Mount a S3 Bucket on Linux Instance? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-mount-a-s3-bucket-on-linux-instance",
+  "topic_path": [
+    "tutorials",
+    "how-to-mount-a-s3-bucket-on-linux-instance"
+  ],
+  "category": "tutorials",
+  "content": "Step 1: Update the system.\n\nIf you are using a new Centos or Ubuntu instance, then update the system using the below commands:\na. For CentOS or Red Hat.\nb. For Ubuntu.\n\nStep 2: Install the dependencies.\n\na. In CentOS or Red Hat.\nb. In Ubuntu or Debian.\n\nStep 3: Clone s3fs source code from git.\n\nStep 4: Install the code.\n\nNow change to source code directory, compile and install the code with the following commands:\n\nStep 5: Check the s3fs command and installation.\n\nUse the below command to check where the s3fs command is placed in OS. It will also tell you the installation is ok.\n\nStep 6: Paste the access key and secret key.\n\nCreate a new file in /etc with the name passwd-s3fs and paste the access key and secret key in the below format.\n\nStep 7: Change the permission of the file.\n\nStep 8: Mount S3 bucket.\n\nNow create a directory or provide the path of an existing directory and mount S3 bucket in it.\nYou can make an entry in /etc/rc.local to automatically remount after reboot. Find the s3fs binary file by the which command and make the entry before the exit 0 line as below:\n\nStep 9: Check mounted s3 bucket.\n\nor",
+  "sections": [
+    {
+      "heading": "Step 1: Update the system.",
+      "level": 4,
+      "content": "If you are using a new Centos or Ubuntu instance, then update the system using the below commands:\na. For CentOS or Red Hat.\nb. For Ubuntu."
+    },
+    {
+      "heading": "Step 2: Install the dependencies.",
+      "level": 4,
+      "content": "a. In CentOS or Red Hat.\nb. In Ubuntu or Debian."
+    },
+    {
+      "heading": "Step 3: Clone s3fs source code from git.",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 4: Install the code.",
+      "level": 4,
+      "content": "Now change to source code directory, compile and install the code with the following commands:"
+    },
+    {
+      "heading": "Step 5: Check the s3fs command and installation.",
+      "level": 4,
+      "content": "Use the below command to check where the s3fs command is placed in OS. It will also tell you the installation is ok."
+    },
+    {
+      "heading": "Step 6: Paste the access key and secret key.",
+      "level": 4,
+      "content": "Create a new file in /etc with the name passwd-s3fs and paste the access key and secret key in the below format."
+    },
+    {
+      "heading": "Step 7: Change the permission of the file.",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 8: Mount S3 bucket.",
+      "level": 4,
+      "content": "Now create a directory or provide the path of an existing directory and mount S3 bucket in it.\nYou can make an entry in /etc/rc.local to automatically remount after reboot. Find the s3fs binary file by the which command and make the entry before the exit 0 line as below:"
+    },
+    {
+      "heading": "Step 9: Check mounted s3 bucket.",
+      "level": 4,
+      "content": "or"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-mount-a-s3-bucket-on-linux-instance",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-enable-remote-access-on-mysql",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-access-mysql-database-credentials"
+  ]
+}

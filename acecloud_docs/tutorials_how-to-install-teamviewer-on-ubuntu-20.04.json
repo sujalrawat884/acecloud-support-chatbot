@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-teamviewer-on-ubuntu-20.04",
+  "title": "How to install TeamViewer on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-teamviewer-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-teamviewer-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Introduction\n\nTeamViewer is the most popular remote access and collaboration software which allows transfer of files between computers. In this tutorial we will install TeamViewer on an Ubuntu server using CLI (Command Line Interface).\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system/server\nRoot access via sudo user\n\nGet Started\n\nStep 1: Download installation package\n\nTeamViewer is not a part of the official ubuntu repository, hence we need to download it from the official TeamViewer website link using wget command as shown below.\n\nStep 2: Install TeamViewer application\n\nType the following command to install the downloaded package on your system or server.\n\nStep 3: Checking TeamViewer ID and using other TeamViewer functions\n\nType the following command to view the TeamViewer ID for giving remote access of your system to your peers.\nYou can visit this page at TeamViewer Knowledgebase to learn about more TeamViewer commands.\n\nConclusion\n\nIn this tutorial we learned how to install TeamViewer on your Ubuntu system/server. It will enable your peers to gain access to your desktop and collaborate with you.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "level": 3,
+      "content": "TeamViewer is the most popular remote access and collaboration software which allows transfer of files between computers. In this tutorial we will install TeamViewer on an Ubuntu server using CLI (Command Line Interface)."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system/server\nRoot access via sudo user"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Download installation package",
+      "level": 4,
+      "content": "TeamViewer is not a part of the official ubuntu repository, hence we need to download it from the official TeamViewer website link using wget command as shown below."
+    },
+    {
+      "heading": "Step 2: Install TeamViewer application",
+      "level": 4,
+      "content": "Type the following command to install the downloaded package on your system or server."
+    },
+    {
+      "heading": "Step 3: Checking TeamViewer ID and using other TeamViewer functions",
+      "level": 4,
+      "content": "Type the following command to view the TeamViewer ID for giving remote access of your system to your peers.\nYou can visit this page at TeamViewer Knowledgebase to learn about more TeamViewer commands."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial we learned how to install TeamViewer on your Ubuntu system/server. It will enable your peers to gain access to your desktop and collaborate with you."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-teamviewer-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-strapi-for-production-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tensorflow-on-ubuntu-20.04"
+  ]
+}

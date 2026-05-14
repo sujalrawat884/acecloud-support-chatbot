@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-vpn-services",
+  "title": "How to Manage VPN Services? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-vpn-services",
+  "topic_path": [
+    "network",
+    "how-to-manage-vpn-services"
+  ],
+  "category": "network",
+  "content": "a. How do I view all of my VPN services?\n\nTo view all of your VPN services, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the VPN Services tab to view all of your VPN services.\n\nb. How do I create a VPN service?\n\nTo create a VPN service, follow the steps below:\nStep 1: Click Create VPN Service.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the VPN service.\nDescription\nEnter a short explanation of the purpose or usage of the service.\nRouter\nSelect the network router to be associated with the VPN service.\nSubnets\nSelect the IP address range that the VPN service covers.\nAdmin State\nEnable it to make the VPN service administrative status active.\n\nc. How do I edit a VPN service?\n\nTo edit a VPN service, follow the steps below:\nStep 1: Choose the VPN services you want to edit, click on Actions, and choose Edit Service from the drop-down menu.\nStep 2: Update the details that you want to change and click on Save Changes.\n\nd. How do I delete a VPN service?\n\nYou can delete a VPN service by clicking on Select and then selecting Delete Service from the drop-down menu.\n\ne. How do I view an overview of the VPN service?\n\nTo view an overview of the VPN service, follow the steps below:\nStep 1: Click on the VPN service name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected VPN service.",
+  "sections": [
+    {
+      "heading": "a. How do I view all of my VPN services?",
+      "level": 3,
+      "content": "To view all of your VPN services, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the VPN Services tab to view all of your VPN services."
+    },
+    {
+      "heading": "b. How do I create a VPN service?",
+      "level": 3,
+      "content": "To create a VPN service, follow the steps below:\nStep 1: Click Create VPN Service.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the VPN service.\nDescription\nEnter a short explanation of the purpose or usage of the service.\nRouter\nSelect the network router to be associated with the VPN service.\nSubnets\nSelect the IP address range that the VPN service covers.\nAdmin State\nEnable it to make the VPN service administrative status active."
+    },
+    {
+      "heading": "c. How do I edit a VPN service?",
+      "level": 3,
+      "content": "To edit a VPN service, follow the steps below:\nStep 1: Choose the VPN services you want to edit, click on Actions, and choose Edit Service from the drop-down menu.\nStep 2: Update the details that you want to change and click on Save Changes."
+    },
+    {
+      "heading": "d. How do I delete a VPN service?",
+      "level": 3,
+      "content": "You can delete a VPN service by clicking on Select and then selecting Delete Service from the drop-down menu."
+    },
+    {
+      "heading": "e. How do I view an overview of the VPN service?",
+      "level": 3,
+      "content": "To view an overview of the VPN service, follow the steps below:\nStep 1: Click on the VPN service name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected VPN service."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-vpn-services",
+    "https://docs.acecloud.ai/knowledge-base/network/managing-security-group",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-endpoint-groups"
+  ]
+}

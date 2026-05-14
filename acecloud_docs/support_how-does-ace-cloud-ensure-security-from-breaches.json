@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support/how-does-ace-cloud-ensure-security-from-breaches",
+  "title": "How does Ace Cloud ensure security from breaches? | Support | Knowledge Base",
+  "path": "/knowledge-base/support/how-does-ace-cloud-ensure-security-from-breaches",
+  "topic_path": [
+    "support",
+    "how-does-ace-cloud-ensure-security-from-breaches"
+  ],
+  "category": "support",
+  "content": "Check out how Ace Cloud secures your data from breaches:\nWhen you deploy Ace Cloud, we use our multi-layered firewall to protect your system from viruses and other attacks. We also build a scalable proxy architecture that can inspect SSL traffic. Finally, we keep data and applications safe with numerous secure servers and backups of all your files. An anti-DDoS solution protects the infrastructure, and we have a business continuity planning framework to deal with unexpected outages.\nAce Cloud services are PCI DSS certified, ensuring all security measures are in place to prevent data breaches. Users can also use our security tools, processes, and strategies to protect extremely sensitive data by enforcing standards such as two-factor authentication across all computing services.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Check out how Ace Cloud secures your data from breaches:\nWhen you deploy Ace Cloud, we use our multi-layered firewall to protect your system from viruses and other attacks. We also build a scalable proxy architecture that can inspect SSL traffic. Finally, we keep data and applications safe with numerous secure servers and backups of all your files. An anti-DDoS solution protects the infrastructure, and we have a business continuity planning framework to deal with unexpected outages.\nAce Cloud services are PCI DSS certified, ensuring all security measures are in place to prevent data breaches. Users can also use our security tools, processes, and strategies to protect extremely sensitive data by enforcing standards such as two-factor authentication across all computing services."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/support/how-to-set-a-maximum-fps-for-all-games-using-the-nvidia-control-panel-for-nvidia-rtx-gpus",
+    "https://docs.acecloud.ai/knowledge-base/support/does-ace-cloud-provide-cloud-migration-services"
+  ]
+}

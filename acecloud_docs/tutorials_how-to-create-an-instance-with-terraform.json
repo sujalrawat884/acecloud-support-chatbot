@@ -1,0 +1,93 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-instance-with-terraform",
+  "title": "How to create an instance with Terraform? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-create-an-instance-with-terraform",
+  "topic_path": [
+    "tutorials",
+    "how-to-create-an-instance-with-terraform"
+  ],
+  "category": "tutorials",
+  "content": "Learn how to launch an instance using Terraform with this step-by-step tutorial.\n\nWhat is a Terraform?\n\nTerraform is an infrastructure provisioning tool that allows you to construct infrastructure using code, often called Infrastructure as Code. Terraform, as a result, enables you to automate and maintain your infrastructure, platform, and applications that operate on that platform.\n\nHow does Terraform function?\n\nTerraform uses configuration files and version control to define and manage your whole infrastructure. This is accomplished by utilizing the two primary components of Terraform architecture: Core and Providers.\nRead and follow these instructions carefully. The instructions below describe how to create an instance with Terraform on Ubuntu.\n\nGet Sarted\n\nStep 1: Install Terraform\n\n(a) Add the HashiCorp GPG key.\n(b) For Terraform Repository.\n(c) Run the system update command and install Terraform.\n(d) Check if Terraform is installed correctly or not.\n\nStep 2: Creating a provider\n\nYou specify \"providers\" for your cloud environment in Terraform. Your OpenStack infrastructure resources are hosted by a \"provider.\" Make a file called provider.tf.\n\nStep 3: Paste the following code\n\nThe OpenStack provider is used to communicate with the numerous OpenStack resources. Before it can be utilized, the provider must be set up with the appropriate credentials.\n\nStep 4: Initialize the Terraform environment\n\nNow, you need to initialize the working directory, which actually contains the terraform .tf file.\n\nStep 5: Create a variable file\n\nStep 6: Paste the following variables and edit as per your usage\n\nStep 7: Create the main file\n\nStep 8: Paste the following command\n\nStep 9: Create an execution plan\n\nThis command is a quick method to see if the execution plan for a set of modifications fits your expectations without affecting actual resources or the state.\nAfter executing the command, enter your console username, password, and project name.\n\nStep 10: Execute the actions\n\nAfter executing the command, enter your console username, password, and project name again and enter yes to confirm.\nNow instance has been created, you can verify it on the portal.\n\nStep 11: Delete the instance\n\nAfter executing the command, enter yes to confirm. Your instance will be deleted.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Learn how to launch an instance using Terraform with this step-by-step tutorial."
+    },
+    {
+      "heading": "What is a Terraform?",
+      "level": 3,
+      "content": "Terraform is an infrastructure provisioning tool that allows you to construct infrastructure using code, often called Infrastructure as Code. Terraform, as a result, enables you to automate and maintain your infrastructure, platform, and applications that operate on that platform."
+    },
+    {
+      "heading": "How does Terraform function?",
+      "level": 3,
+      "content": "Terraform uses configuration files and version control to define and manage your whole infrastructure. This is accomplished by utilizing the two primary components of Terraform architecture: Core and Providers.\nRead and follow these instructions carefully. The instructions below describe how to create an instance with Terraform on Ubuntu."
+    },
+    {
+      "heading": "Get Sarted",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Install Terraform",
+      "level": 4,
+      "content": "(a) Add the HashiCorp GPG key.\n(b) For Terraform Repository.\n(c) Run the system update command and install Terraform.\n(d) Check if Terraform is installed correctly or not."
+    },
+    {
+      "heading": "Step 2: Creating a provider",
+      "level": 4,
+      "content": "You specify \"providers\" for your cloud environment in Terraform. Your OpenStack infrastructure resources are hosted by a \"provider.\" Make a file called provider.tf."
+    },
+    {
+      "heading": "Step 3: Paste the following code",
+      "level": 4,
+      "content": "The OpenStack provider is used to communicate with the numerous OpenStack resources. Before it can be utilized, the provider must be set up with the appropriate credentials."
+    },
+    {
+      "heading": "Step 4: Initialize the Terraform environment",
+      "level": 4,
+      "content": "Now, you need to initialize the working directory, which actually contains the terraform .tf file."
+    },
+    {
+      "heading": "Step 5: Create a variable file",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 6: Paste the following variables and edit as per your usage",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 7: Create the main file",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 8: Paste the following command",
+      "level": 4,
+      "content": ""
+    },
+    {
+      "heading": "Step 9: Create an execution plan",
+      "level": 4,
+      "content": "This command is a quick method to see if the execution plan for a set of modifications fits your expectations without affecting actual resources or the state.\nAfter executing the command, enter your console username, password, and project name."
+    },
+    {
+      "heading": "Step 10: Execute the actions",
+      "level": 4,
+      "content": "After executing the command, enter your console username, password, and project name again and enter yes to confirm.\nNow instance has been created, you can verify it on the portal."
+    },
+    {
+      "heading": "Step 11: Delete the instance",
+      "level": 4,
+      "content": "After executing the command, enter yes to confirm. Your instance will be deleted."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-instance-with-terraform",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-a-new-user-and-manage-permissions-in-mysql",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-import-and-export-a-mongodb-database-on-ubuntu-20.04"
+  ]
+}

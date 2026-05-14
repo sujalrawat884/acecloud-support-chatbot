@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/troubleshoot-connecting-to-your-ace-compute-instance",
+  "title": "Troubleshoot Connecting to your Ace Compute Instance | Network | Knowledge Base",
+  "path": "/knowledge-base/network/troubleshoot-connecting-to-your-ace-compute-instance",
+  "topic_path": [
+    "network",
+    "troubleshoot-connecting-to-your-ace-compute-instance"
+  ],
+  "category": "network",
+  "content": "Learn about troubleshooting options for the AceCloud instance.\na. Verify that your instance's security group allows access to port 22 (Linux) or port 3389 (Windows).\nStep 1: Login to your AceCloud Portal. Step 2: Navigate to Networks and then Security Groups from the left panel.\nStep 3: Click on the security group to view its port settings.\nStep 4: Click on Inbound Rules.\nStep 5: Verify that the port range is set to 22 for Linux instances or 3389 for Windows instances. If not, proceed to Step 6 to modify the settings.\nStep 6: Click on the Ellipsis menu and choose Edit Rule.\nNote: Alternatively, you can create a new security group rule that includes the necessary port configuration.\nStep 7: Update the port number as needed, scroll down, and click Update to save the changes.\nNote: Opening port 22 (for Linux) or 3389 (for Windows) to the public internet can expose your instance to potential unauthorized access or brute-force attacks. It is strongly recommended to restrict access using security group rules (e.g., limit to specific IP addresses).\nb. Verify that the rule direction is correctly set to Inbound or Outbound, depending on the intended traffic flow.\nc. Verify the network address configured for each subnet within your networks.\nCheck whether the network address is correctly configured. If it is incorrect, you can update the network address or modify the associated subnet as needed.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Learn about troubleshooting options for the AceCloud instance.\na. Verify that your instance's security group allows access to port 22 (Linux) or port 3389 (Windows).\nStep 1: Login to your AceCloud Portal. Step 2: Navigate to Networks and then Security Groups from the left panel.\nStep 3: Click on the security group to view its port settings.\nStep 4: Click on Inbound Rules.\nStep 5: Verify that the port range is set to 22 for Linux instances or 3389 for Windows instances. If not, proceed to Step 6 to modify the settings.\nStep 6: Click on the Ellipsis menu and choose Edit Rule.\nNote: Alternatively, you can create a new security group rule that includes the necessary port configuration.\nStep 7: Update the port number as needed, scroll down, and click Update to save the changes.\nNote: Opening port 22 (for Linux) or 3389 (for Windows) to the public internet can expose your instance to potential unauthorized access or brute-force attacks. It is strongly recommended to restrict access using security group rules (e.g., limit to specific IP addresses).\nb. Verify that the rule direction is correctly set to Inbound or Outbound, depending on the intended traffic flow.\nc. Verify the network address configured for each subnet within your networks.\nCheck whether the network address is correctly configured. If it is incorrect, you can update the network address or modify the associated subnet as needed."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-add-a-subnet-to-a-existing-private-network"
+  ]
+}

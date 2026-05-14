@@ -1,0 +1,73 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-docker-on-ubuntu-20.04",
+  "title": "How to install and use Docker on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-and-use-docker-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-and-use-docker-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nDocker allows users to package and run applications inside of containers. Both containers and virtual machines are isolated but, containers are more portable and resource friendly. Numerous containers can run at once on a single host due to the isolation.\nIn order to manage the containers, Docker uses a client-server architecture and the Docker daemon.\nYou will discover how to set up and utilize Docker on Ubuntu 20.04 in this article.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nWorking knowledge of the Linux command line.\n\nGet Started\n\nFor administering Docker or Kubernetes containers, Ubuntu is the best platform. This is because Ubuntu powers millions of machines worldwide, is swift, robust, and open-source, and runs the containers at scale.\nThis tutorial will cover docker installation using the official docker repository. (You may also use the default ubuntu repositories for installation but that doesn't ensure installation of the latest docker version)\nFollow the steps mentioned below to install Docker on Ubuntu 20.04 :\n1. Uninstall Older Versions\nUninstall all pre-existing older versions of Docker before proceeding with the installation of the latest version of Docker.\nUse the following command to remove the older versions :\n2. Updating the Package Repository\nUse the following command to update the existing list of packages :\nEnter the root user password when prompted to do so.\n3. Installing Prerequisite Packages\nInstall some prerequisite packages that enable apt to use packages over HTTPS.\nUse the following command to install the prerequisite packages :\n4. Adding the GPG Key\nThe legitimacy of a software package is confirmed by a GPG key.\nUse the following command to add the docker repository GPG key :\nThe output should display OK, verifying its legitimacy.\n5. Adding the Docker Repository\nUse the following command to add the Docker repository to apt sources :\nThis command will update our package database with the latest docker packages.\n6. Establish Installation Source\nUse the following command to establish that the Docker installation source is the Docker repository and not the Ubuntu repository :\nYou will see an output similar to this :\n7. Install Docker\nUse the following command to install Docker:\nWait for the installation to finish.\n8. Check Docker Status\nUse the following command to check Docker status:\nThe output will display that the Docker daemon is up and running.\n\nUsing Docker on Ubuntu\n\nRun the docker command in the terminal to access all Docker information, including syntax, options, and commands.\n\nDocker Images\n\nThe foundation for creating Docker containers are Docker images. The images can be found on Docker Hub, a repository for Docker files. All users are able to host their images on Docker Hub thanks to the repository, which provides a large selection of images, including Linux distributions and apps.\nThe sections below demonstrate various methods of using Docker images.\nUse the docker search command to search for images accessible on Docker Hub.\nSpecify the Image Name or Keyword you want to search for. For example, to search for all Node JS images, run :\nThe output of this command is a list of all images containing the nodejs keyword. If the official column has the OK parameter it indicates that the image was uploaded by the official company that created the project.\n\nPulling a Docker Image\n\nChoose the image you want, then use the pull option to download it. The syntax is :\nFor instance, pull the official python image by running :\nUse the image to run a container once it has been downloaded. If you try to run a container from an image that has not been downloaded yet, docker will download the image first before running the container.\nBrowse Downloaded Images\nUse the following command to see a list of previously downloaded images :\n\nDocker Containers\n\nA Docker container is a virtual environment that is built from a Docker image. To automatically download an image and construct a container, use an image you have already downloaded or specify it's name in the docker run command.\nFor example download a test image and start up a container using the python image.\nThis will create a container from the mentioned image but it will run in non-interactive mode, utilize the -i and -t switches to get shell access to the container.\nAfter running the container in interactive mode you can run the commands as usual, you do not need to use sudo as the shell has root access.\nUse the exit command to exit the container.\n\nManaging Containers\n\nUse the following command to view the list of all active containers :\nTo view the list of all active and inactive containers use the -a flag with the previous command.\nUse the following command to start a stopped container :\nYou can either use the container ID or the container name to specify the container you wish to start.\nFor example :\nUse the following command to stop a running container :\nYou can either use the container ID or the container name to specify the container you wish to stop.\nFor example :\nUse the following command to remove any irrelevant containers using the following command :\nYou can use either the container ID or the conatiner name to specify the container you wish to remove.\nFor example :\n\nDocker Volumes\n\nVolumes are the ideal method to store data generated and used by containers. Volumes are entirely managed by docker and stored on the host, they are not dependent on the container.\nUse the following command to create a docker volume:\nYou can assign any unique name you want to the volume.\nFor example:\nUse the following command to remove a docker volume:\nSpecify the name of the volume you wish to remove.\nFor example:\n\nUninstalling Docker and Related Files\n\nUse the following command to uninstall Docker Engine, CLI, containers and Docker compose packages:\nUse the following command to remove all Docker images, containers, volumes, or custom configuration files:\n\nConclusion\n\nThis tutorial showed how to install docker on ubuntu 20.04 and use it to download images, create containers and create volumes.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Docker allows users to package and run applications inside of containers. Both containers and virtual machines are isolated but, containers are more portable and resource friendly. Numerous containers can run at once on a single host due to the isolation.\nIn order to manage the containers, Docker uses a client-server architecture and the Docker daemon.\nYou will discover how to set up and utilize Docker on Ubuntu 20.04 in this article."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 installed, or an Ubuntu 20.04 server set up.\nUser account with admin privileges.\nWorking knowledge of the Linux command line."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "For administering Docker or Kubernetes containers, Ubuntu is the best platform. This is because Ubuntu powers millions of machines worldwide, is swift, robust, and open-source, and runs the containers at scale.\nThis tutorial will cover docker installation using the official docker repository. (You may also use the default ubuntu repositories for installation but that doesn't ensure installation of the latest docker version)\nFollow the steps mentioned below to install Docker on Ubuntu 20.04 :\n1. Uninstall Older Versions\nUninstall all pre-existing older versions of Docker before proceeding with the installation of the latest version of Docker.\nUse the following command to remove the older versions :\n2. Updating the Package Repository\nUse the following command to update the existing list of packages :\nEnter the root user password when prompted to do so.\n3. Installing Prerequisite Packages\nInstall some prerequisite packages that enable apt to use packages over HTTPS.\nUse the following command to install the prerequisite packages :\n4. Adding the GPG Key\nThe legitimacy of a software package is confirmed by a GPG key.\nUse the following command to add the docker repository GPG key :\nThe output should display OK, verifying its legitimacy.\n5. Adding the Docker Repository\nUse the following command to add the Docker repository to apt sources :\nThis command will update our package database with the latest docker packages.\n6. Establish Installation Source\nUse the following command to establish that the Docker installation source is the Docker repository and not the Ubuntu repository :\nYou will see an output similar to this :\n7. Install Docker\nUse the following command to install Docker:\nWait for the installation to finish.\n8. Check Docker Status\nUse the following command to check Docker status:\nThe output will display that the Docker daemon is up and running."
+    },
+    {
+      "heading": "Using Docker on Ubuntu",
+      "level": 3,
+      "content": "Run the docker command in the terminal to access all Docker information, including syntax, options, and commands."
+    },
+    {
+      "heading": "Docker Images",
+      "level": 3,
+      "content": "The foundation for creating Docker containers are Docker images. The images can be found on Docker Hub, a repository for Docker files. All users are able to host their images on Docker Hub thanks to the repository, which provides a large selection of images, including Linux distributions and apps.\nThe sections below demonstrate various methods of using Docker images.\nUse the docker search command to search for images accessible on Docker Hub.\nSpecify the Image Name or Keyword you want to search for. For example, to search for all Node JS images, run :\nThe output of this command is a list of all images containing the nodejs keyword. If the official column has the OK parameter it indicates that the image was uploaded by the official company that created the project."
+    },
+    {
+      "heading": "Pulling a Docker Image",
+      "level": 3,
+      "content": "Choose the image you want, then use the pull option to download it. The syntax is :\nFor instance, pull the official python image by running :\nUse the image to run a container once it has been downloaded. If you try to run a container from an image that has not been downloaded yet, docker will download the image first before running the container.\nBrowse Downloaded Images\nUse the following command to see a list of previously downloaded images :"
+    },
+    {
+      "heading": "Docker Containers",
+      "level": 3,
+      "content": "A Docker container is a virtual environment that is built from a Docker image. To automatically download an image and construct a container, use an image you have already downloaded or specify it's name in the docker run command.\nFor example download a test image and start up a container using the python image.\nThis will create a container from the mentioned image but it will run in non-interactive mode, utilize the -i and -t switches to get shell access to the container.\nAfter running the container in interactive mode you can run the commands as usual, you do not need to use sudo as the shell has root access.\nUse the exit command to exit the container."
+    },
+    {
+      "heading": "Managing Containers",
+      "level": 3,
+      "content": "Use the following command to view the list of all active containers :\nTo view the list of all active and inactive containers use the -a flag with the previous command.\nUse the following command to start a stopped container :\nYou can either use the container ID or the container name to specify the container you wish to start.\nFor example :\nUse the following command to stop a running container :\nYou can either use the container ID or the container name to specify the container you wish to stop.\nFor example :\nUse the following command to remove any irrelevant containers using the following command :\nYou can use either the container ID or the conatiner name to specify the container you wish to remove.\nFor example :"
+    },
+    {
+      "heading": "Docker Volumes",
+      "level": 3,
+      "content": "Volumes are the ideal method to store data generated and used by containers. Volumes are entirely managed by docker and stored on the host, they are not dependent on the container.\nUse the following command to create a docker volume:\nYou can assign any unique name you want to the volume.\nFor example:\nUse the following command to remove a docker volume:\nSpecify the name of the volume you wish to remove.\nFor example:"
+    },
+    {
+      "heading": "Uninstalling Docker and Related Files",
+      "level": 3,
+      "content": "Use the following command to uninstall Docker Engine, CLI, containers and Docker compose packages:\nUse the following command to remove all Docker images, containers, volumes, or custom configuration files:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This tutorial showed how to install docker on ubuntu 20.04 and use it to download images, create containers and create volumes."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-docker-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-anaconda-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-elinks-on-ubuntu-20.04"
+  ]
+}

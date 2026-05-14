@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair",
+  "title": "How to Manage a Key Pair? | Utilities | Knowledge Base",
+  "path": "/knowledge-base/utilities/how-to-manage-a-key-pair",
+  "topic_path": [
+    "utilities",
+    "how-to-manage-a-key-pair"
+  ],
+  "category": "utilities",
+  "content": "a. How to view all Key Pairs?\n\nTo view all Key Pairs, follow the steps given below:\nStep 1: Login to your account.\nStep 2: From the left-hand side menu, select Utilities and click Key Pair.\nHere, you can view all of your Key Pairs.\n\nb. How to create a Key Pair?\n\nTo create a Key Pair, follow the steps given below:\nStep 1: Click \"Create Key Pair.\"\nStep 2: Fill in the details and click Submit.\nStep 3: Click Download Key Pair.\nNote: Once closed, the private key cannot be saved/downloaded again.\n\nc. How to import a Key pair?\n\nTo import a key pair, follow the steps below:\nStep 1: Click on Import.\nStep 2: Fill in all the required details and click Import Key Pair.\n\nd. How to delete a key pair?\n\nTo delete a key pair, follow the steps below:\nStep 1: Select the checkbox against the key pair you want to delete and click the delete icon.\nStep 2: Click Delete to confirm deletion.\n\ne. How to view an overview of a Key Pair?\n\nTo view an overview of a key pair, follow the steps below:\nStep 1: Click on the key pair name for which you want to view the overview.\nStep 2: Here, you can view the overview.",
+  "sections": [
+    {
+      "heading": "a. How to view all Key Pairs?",
+      "level": 3,
+      "content": "To view all Key Pairs, follow the steps given below:\nStep 1: Login to your account.\nStep 2: From the left-hand side menu, select Utilities and click Key Pair.\nHere, you can view all of your Key Pairs."
+    },
+    {
+      "heading": "b. How to create a Key Pair?",
+      "level": 3,
+      "content": "To create a Key Pair, follow the steps given below:\nStep 1: Click \"Create Key Pair.\"\nStep 2: Fill in the details and click Submit.\nStep 3: Click Download Key Pair.\nNote: Once closed, the private key cannot be saved/downloaded again."
+    },
+    {
+      "heading": "c. How to import a Key pair?",
+      "level": 3,
+      "content": "To import a key pair, follow the steps below:\nStep 1: Click on Import.\nStep 2: Fill in all the required details and click Import Key Pair."
+    },
+    {
+      "heading": "d. How to delete a key pair?",
+      "level": 3,
+      "content": "To delete a key pair, follow the steps below:\nStep 1: Select the checkbox against the key pair you want to delete and click the delete icon.\nStep 2: Click Delete to confirm deletion."
+    },
+    {
+      "heading": "e. How to view an overview of a Key Pair?",
+      "level": 3,
+      "content": "To view an overview of a key pair, follow the steps below:\nStep 1: Click on the key pair name for which you want to view the overview.\nStep 2: Here, you can view the overview."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair",
+    "https://docs.acecloud.ai/knowledge-base/utilities",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-do-you-upload-a-custom-image-to-glance-in-openstack"
+  ]
+}

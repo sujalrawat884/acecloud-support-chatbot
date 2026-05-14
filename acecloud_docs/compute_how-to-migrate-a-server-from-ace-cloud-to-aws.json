@@ -1,0 +1,52 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-migrate-a-server-from-ace-cloud-to-aws",
+  "title": "How to Migrate a Server from Ace Cloud to AWS? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-migrate-a-server-from-ace-cloud-to-aws",
+  "topic_path": [
+    "compute",
+    "how-to-migrate-a-server-from-ace-cloud-to-aws"
+  ],
+  "category": "compute",
+  "content": "This guide provides a step-by-step process for migrating a Ubuntu server from Ace Cloud to AWS. The process involves creating snapshots, converting them into images, and transferring these images to AWS.\n\nStep 1: Create a Snapshot\n\nTo create a snapshot, follow the steps below:\na. Login to your account.\nb. Navigate to Compute and then click on Instances.\ne. Select the Instance from the list and click on the action icon.\nf. Choose Create Snapshot.\ng. Enter the Snapshot Name and hit Submit.\n\nStep 2: Create Volume from the Snapshot\n\na. Navigate to Storage then click on Volumes, locate the volume created from the snapshot.\nb. Click the Create Volume button.\nc. Enter the Volume Name and set the Volume Size as needed.\nd. In the Volume Source dropdown, select Snapshot and choose the appropriate snapshot from the list.\ne. Click Submit.\n\nStep 3: Upload Volume to Glance as Image\n\na. Click on Utilities, then on User.\nb. Click on Create User.\nc. Enter the Username and Description for the user and click on Create User.\nd. Click on Download to save the user credential.\ne. Login to the horizon portal with the credential created above.\nf. Navigate to the Volumes tab and click on Volumes.\ng. Select the volume from the list and click on the action icon. Select the Upload to Image option from the dropdown.\nh. Enter the Image Name and select the Disk Format (e.g., qcow2). Click on Upload.\n\nStep 4: Download Images Using OpenStack CLI\n\ni. Access a server with sufficient disk space: Ensure the server has enough volume space to store the images that will be downloaded.\nii. Install and configure OpenStack CLI on the server: Install the OpenStack CLI using the below command:\niii. Download the RC file from the horizon dashboard:\nTo download the RC file, follow the below steps:\na. Login to the horizon portal with the credentials created above.\nb. Click on the region in the top-left corner and select the region.\nc. Click on the user icon in the top-right corner.\nd. Click on OpenStack RC File to download the RC file.\niv. Use the following command to list images and check their status:\nNote: Replace <Image-Name> with the name of the image you uploaded.\nv. Wait for the images to be in the \"active\" state: The image should be in the \"active\" state before proceeding to download.\nvi. Download the image using the Glance client:\na. Once the image is active, use the following command to download it:\nNote: Replace <Image_Name> with the desired name for the downloaded image file and replace <Image-ID> with the ID of the image.\n\nStep 5: Upload Images to AWS S3\n\na. Configure AWS CLI on the server:\nEnter your AWS credentials and set the default region.\nb. Upload the images to AWS S3:\nNote: Replace <Image_Name> with the name of the downloaded image file and replace <Bucket_Name> with the name of your S3 bucket.\n\nStep 6: Register Images as AMIs in AWS\n\na. Import the images as AMIs:\nNote: Replace <Image_Description> with a description of the image, <Bucket_Name> with your S3 bucket name and <Image_path> with the key of the image file in S3.\nb. Monitor the import status:\nNote: Replace <Import_Task_ID> with the ID returned from the import-image command.\nLet it complete.\nc. Once the import is complete, the image will be available in the AMI section of AWS EC2. You can find it under Images > AMIs in the AWS Management Console.\nd. Using this uploaded image, you can launch your instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This guide provides a step-by-step process for migrating a Ubuntu server from Ace Cloud to AWS. The process involves creating snapshots, converting them into images, and transferring these images to AWS."
+    },
+    {
+      "heading": "Step 1: Create a Snapshot",
+      "level": 3,
+      "content": "To create a snapshot, follow the steps below:\na. Login to your account.\nb. Navigate to Compute and then click on Instances.\ne. Select the Instance from the list and click on the action icon.\nf. Choose Create Snapshot.\ng. Enter the Snapshot Name and hit Submit."
+    },
+    {
+      "heading": "Step 2: Create Volume from the Snapshot",
+      "level": 3,
+      "content": "a. Navigate to Storage then click on Volumes, locate the volume created from the snapshot.\nb. Click the Create Volume button.\nc. Enter the Volume Name and set the Volume Size as needed.\nd. In the Volume Source dropdown, select Snapshot and choose the appropriate snapshot from the list.\ne. Click Submit."
+    },
+    {
+      "heading": "Step 3: Upload Volume to Glance as Image",
+      "level": 3,
+      "content": "a. Click on Utilities, then on User.\nb. Click on Create User.\nc. Enter the Username and Description for the user and click on Create User.\nd. Click on Download to save the user credential.\ne. Login to the horizon portal with the credential created above.\nf. Navigate to the Volumes tab and click on Volumes.\ng. Select the volume from the list and click on the action icon. Select the Upload to Image option from the dropdown.\nh. Enter the Image Name and select the Disk Format (e.g., qcow2). Click on Upload."
+    },
+    {
+      "heading": "Step 4: Download Images Using OpenStack CLI",
+      "level": 3,
+      "content": "i. Access a server with sufficient disk space: Ensure the server has enough volume space to store the images that will be downloaded.\nii. Install and configure OpenStack CLI on the server: Install the OpenStack CLI using the below command:\niii. Download the RC file from the horizon dashboard:\nTo download the RC file, follow the below steps:\na. Login to the horizon portal with the credentials created above.\nb. Click on the region in the top-left corner and select the region.\nc. Click on the user icon in the top-right corner.\nd. Click on OpenStack RC File to download the RC file.\niv. Use the following command to list images and check their status:\nNote: Replace <Image-Name> with the name of the image you uploaded.\nv. Wait for the images to be in the \"active\" state: The image should be in the \"active\" state before proceeding to download.\nvi. Download the image using the Glance client:\na. Once the image is active, use the following command to download it:\nNote: Replace <Image_Name> with the desired name for the downloaded image file and replace <Image-ID> with the ID of the image."
+    },
+    {
+      "heading": "Step 5: Upload Images to AWS S3",
+      "level": 3,
+      "content": "a. Configure AWS CLI on the server:\nEnter your AWS credentials and set the default region.\nb. Upload the images to AWS S3:\nNote: Replace <Image_Name> with the name of the downloaded image file and replace <Bucket_Name> with the name of your S3 bucket."
+    },
+    {
+      "heading": "Step 6: Register Images as AMIs in AWS",
+      "level": 3,
+      "content": "a. Import the images as AMIs:\nNote: Replace <Image_Description> with a description of the image, <Bucket_Name> with your S3 bucket name and <Image_path> with the key of the image file in S3.\nb. Monitor the import status:\nNote: Replace <Import_Task_ID> with the ID returned from the import-image command.\nLet it complete.\nc. Once the import is complete, the image will be available in the AMI section of AWS EC2. You can find it under Images > AMIs in the AWS Management Console.\nd. Using this uploaded image, you can launch your instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-migrate-a-server-from-ace-cloud-to-aws",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-download-an-image-from-ace-cloud"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-git-repository-using-linux-cli",
+  "title": "How to configure a Git repository using Linux CLI? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-configure-a-git-repository-using-linux-cli",
+  "topic_path": [
+    "tutorials",
+    "how-to-configure-a-git-repository-using-linux-cli"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThis tutorial provides a general overview of how to set up a Git repository using the Linux command line. It introduces the essential Git operations and guides you through the process of creating a new or ongoing Git repository. This tutorial assumes that you have some familiarity with the command line\n\nPrerequisites\n\nAlready created GitHub account.\nUbuntu 20.04\nSSH connected text editor\nInternet connection\n\nGet Started\n\nStep 1: Git Installation\nGit requires several dependencies to build on Linux, which can be fulfilled via apt, so we’ll use the same to install the latest version of git.\nEnter into root user.\nUpdate your system with the following command:\nDownload and install git, using the following command:\nVerify the installation by running the following command:\nStep 2: Git Proxy Configuration\nUse the following commands to set up your Git login and email. Be sure to use your own name in place of DEMO. These credentials will be connected to any commits you make.\nStep 3: Creating a new Repo\nLogin to the official GitHub page and make a new repository.\nStep 4: Basic Git Workflow\nMake a folder / directory on the command line of your Linux machine, using the following command:\nCreate a file in the recently made folder:\nInitialize the git repository, by using the following command:\nLet’s see the current position of our working directory and staging area. It will show the files and folders, ready to be added:\nUse the add command to add the files to the staging area. It also prepares the staged items to be committed next.\nYou may check again the status of your files, by using git status command. Save all the changes made to the working directory by using the following command takes everything in the staging area and makes a permanent snapshot of your repo’s current state.\nIn the directory, where your repo is stored, add a new remote using the following command on the terminal:\nTwo arguments are required for the git remote add command:\nA remote name, for instance, origin.\nA remote URL address, like https://github.com/user/repo.git\nTo push the latest changes to the central working directory, the following command is used:\nTo clone or copy an existing repo in your new directory, the following command is used:",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "This tutorial provides a general overview of how to set up a Git repository using the Linux command line. It introduces the essential Git operations and guides you through the process of creating a new or ongoing Git repository. This tutorial assumes that you have some familiarity with the command line"
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "Already created GitHub account.\nUbuntu 20.04\nSSH connected text editor\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Git Installation\nGit requires several dependencies to build on Linux, which can be fulfilled via apt, so we’ll use the same to install the latest version of git.\nEnter into root user.\nUpdate your system with the following command:\nDownload and install git, using the following command:\nVerify the installation by running the following command:\nStep 2: Git Proxy Configuration\nUse the following commands to set up your Git login and email. Be sure to use your own name in place of DEMO. These credentials will be connected to any commits you make.\nStep 3: Creating a new Repo\nLogin to the official GitHub page and make a new repository.\nStep 4: Basic Git Workflow\nMake a folder / directory on the command line of your Linux machine, using the following command:\nCreate a file in the recently made folder:\nInitialize the git repository, by using the following command:\nLet’s see the current position of our working directory and staging area. It will show the files and folders, ready to be added:\nUse the add command to add the files to the staging area. It also prepares the staged items to be committed next.\nYou may check again the status of your files, by using git status command. Save all the changes made to the working directory by using the following command takes everything in the staging area and makes a permanent snapshot of your repo’s current state.\nIn the directory, where your repo is stored, add a new remote using the following command on the terminal:\nTwo arguments are required for the git remote add command:\nA remote name, for instance, origin.\nA remote URL address, like https://github.com/user/repo.git\nTo push the latest changes to the central working directory, the following command is used:\nTo clone or copy an existing repo in your new directory, the following command is used:"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-git-repository-using-linux-cli",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/script-for-automated-incremental-backups",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-enable-remote-access-on-mysql"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-do-you-associate-disassociate-floating-ip-in-an-instance",
+  "title": "How do you associate/disassociate floating IP in an instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-do-you-associate-disassociate-floating-ip-in-an-instance",
+  "topic_path": [
+    "compute",
+    "how-do-you-associate-disassociate-floating-ip-in-an-instance"
+  ],
+  "category": "compute",
+  "content": "Overview\n\nWhen talking about IPs, each instance can have a public/ floating IP address in addition to its private/fixed IP address. Public addresses are used to communicate with networks outside the cloud, such as the Internet, whereas private addresses are used to communicate amongst instances. An instance's private IP address is automatically assigned when it is launched and remains the same until the instance is specifically terminated.\nThe floating IP addresses you can allot to a project are specified by its project quota. After a floating IP address has been assigned to a project, you can:\nAssociate or connect the floating IP address to a compute instance, where a single instance can only ever receive one floating IP address.\nDissociate or delete the connection between a floating IP address and a compute instance.\n\na. How to Associate a Floating IP with an Instance?\n\nFollow the steps to associate a Floating IP with a compute instance.\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down menu against the instance for which you want to associate the floating IP.\nStep 4: Choose Attach Floating IP from the drop-down.\nStep 5: You need to select an IP address from the pool of pre-defined available IP addresses and the port address, then click on the Submit button.\n\nb. How to Disassociate a Floating IP from an Instance?\n\nFollow the steps for disassociating the Floating IP from a compute instance.\nStep 1: Click on the drop-down against the instance for which you want to disassociate the floating IP.\nStep 2: Choose Detach Floating IP from the drop-down.\nStep 3: Select the Floating IP you want to disassociate from the drop-down menu and click the Submit button.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "When talking about IPs, each instance can have a public/ floating IP address in addition to its private/fixed IP address. Public addresses are used to communicate with networks outside the cloud, such as the Internet, whereas private addresses are used to communicate amongst instances. An instance's private IP address is automatically assigned when it is launched and remains the same until the instance is specifically terminated.\nThe floating IP addresses you can allot to a project are specified by its project quota. After a floating IP address has been assigned to a project, you can:\nAssociate or connect the floating IP address to a compute instance, where a single instance can only ever receive one floating IP address.\nDissociate or delete the connection between a floating IP address and a compute instance."
+    },
+    {
+      "heading": "a. How to Associate a Floating IP with an Instance?",
+      "level": 3,
+      "content": "Follow the steps to associate a Floating IP with a compute instance.\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down menu against the instance for which you want to associate the floating IP.\nStep 4: Choose Attach Floating IP from the drop-down.\nStep 5: You need to select an IP address from the pool of pre-defined available IP addresses and the port address, then click on the Submit button."
+    },
+    {
+      "heading": "b. How to Disassociate a Floating IP from an Instance?",
+      "level": 3,
+      "content": "Follow the steps for disassociating the Floating IP from a compute instance.\nStep 1: Click on the drop-down against the instance for which you want to disassociate the floating IP.\nStep 2: Choose Detach Floating IP from the drop-down.\nStep 3: Select the Floating IP you want to disassociate from the drop-down menu and click the Submit button."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-you-associate-disassociate-floating-ip-in-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-change-the-security-group-of-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-attach-detach-an-interface-on-an-instance"
+  ]
+}

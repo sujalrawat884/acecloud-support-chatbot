@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-virtualbox-on-ubuntu-20.04",
+  "title": "How to install VirtualBox on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-virtualbox-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-virtualbox-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nVirtual Box is a free cross-platform software that enables you to run multiple guest operating systems. Typically, desktop users use VirtualBox as a testing and development environment.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04\nNon-root sudo privileges\nUpgraded Ubuntu packages\n\nGet Started\n\nStep 1: Set up Apt Repository\n\nUpdate and upgrade the packages already installed on your server.\nAn official package repository for Ubuntu and Debian-based systems is offered by the Oracle VirtualBox team. Use the following commands to import Oracle public keys:\nRun the command below on your system to add Oracle VirtualBox Personal Package Archive (PPA) to Ubuntu OS.\n\nStep 2: Set up VirtualBox on the Ubuntu server\n\nIf you already have a previous version of VirtualBox installed, the below command will update it for you.\nTo install VirtualBox, execute the following command.\n\nStep 3: Open the VirtualBox Application\n\nTo execute the VirtualBox application, enter the following command.\n\nConclusion\n\nWe have successfully demonstrated how to install VirtualBox on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Virtual Box is a free cross-platform software that enables you to run multiple guest operating systems. Typically, desktop users use VirtualBox as a testing and development environment."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04\nNon-root sudo privileges\nUpgraded Ubuntu packages"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Set up Apt Repository",
+      "level": 4,
+      "content": "Update and upgrade the packages already installed on your server.\nAn official package repository for Ubuntu and Debian-based systems is offered by the Oracle VirtualBox team. Use the following commands to import Oracle public keys:\nRun the command below on your system to add Oracle VirtualBox Personal Package Archive (PPA) to Ubuntu OS."
+    },
+    {
+      "heading": "Step 2: Set up VirtualBox on the Ubuntu server",
+      "level": 4,
+      "content": "If you already have a previous version of VirtualBox installed, the below command will update it for you.\nTo install VirtualBox, execute the following command."
+    },
+    {
+      "heading": "Step 3: Open the VirtualBox Application",
+      "level": 4,
+      "content": "To execute the VirtualBox application, enter the following command."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install VirtualBox on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-virtualbox-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vim-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vlc-media-player-on-ubuntu-20.04"
+  ]
+}

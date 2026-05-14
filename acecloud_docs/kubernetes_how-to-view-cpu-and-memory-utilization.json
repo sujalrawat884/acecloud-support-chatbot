@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-cpu-and-memory-utilization",
+  "title": "How to View CPU and Memory Utilization? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-view-cpu-and-memory-utilization",
+  "topic_path": [
+    "kubernetes",
+    "how-to-view-cpu-and-memory-utilization"
+  ],
+  "category": "kubernetes",
+  "content": "To view CPU and memory utilization, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view CPU and memory utilization.\nStep 4: Click on the Monitoring tab.\nStep 5: Here, you can view CPU and memory utilization.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view CPU and memory utilization, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view CPU and memory utilization.\nStep 4: Click on the Monitoring tab.\nStep 5: Here, you can view CPU and memory utilization."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-manage-a-cluster-using-cli",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-the-list-of-all-the-security-groups"
+  ]
+}

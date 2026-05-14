@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rust-on-ubuntu-22.04",
+  "title": "How to install Rust on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-rust-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-rust-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIn this tutorial, we will learn how we can install the latest version of Rust on an Ubuntu Linux system. A potent general cognitive programming language, the Rust language is abbreviated to 'rust-lang.'\nRust language is utilized for a broad spectrum of various software development tasks, from browser constituents to operating and gaming systems. It is based on the fundamentals of parallelism, data safety, and speed.\nThe user base of Rust is growing every day since it can be simply and seamlessly linked with various other languages.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)\n\nGet Started\n\nRust programming language can be installed on the system using the following 2 methods:\n\nMethod 1: Installing Rust using apt on Ubuntu version 22.04\n\nWe will be utilizing apt package manager while installing Rust on the system. The rustc package is available in the official Ubuntu repository. Although it might not provide the most recent version, installing Rust via apt is a quick and easy solution.\nStep 1: Update the system package registry using the following command:\nStep 2: Next, we'll utilize our terminal's upgrade command.\nWhen prompted, press Y, and then wait for the upgrade to finish.\nStep 3: Run the given command which will install Rust following the package registry's updating and upgrading. When prompted, press Y, and then wait for the installation to finish.\nStep 4: Verify the installation by using:\nThe command verifies that rustc 1.61.0 has been installed.\nStep 5: Run the following command to remove Rust using the apt package manager:\n\nMethod 2: Installing Rust language on Ubuntu using rustup\n\nThe shell script for rustup can be downloaded using the curl command to receive the most recent version of Rust. Users can manage Rust more simply with the help of the rustup utility.\nStep 1: Use the curl command to get the rustup script and install it:\nTo continue with the default installation, type 1.\nIf required, start the shell again.\nStep 2: Run the following command to add Rust to the system PATH after the shell has restarted:\nStep 3: For verification of the installation, run rustc with the -V parameter.\nThe output displays Rust version 1.66.0, which is more recent than the version found in the repository.\nWe'll now look at Rust's capabilities. The first step in accomplishing this is creating a few directories for the Rust scripts while using the commands listed below. The commands are simply intended to create a few directories and will not produce any output.\nNow, using a nano text editor, we'll be creating a file that will house the Rust code.\nMake sure that every script written in the Rust language ends with a .rs extension. When the file is being opened, type in the corresponding test code, then save it.\nUse the following command to launch the file to be executed. If everything went according to the procedure, we will be able to see a result similar to the one shown above.\nStep 4: Execute the following command to remove Rust from your system:\n\nConclusion\n\nRust was successfully installed on your version of Ubuntu if the test script gives the output as expected. By using Rust language, you can now start working on creating various scripts and programs.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "In this tutorial, we will learn how we can install the latest version of Rust on an Ubuntu Linux system. A potent general cognitive programming language, the Rust language is abbreviated to 'rust-lang.'\nRust language is utilized for a broad spectrum of various software development tasks, from browser constituents to operating and gaming systems. It is based on the fundamentals of parallelism, data safety, and speed.\nThe user base of Rust is growing every day since it can be simply and seamlessly linked with various other languages."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface (CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Rust programming language can be installed on the system using the following 2 methods:"
+    },
+    {
+      "heading": "Method 1: Installing Rust using apt on Ubuntu version 22.04",
+      "level": 4,
+      "content": "We will be utilizing apt package manager while installing Rust on the system. The rustc package is available in the official Ubuntu repository. Although it might not provide the most recent version, installing Rust via apt is a quick and easy solution.\nStep 1: Update the system package registry using the following command:\nStep 2: Next, we'll utilize our terminal's upgrade command.\nWhen prompted, press Y, and then wait for the upgrade to finish.\nStep 3: Run the given command which will install Rust following the package registry's updating and upgrading. When prompted, press Y, and then wait for the installation to finish.\nStep 4: Verify the installation by using:\nThe command verifies that rustc 1.61.0 has been installed.\nStep 5: Run the following command to remove Rust using the apt package manager:"
+    },
+    {
+      "heading": "Method 2: Installing Rust language on Ubuntu using rustup",
+      "level": 4,
+      "content": "The shell script for rustup can be downloaded using the curl command to receive the most recent version of Rust. Users can manage Rust more simply with the help of the rustup utility.\nStep 1: Use the curl command to get the rustup script and install it:\nTo continue with the default installation, type 1.\nIf required, start the shell again.\nStep 2: Run the following command to add Rust to the system PATH after the shell has restarted:\nStep 3: For verification of the installation, run rustc with the -V parameter.\nThe output displays Rust version 1.66.0, which is more recent than the version found in the repository.\nWe'll now look at Rust's capabilities. The first step in accomplishing this is creating a few directories for the Rust scripts while using the commands listed below. The commands are simply intended to create a few directories and will not produce any output.\nNow, using a nano text editor, we'll be creating a file that will house the Rust code.\nMake sure that every script written in the Rust language ends with a .rs extension. When the file is being opened, type in the corresponding test code, then save it.\nUse the following command to launch the file to be executed. If everything went according to the procedure, we will be able to see a result similar to the one shown above.\nStep 4: Execute the following command to remove Rust from your system:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Rust was successfully installed on your version of Ubuntu if the test script gives the output as expected. By using Rust language, you can now start working on creating various scripts and programs."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rust-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-samba-on-ubuntu-20.04"
+  ]
+}

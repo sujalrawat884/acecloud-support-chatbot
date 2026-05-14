@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-billing-summary",
+  "title": "How to View Billing Summary? | Billing | Knowledge Base",
+  "path": "/knowledge-base/billing/how-to-view-billing-summary",
+  "topic_path": [
+    "billing",
+    "how-to-view-billing-summary"
+  ],
+  "category": "billing",
+  "content": "a. How to view the Account Cost Summary?\n\nTo view the account cost summary, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Billing and then click on Summary. Here, you can view the Account Cost Summary.\n\nb. How to view Service Specific Charges?\n\nTo view service-specific charges, click on the Service Specific Charges tab.\n\nc. How to view Charges By Project?\n\nTo view charges by project, click on the Charges By Project tab.",
+  "sections": [
+    {
+      "heading": "a. How to view the Account Cost Summary?",
+      "level": 3,
+      "content": "To view the account cost summary, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Billing and then click on Summary. Here, you can view the Account Cost Summary."
+    },
+    {
+      "heading": "b. How to view Service Specific Charges?",
+      "level": 3,
+      "content": "To view service-specific charges, click on the Service Specific Charges tab."
+    },
+    {
+      "heading": "c. How to view Charges By Project?",
+      "level": 3,
+      "content": "To view charges by project, click on the Charges By Project tab."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-billing-summary",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-billing-overview",
+    "https://docs.acecloud.ai/knowledge-base/billing/pricing-policies-and-best-practices"
+  ]
+}

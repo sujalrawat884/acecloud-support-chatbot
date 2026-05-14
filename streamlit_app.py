@@ -1,0 +1,287 @@
+from pathlib import Path
+import os
+
+import streamlit as st
+from langchain_core.messages import AIMessage, HumanMessage
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+from langchain_google_genai import ChatGoogleGenerativeAI
+
+from rag import format_context, load_page_index, retrieve_chunks
+
+
+APP_TITLE = "VectifyAI PageIndex Chat"
+APP_SUBTITLE = "Lightweight vectorless RAG over the cleaned AceCloud docs with Gemini Flash."
+PAGE_INDEX_PATH = Path("page_index.json")
+DEFAULT_MODEL = "gemini-2.5-flash"
+
+
+SYSTEM_PROMPT = """
+You are a concise AceCloud support assistant.
+Use the retrieved knowledge-base context first.
+If the docs do not fully answer the question, give the best general answer you can and say when the docs are insufficient.
+Stay practical, step-oriented, and avoid filler.
+When relevant, cite the source URLs at the end.
+""".strip()
+
+
+def load_css():
+    st.markdown(
+        """
+        <style>
+        .stApp {
+            background: linear-gradient(180deg, #f7fbff 0%, #ffffff 32%, #f8fafc 100%);
+            color: #102033;
+        }
+        [data-testid="stSidebar"] {
+            background: #f4f8fc;
+            border-right: 1px solid #dfe8f1;
+        }
+        .block-container {
+            max-width: 1180px;
+            padding-top: 1.2rem;
+            padding-bottom: 2rem;
+        }
+        .hero-card {
+            padding: 1.2rem 1.35rem;
+            border-radius: 24px;
+            border: 1px solid #dce6f0;
+            background: rgba(255, 255, 255, 0.82);
+            box-shadow: 0 14px 40px rgba(16, 32, 51, 0.06);
+            margin-bottom: 1rem;
+        }
+        .hero-title {
+            font-size: 2rem;
+            font-weight: 750;
+            margin-bottom: 0.25rem;
+            color: #0d1c2e;
+        }
+        .hero-subtitle {
+            font-size: 0.98rem;
+            color: #4f6479;
+        }
+        .source-card {
+            padding: 0.85rem 1rem;
+            border-radius: 16px;
+            border: 1px solid #e3ebf4;
+            background: #fbfdff;
+            margin-bottom: 0.65rem;
+        }
+        .source-title {
+            font-weight: 650;
+            margin-bottom: 0.15rem;
+        }
+        .muted-text {
+            color: #617487;
+            font-size: 0.92rem;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+@st.cache_data(show_spinner=False)
+def get_page_index(path_str):
+    return load_page_index(Path(path_str))
+
+
+def ensure_session_state():
+    if "messages" not in st.session_state:
+        st.session_state.messages = []
+    if "api_key" not in st.session_state:
+        st.session_state.api_key = os.environ.get("GOOGLE_API_KEY", "")
+    if "model_name" not in st.session_state:
+        st.session_state.model_name = DEFAULT_MODEL
+    if "temperature" not in st.session_state:
+        st.session_state.temperature = 0.2
+    if "top_k" not in st.session_state:
+        st.session_state.top_k = 6
+    if "show_context" not in st.session_state:
+        st.session_state.show_context = True
+
+
+def to_langchain_messages(messages):
+    langchain_messages = []
+    for message in messages:
+        role = message.get("role")
+        content = message.get("content", "")
+        if role == "user":
+            langchain_messages.append(HumanMessage(content=content))
+        elif role == "assistant":
+            langchain_messages.append(AIMessage(content=content))
+    return langchain_messages
+
+
+def build_llm(model_name, temperature, api_key):
+    if api_key:
+        os.environ["GOOGLE_API_KEY"] = api_key
+    return ChatGoogleGenerativeAI(model=model_name, temperature=temperature)
+
+
+def build_context_bundle(query, page_index, top_k):
+    results = retrieve_chunks(page_index, query, top_k=top_k)
+    context = format_context(results)
+    sources = []
+    seen = set()
+    for _, chunk in results:
+        url = chunk.get("page_url", "")
+        if url and url not in seen:
+            seen.add(url)
+            sources.append(
+                {
+                    "title": chunk.get("page_title", ""),
+                    "heading": chunk.get("heading", ""),
+                    "url": url,
+                    "category": chunk.get("category", ""),
+                    "text": chunk.get("text", ""),
+                }
+            )
+
+    return {
+        "results": results,
+        "context": context,
+        "sources": sources,
+    }
+
+
+def render_source_cards(sources):
+    if not sources:
+        st.caption("No supporting sources were found for this answer.")
+        return
+
+    for source in sources[:5]:
+        with st.container():
+            st.markdown(
+                f"""
+                <div class="source-card">
+                    <div class="source-title">{source['title'] or 'Knowledge Base Page'}</div>
+                    <div class="muted-text">{source['heading'] or source['category'] or 'No section heading'}</div>
+                    <div class="muted-text"><a href="{source['url']}" target="_blank">{source['url']}</a></div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
+            st.caption(source.get("text", "")[:280])
+
+
+def main():
+    st.set_page_config(page_title=APP_TITLE, page_icon="🔎", layout="wide")
+    load_css()
+    ensure_session_state()
+
+    st.markdown(
+        f"""
+        <div class="hero-card">
+            <div class="hero-title">{APP_TITLE}</div>
+            <div class="hero-subtitle">{APP_SUBTITLE}</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    sidebar = st.sidebar
+    sidebar.title("Chat Settings")
+    sidebar.caption("Gemini Flash over PageIndex")
+    sidebar.text_input("Google API Key", type="password", key="api_key", help="Stored only in this session.")
+    sidebar.selectbox(
+        "Model",
+        ["gemini-2.5-flash", "gemini-2.5-flash-lite"],
+        index=0,
+        key="model_name",
+    )
+    sidebar.slider("Temperature", 0.0, 1.0, key="temperature", step=0.1)
+    sidebar.slider("Top K chunks", 3, 12, key="top_k")
+    sidebar.checkbox("Show retrieved context", key="show_context")
+
+    if sidebar.button("Reset chat", use_container_width=True):
+        st.session_state.messages = []
+        st.rerun()
+
+    if not PAGE_INDEX_PATH.exists():
+        st.error("Missing page_index.json. Run `python build_page_index.py` first.")
+        st.stop()
+
+    if not st.session_state.api_key and not os.environ.get("GOOGLE_API_KEY"):
+        st.info("Add a Google API key in the sidebar to start chatting with Gemini Flash.")
+
+    page_index = get_page_index(str(PAGE_INDEX_PATH))
+    sidebar.metric("Pages", page_index.get("page_count", 0))
+    sidebar.metric("Chunks", page_index.get("chunk_count", 0))
+
+    for message in st.session_state.messages:
+        with st.chat_message(message["role"]):
+            st.markdown(message["content"])
+            if message["role"] == "assistant" and message.get("sources"):
+                with st.expander("Sources", expanded=False):
+                    render_source_cards(message["sources"])
+
+    prompt = st.chat_input("Ask anything about AceCloud docs")
+    if not prompt:
+        return
+
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    with st.chat_message("user"):
+        st.markdown(prompt)
+
+    if not st.session_state.api_key and not os.environ.get("GOOGLE_API_KEY"):
+        with st.chat_message("assistant"):
+            st.markdown("Please add your Google API key in the sidebar to generate a Gemini response.")
+        st.session_state.messages.append(
+            {"role": "assistant", "content": "Please add your Google API key in the sidebar to generate a Gemini response.", "sources": []}
+        )
+        return
+
+    context_bundle = build_context_bundle(prompt, page_index, st.session_state.top_k)
+    llm = build_llm(st.session_state.model_name, st.session_state.temperature, st.session_state.api_key)
+
+    prompt_template = ChatPromptTemplate.from_messages(
+        [
+            ("system", SYSTEM_PROMPT),
+            MessagesPlaceholder(variable_name="history"),
+            (
+                "human",
+                "Question:\n{question}\n\nRetrieved context from the knowledge base:\n{context}\n\nUse the context first. If it does not fully answer the question, respond with the best useful answer and mention the gap.",
+            ),
+        ]
+    )
+
+    history_messages = to_langchain_messages(st.session_state.messages[:-1])
+    chain = prompt_template | llm
+
+    with st.chat_message("assistant"):
+        response_placeholder = st.empty()
+        collected = ""
+        try:
+            for chunk in chain.stream(
+                {
+                    "history": history_messages,
+                    "question": prompt,
+                    "context": context_bundle["context"],
+                }
+            ):
+                chunk_text = getattr(chunk, "content", "") or ""
+                if chunk_text:
+                    collected += chunk_text
+                    response_placeholder.markdown(collected + "▌")
+            response_placeholder.markdown(collected or "I could not generate a response.")
+        except Exception as exc:
+            collected = f"The Gemini request failed: {exc}"
+            response_placeholder.error(collected)
+
+        st.session_state.messages.append(
+            {
+                "role": "assistant",
+                "content": collected,
+                "sources": context_bundle["sources"],
+            }
+        )
+
+        if st.session_state.show_context:
+            with st.expander("Retrieved context", expanded=False):
+                st.code(context_bundle["context"] or "No context found.")
+            with st.expander("Sources", expanded=False):
+                render_source_cards(context_bundle["sources"])
+
+
+if __name__ == "__main__":
+    main()

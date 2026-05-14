@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/script-for-automated-incremental-backups",
+  "title": "Script for automated incremental backups | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/script-for-automated-incremental-backups",
+  "topic_path": [
+    "tutorials",
+    "script-for-automated-incremental-backups"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThis script demonstrated in this tutorial will use public cloud APIs to communicate with the cloud and generate volume backups for all instances. You can follow the instructions to set up this script on crontab. With the help of crontab, it will run automatically every day. On the first run, this script will generate full-volume backups of all the VMs. After the first day, it will take incremental backup for 20 days. On the 21st day, the script will remove all the volume backups and generate a full volume back up again, so the cycle repeats itself every 20 days. These settings are customizable; if you need any other settings, you can open a ticket by clicking here.\n\nPrerequisites\n\nThere are some prerequisites that need to be met before you begin:\nPython 3\nInstance on Public Cloud console\n\nGet Started\n\nStep 1: You have to create an instance first. Follow this article to create an instance.\nStep 2: Download and unzip files by clicking here. This folder contains two files, variable.json, and script.py.\nPlease change the following fields in the variables.json file:\nRegion\nChange the value of the region 'ap-south-mum' to operate and maintain your backups in the Mumbai region.\nProject ID\nMention your project id here; you can find it on the dashboard panel.\nName\nMention your cloud console username here.\nPassword\nMention your cloud console password here.\nName\nMention the name of your project here; you can find it on the dashboard panel under identity.\nUpload both variable.json and script.py on your server.\nStep 3: Set the execution of the script in cron.\nWhen you run the above command, a file will open; add the follow line to schedule volume backup at 1:00 every day.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "This script demonstrated in this tutorial will use public cloud APIs to communicate with the cloud and generate volume backups for all instances. You can follow the instructions to set up this script on crontab. With the help of crontab, it will run automatically every day. On the first run, this script will generate full-volume backups of all the VMs. After the first day, it will take incremental backup for 20 days. On the 21st day, the script will remove all the volume backups and generate a full volume back up again, so the cycle repeats itself every 20 days. These settings are customizable; if you need any other settings, you can open a ticket by clicking here."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are some prerequisites that need to be met before you begin:\nPython 3\nInstance on Public Cloud console"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: You have to create an instance first. Follow this article to create an instance.\nStep 2: Download and unzip files by clicking here. This folder contains two files, variable.json, and script.py.\nPlease change the following fields in the variables.json file:\nRegion\nChange the value of the region 'ap-south-mum' to operate and maintain your backups in the Mumbai region.\nProject ID\nMention your project id here; you can find it on the dashboard panel.\nName\nMention your cloud console username here.\nPassword\nMention your cloud console password here.\nName\nMention the name of your project here; you can find it on the dashboard panel under identity.\nUpload both variable.json and script.py on your server.\nStep 3: Set the execution of the script in cron.\nWhen you run the above command, a file will open; add the follow line to schedule volume backup at 1:00 every day."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/script-for-automated-incremental-backups",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-make-block-storage-available-for-linux",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-git-repository-using-linux-cli"
+  ]
+}

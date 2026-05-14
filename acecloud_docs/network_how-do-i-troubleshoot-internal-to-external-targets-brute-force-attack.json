@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-do-i-troubleshoot-internal-to-external-targets-brute-force-attack",
+  "title": "How do I troubleshoot internal (to external targets) brute force attack? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-do-i-troubleshoot-internal-to-external-targets-brute-force-attack",
+  "topic_path": [
+    "network",
+    "how-do-i-troubleshoot-internal-to-external-targets-brute-force-attack"
+  ],
+  "category": "network",
+  "content": "Learn how to prevent internal (to external targets) brute force attacks step-by-step.\nFollow the steps below to apply the ingress filter:\nStep 1: Login to your account.\nStep 2: Click on Security Groups under the Network category from the left panel.\nStep 3: Click on the Security Group name to edit incoming/outgoing traffic on your instances.\nStep 4: Click on Create New Rule to set a rule in the security group.\nStep 5: Fill in all the necessary details such as Type, Rule, Description, CIDR, Port, etc. Click here to learn more about these details.\nClick on Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Learn how to prevent internal (to external targets) brute force attacks step-by-step.\nFollow the steps below to apply the ingress filter:\nStep 1: Login to your account.\nStep 2: Click on Security Groups under the Network category from the left panel.\nStep 3: Click on the Security Group name to edit incoming/outgoing traffic on your instances.\nStep 4: Click on Create New Rule to set a rule in the security group.\nStep 5: Fill in all the necessary details such as Type, Rule, Description, CIDR, Port, etc. Click here to learn more about these details.\nClick on Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-dissociate-a-floating-ip-from-the-load-balancer",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-block-all-the-outbound-traffic-while-allowing-ssh-connections"
+  ]
+}

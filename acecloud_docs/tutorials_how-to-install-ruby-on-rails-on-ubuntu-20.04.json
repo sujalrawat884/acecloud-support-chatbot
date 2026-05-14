@@ -1,0 +1,58 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-rails-on-ubuntu-20.04",
+  "title": "How to install Ruby on Rails on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-ruby-on-rails-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-ruby-on-rails-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIn this tutorial we will be installing Ruby, Gems, and, Rails which is an open-source framework written in Ruby that is why it is called Ruby on Rails. We will be using rbenv to install them, rbenv is a version manager tool for the Ruby programming language on Unix-like systems.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 machine\nKnowledge of CLI\nA user with root access\n\nGet Started\n\nStep 1 - Installing Dependencies and rbenv\n\ni. Update your packages using the below command:\nii. Install dependencies necessary for Ruby installation.\niii. Install rbenv using the following command:\niv. To utilise the rbenv command line tool, add /.rbenv/bin to your $PATH environment variable.\nv. To make rbenv load automatically, add the command eval \"$(rbenv init -)\" to your /.bashrc file:\nvi. In your current shell session in your ~/.bashrc file, implement changes made, click apply:\nvii. Verify that rbenv is set up by using the following command:\n\nStep 2 - Install Ruby using ruby build\n\ni. List the various Ruby versions first.:\nii. Now, let’s install latest version of Ruby:\niii. By using global sub-command, make it the standard version of Ruby.:\niv. Check Ruby's version number to ensure that it was installed correctly:\n\nStep 3 - Installing Gems\n\ni. Gems are distributed Ruby libraries. Gem commands are also used to install Ruby.\nii. Install Bundler to manage gem dependencies for your Ruby projects.\niii. To confirm the path where gem has been installed, type the following command:\n\nStep 4 - Installing Rails\n\ni. Install Rails using the following command:\nii. Run the following command, whenever installing a new version of Ruby:\niii. Verify that Rails has been installed properly by checking its version, with the following command:\n\nConclusion\n\nIn this tutorial, we installed and configured the entire Ruby and Rails framework using rbenv and gem. Now you may start working on your Ruby framework projects.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "In this tutorial we will be installing Ruby, Gems, and, Rails which is an open-source framework written in Ruby that is why it is called Ruby on Rails. We will be using rbenv to install them, rbenv is a version manager tool for the Ruby programming language on Unix-like systems."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 machine\nKnowledge of CLI\nA user with root access"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1 - Installing Dependencies and rbenv",
+      "level": 4,
+      "content": "i. Update your packages using the below command:\nii. Install dependencies necessary for Ruby installation.\niii. Install rbenv using the following command:\niv. To utilise the rbenv command line tool, add /.rbenv/bin to your $PATH environment variable.\nv. To make rbenv load automatically, add the command eval \"$(rbenv init -)\" to your /.bashrc file:\nvi. In your current shell session in your ~/.bashrc file, implement changes made, click apply:\nvii. Verify that rbenv is set up by using the following command:"
+    },
+    {
+      "heading": "Step 2 - Install Ruby using ruby build",
+      "level": 4,
+      "content": "i. List the various Ruby versions first.:\nii. Now, let’s install latest version of Ruby:\niii. By using global sub-command, make it the standard version of Ruby.:\niv. Check Ruby's version number to ensure that it was installed correctly:"
+    },
+    {
+      "heading": "Step 3 - Installing Gems",
+      "level": 4,
+      "content": "i. Gems are distributed Ruby libraries. Gem commands are also used to install Ruby.\nii. Install Bundler to manage gem dependencies for your Ruby projects.\niii. To confirm the path where gem has been installed, type the following command:"
+    },
+    {
+      "heading": "Step 4 - Installing Rails",
+      "level": 4,
+      "content": "i. Install Rails using the following command:\nii. Run the following command, whenever installing a new version of Ruby:\niii. Verify that Rails has been installed properly by checking its version, with the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we installed and configured the entire Ruby and Rails framework using rbenv and gem. Now you may start working on your Ruby framework projects."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-rails-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-r-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ruby-on-ubuntu-20.04-and-setup-programming-environment"
+  ]
+}

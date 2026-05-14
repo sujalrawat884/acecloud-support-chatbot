@@ -1,0 +1,23 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-an-instance-with-the-snapshot-image",
+  "title": "How to create an instance with the snapshot image? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-create-an-instance-with-the-snapshot-image",
+  "topic_path": [
+    "compute",
+    "how-to-create-an-instance-with-the-snapshot-image"
+  ],
+  "category": "compute",
+  "content": "To create an instance with the snapshot image, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click Create Instance.\nStep 4: Enter the instance details and hit Next.\nStep 5: Click on Source, then select Instance Snapshot from the Boot Source drop-down and select your snapshot.\nClick on Select Flavor, choose your flavor, and click Next. If your flavor is unavailable, create a ticket with your specifications.\nStep 6: Click on Configure Storage and fill in all the required details. Select the Key-Pair drop-down menu to choose your key pair.\nStep 7: Choose a network of your own choice.\nSelect the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nStep 8: Review your details and click on Launch Instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To create an instance with the snapshot image, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click Create Instance.\nStep 4: Enter the instance details and hit Next.\nStep 5: Click on Source, then select Instance Snapshot from the Boot Source drop-down and select your snapshot.\nClick on Select Flavor, choose your flavor, and click Next. If your flavor is unavailable, create a ticket with your specifications.\nStep 6: Click on Configure Storage and fill in all the required details. Select the Key-Pair drop-down menu to choose your key pair.\nStep 7: Choose a network of your own choice.\nSelect the Security Groups and click Next. (You can also create a security group. Click here to learn how.)\nStep 8: Review your details and click on Launch Instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-security-group",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-i-attach-detach-a-volume-to-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-create-a-gpu-instance"
+  ]
+}

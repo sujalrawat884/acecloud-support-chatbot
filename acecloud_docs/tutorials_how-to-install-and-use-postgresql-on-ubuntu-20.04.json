@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20.04",
+  "title": "How to install and use PostgreSQL on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-and-use-postgresql-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMany websites and apps use relational database management systems (RDBMS) as a fundamental building block. They offer a systematic technique to gather, arrange, and access data.\nA RDBMS called PostgreSQL, sometimes known as Postgres, offers an implementation of the SQL. It complies with standards and includes several cutting-edge capabilities, like concurrency without read locks and transactions that can be trusted.\nLearn step-by-step how to install and use PostgreSQL on Ubuntu 20.04 with this easy-to-follow guide. Start using this powerful open-source database today!\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 server\nSSH supported code editor\nBasic knowledge of database\n\nGet Started\n\nPostgres packages by default present in ubuntu's repositories, so we will use apt packaging system to install it. Follow the below steps:\nStep 1: Update server's local package index\nStep 2: Install Postgres packages with -contrib package.\nStep 3: Check if the server is working properly using systemct1 start command.\nNow, the PostgreSQL is installed, let's see how it works.\nMoving to Postgres Account\nStep 1: On your server, change to the Postgres account.\nStep 2: Access the PostgreSQL prompt using the following command.\nStep 3: Exit the PostgreSQL prompt using:\nNew role creation\nCreate a new role by typing:\nNew Database creation\nType the following command to create a new database:\nConnecting to a database\nUse the following command to connect to database:\nCreating and deleting Table\nSyntex for creating a table:\nAdding data in a table\nTo view this data, type\nDelete data from table\nView table again\n\nConclusion\n\nPostgreSQL is now configured on your Ubuntu 20.04 server.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Many websites and apps use relational database management systems (RDBMS) as a fundamental building block. They offer a systematic technique to gather, arrange, and access data.\nA RDBMS called PostgreSQL, sometimes known as Postgres, offers an implementation of the SQL. It complies with standards and includes several cutting-edge capabilities, like concurrency without read locks and transactions that can be trusted.\nLearn step-by-step how to install and use PostgreSQL on Ubuntu 20.04 with this easy-to-follow guide. Start using this powerful open-source database today!"
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nUbuntu 20.04 server\nSSH supported code editor\nBasic knowledge of database"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Postgres packages by default present in ubuntu's repositories, so we will use apt packaging system to install it. Follow the below steps:\nStep 1: Update server's local package index\nStep 2: Install Postgres packages with -contrib package.\nStep 3: Check if the server is working properly using systemct1 start command.\nNow, the PostgreSQL is installed, let's see how it works.\nMoving to Postgres Account\nStep 1: On your server, change to the Postgres account.\nStep 2: Access the PostgreSQL prompt using the following command.\nStep 3: Exit the PostgreSQL prompt using:\nNew role creation\nCreate a new role by typing:\nNew Database creation\nType the following command to create a new database:\nConnecting to a database\nUse the following command to connect to database:\nCreating and deleting Table\nSyntex for creating a table:\nAdding data in a table\nTo view this data, type\nDelete data from table\nView table again"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "PostgreSQL is now configured on your Ubuntu 20.04 server."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-elinks-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-android-studio-on-ubuntu-22.04"
+  ]
+}

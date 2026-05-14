@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-nodes-and-node-groups",
+  "title": "How to View Nodes and Node Groups? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-view-nodes-and-node-groups",
+  "topic_path": [
+    "kubernetes",
+    "how-to-view-nodes-and-node-groups"
+  ],
+  "category": "kubernetes",
+  "content": "To view nodes and node groups, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view nodes and node groups.\nStep 4: Click on the Compute tab.\nStep 5: Here, you can view all your nodes and node groups.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view nodes and node groups, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view nodes and node groups.\nStep 4: Click on the Compute tab.\nStep 5: Here, you can view all your nodes and node groups."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-cluster-resources",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-add-a-node-group-in-a-cluster"
+  ]
+}

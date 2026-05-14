@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pfsense-from-iso-on-acecloud",
+  "title": "How to install pfSense from ISO on AceCloud? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-pfsense-from-iso-on-acecloud",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-pfsense-from-iso-on-acecloud"
+  ],
+  "category": "tutorials",
+  "content": "This guide explains how to install pfSense firewall using an ISO image on the AceCloud infrastructure.\nStep 1: Download the pfSense ISO Image.\nVisit the official pfSense download page.\nSelect the Installer: CD Image (ISO)\nClick Download, and once completed, extract the compressed file (if zipped) to get the raw .iso image.\n\nStep 2: Upload the ISO to Ace Cloud\n\nLog in to the AceCloud portal.\nNavigate to the Storage and choose Images.\nClick Create Image and provide:\nName: pfSense ISO\nFormat: ISO\nUpload File: Select the downloaded pfSense .iso file\nClick Create Image to upload and register the ISO image.\n\nStep 3: Launch an Instance for pfSense Installation\n\nNavigate to Compute, then choose Instances.\nClick Create Instance and configure:\nName: pfSense-Installer\nSource: Choose Image and from custom Images, use the uploaded pfSense ISO image\nFlavor: Choose a flavor with at least:1 vCPU1 GB RAM\n1 vCPU\n1 GB RAM\nVolumes:Add a new blank volume (≥ 50 GB) for installationSet it as the bootable disk (if the option is present)\nAdd a new blank volume (≥ 50 GB) for installation\nSet it as the bootable disk (if the option is present)\nNetworks: Attach two interfaces:WAN: Public NetworkLAN: Private VPC or internal network\nWAN: Public Network\nLAN: Private VPC or internal network\nLaunch the instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This guide explains how to install pfSense firewall using an ISO image on the AceCloud infrastructure.\nStep 1: Download the pfSense ISO Image.\nVisit the official pfSense download page.\nSelect the Installer: CD Image (ISO)\nClick Download, and once completed, extract the compressed file (if zipped) to get the raw .iso image."
+    },
+    {
+      "heading": "Step 2: Upload the ISO to Ace Cloud",
+      "level": 4,
+      "content": "Log in to the AceCloud portal.\nNavigate to the Storage and choose Images.\nClick Create Image and provide:\nName: pfSense ISO\nFormat: ISO\nUpload File: Select the downloaded pfSense .iso file\nClick Create Image to upload and register the ISO image."
+    },
+    {
+      "heading": "Step 3: Launch an Instance for pfSense Installation",
+      "level": 4,
+      "content": "Navigate to Compute, then choose Instances.\nClick Create Instance and configure:\nName: pfSense-Installer\nSource: Choose Image and from custom Images, use the uploaded pfSense ISO image\nFlavor: Choose a flavor with at least:1 vCPU1 GB RAM\n1 vCPU\n1 GB RAM\nVolumes:Add a new blank volume (≥ 50 GB) for installationSet it as the bootable disk (if the option is present)\nAdd a new blank volume (≥ 50 GB) for installation\nSet it as the bootable disk (if the option is present)\nNetworks: Attach two interfaces:WAN: Public NetworkLAN: Private VPC or internal network\nWAN: Public Network\nLAN: Private VPC or internal network\nLaunch the instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pfsense-from-iso-on-acecloud",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-set-up-web-based-sql-server-on-openstack-instance-using-sql-image",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-attach-a-floating-ip-via-pfsense"
+  ]
+}

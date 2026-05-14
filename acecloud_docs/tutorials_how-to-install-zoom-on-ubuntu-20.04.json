@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-zoom-on-ubuntu-20.04",
+  "title": "How to install Zoom on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-zoom-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-zoom-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nZoom is a user-friendly communication tool that brings together cloud-based video conferencing, instant messaging, and the ability to share content. By using Zoom, you have the capability to host webinars, arrange virtual meetings, and establish virtual conference spaces.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04\nNon-root sudo privileges\n\nGet Started\n\nStep 1: Download the .deb package\n\nDownload the latest version of the Zoom deb package by executing the following wget command:\n\nStep 2: Install Zoom\n\nAfter the download is complete, proceed to install Zoom by executing the following command:\nCongratulations! Zoom has been set up and is ready for use.\nIn the future, when a new version of Zoom becomes available, simply follow the same steps to update it.\n\nConclusion\n\nWe have successfully demonstrated how to install Zoom on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Zoom is a user-friendly communication tool that brings together cloud-based video conferencing, instant messaging, and the ability to share content. By using Zoom, you have the capability to host webinars, arrange virtual meetings, and establish virtual conference spaces."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04\nNon-root sudo privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Download the .deb package",
+      "level": 4,
+      "content": "Download the latest version of the Zoom deb package by executing the following wget command:"
+    },
+    {
+      "heading": "Step 2: Install Zoom",
+      "level": 4,
+      "content": "After the download is complete, proceed to install Zoom by executing the following command:\nCongratulations! Zoom has been set up and is ready for use.\nIn the future, when a new version of Zoom becomes available, simply follow the same steps to update it."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install Zoom on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-zoom-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-xibo-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-yarn-on-ubuntu-20.04"
+  ]
+}

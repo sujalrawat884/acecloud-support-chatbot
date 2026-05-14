@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-incremental-backup-using-cli",
+  "title": "How to create an incremental backup using CLI? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-create-an-incremental-backup-using-cli",
+  "topic_path": [
+    "tutorials",
+    "how-to-create-an-incremental-backup-using-cli"
+  ],
+  "category": "tutorials",
+  "content": "To create an incremental backup using CLI, please follow the below steps:\nStep 1: Please refer to this tutorial till step 6 to access your OpenStack through CLI.\nStep 2: Use the below-mentioned commands in OpenStack client to create a full backup of the instance.\nPlease refer to the below screenshot:\nStep 3: Run the below command to generate an incremental backup for your instance.\nPlease refer to the below screenshot:\nYou can use these commands with cron to set up a frequent backup. We will provide you with a script for this purpose shortly, with all the required functions.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To create an incremental backup using CLI, please follow the below steps:\nStep 1: Please refer to this tutorial till step 6 to access your OpenStack through CLI.\nStep 2: Use the below-mentioned commands in OpenStack client to create a full backup of the instance.\nPlease refer to the below screenshot:\nStep 3: Run the below command to generate an incremental backup for your instance.\nPlease refer to the below screenshot:\nYou can use these commands with cron to set up a frequent backup. We will provide you with a script for this purpose shortly, with all the required functions."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-access-mysql-database-credentials",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-set-up-web-based-sql-server-on-openstack-instance-using-sql-image"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fail2ban-on-debian-10",
+  "title": "How to install Fail2ban on Debian 10? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-fail2ban-on-debian-10",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-fail2ban-on-debian-10"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nFail2ban is a tool for enhancing server defense against online threats. Depending on the settings you choose, you can temporarily or permanently ban distant IP addresses. It assists you in protecting your server and data from intruders.\nThis guide explains how to install Fail2ban on a Linux machine running Debian 10 Buster.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1. Always be sure to update your system before downloading the latest packages. Run the following command to do it:\nStep 2. In Debian 10's default repository, the Fail2ban package is available. Execute the following command as root or a user with sudo rights to install it.\nStep 3. Fail2ban will automatically launch after completion. Run the following command to confirm its status:\nEnsure the fail2ban service is shown as active: running.\n\nConclusion\n\nThis guide assisted you in setting up Fail2ban on a Debian 10 server. You should be able to set up some blocking rules for your services at this point. Fail2ban is a helpful tool for safeguarding any type of service that makes use of authentication.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Fail2ban is a tool for enhancing server defense against online threats. Depending on the settings you choose, you can temporarily or permanently ban distant IP addresses. It assists you in protecting your server and data from intruders.\nThis guide explains how to install Fail2ban on a Linux machine running Debian 10 Buster."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1. Always be sure to update your system before downloading the latest packages. Run the following command to do it:\nStep 2. In Debian 10's default repository, the Fail2ban package is available. Execute the following command as root or a user with sudo rights to install it.\nStep 3. Fail2ban will automatically launch after completion. Run the following command to confirm its status:\nEnsure the fail2ban service is shown as active: running."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "This guide assisted you in setting up Fail2ban on a Debian 10 server. You should be able to set up some blocking rules for your services at this point. Fail2ban is a helpful tool for safeguarding any type of service that makes use of authentication."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fail2ban-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-elk-on-debian-10-or-debian-11",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ffmpeg-on-ubuntu-20.04"
+  ]
+}

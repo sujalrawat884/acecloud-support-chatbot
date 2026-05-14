@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-pool-from-a-kubernetes-load-balancer",
+  "title": "How to Delete a Pool from a Kubernetes Load Balancer? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-delete-a-pool-from-a-kubernetes-load-balancer",
+  "topic_path": [
+    "kubernetes",
+    "how-to-delete-a-pool-from-a-kubernetes-load-balancer"
+  ],
+  "category": "kubernetes",
+  "content": "To delete a pool from Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to delete a pool.\nStep 6: Go to Listener tab and click on the listener's name for which you want to delete the pool.\nStep 7: Click on the Pools tab and click on three dots.\nStep 8: Click on Delete Pool.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a pool from Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to delete a pool.\nStep 6: Go to Listener tab and click on the listener's name for which you want to delete the pool.\nStep 7: Click on the Pools tab and click on three dots.\nStep 8: Click on Delete Pool."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-pool-in-a-kubernetes-load-balancer",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-pool-overview-in-kubernetes-load-balancer"
+  ]
+}

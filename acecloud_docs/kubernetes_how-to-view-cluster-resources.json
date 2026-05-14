@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-cluster-resources",
+  "title": "How to View Cluster Resources? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-view-cluster-resources",
+  "topic_path": [
+    "kubernetes",
+    "how-to-view-cluster-resources"
+  ],
+  "category": "kubernetes",
+  "content": "To view cluster resources, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view cluster resources.\nStep 4: Click on the Resources tab.\nStep 5: Here you can view all resources.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view cluster resources, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on Overview.\nStep 3: Click on the cluster name for which you want to view cluster resources.\nStep 4: Click on the Resources tab.\nStep 5: Here you can view all resources."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-download-a-kubeconfig-file",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-nodes-and-node-groups"
+  ]
+}

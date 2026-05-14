@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tix-package-on-ubuntu-20.04",
+  "title": "How to install tix package on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-tix-package-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-tix-package-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nTix is an open-source widget toolkit that works with Tk, the well-known cross-platform GUI toolkit. To aid developers in creating responsive and user-friendly applications, it provides a variety of additional widgets and helps in improving the usability, flexibility, and utility of applications.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nPython installed on your system.\n\nGet Started\n\nStep 1: Check if Python is installed on your system; otherwise, an error will be displayed. Since the Tkinter extension module is a Python binding for the Tk GUI toolkit, access to it is made possible by the tix package.\nStep 2: Update the Ubuntu package list.\nStep 3: Install tix package on your system.\nStep 4: Once the package is installed, run the command given in step 3 again to verify the installation.\n\nConclusion\n\nIn this tutorial, you learnt how to install Tix package on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Tix is an open-source widget toolkit that works with Tk, the well-known cross-platform GUI toolkit. To aid developers in creating responsive and user-friendly applications, it provides a variety of additional widgets and helps in improving the usability, flexibility, and utility of applications."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nPython installed on your system."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Check if Python is installed on your system; otherwise, an error will be displayed. Since the Tkinter extension module is a Python binding for the Tk GUI toolkit, access to it is made possible by the tix package.\nStep 2: Update the Ubuntu package list.\nStep 3: Install tix package on your system.\nStep 4: Once the package is installed, run the command given in step 3 again to verify the installation."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you learnt how to install Tix package on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tix-package-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-sublime-text-editor-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vagrant-on-ubuntu-20.04"
+  ]
+}

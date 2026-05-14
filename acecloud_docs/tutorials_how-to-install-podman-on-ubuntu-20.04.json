@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-podman-on-ubuntu-20.04",
+  "title": "How to install Podman on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-podman-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-podman-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPodman is a container engine that provides a way to manage containers on Linux-based systems. It is an alternative to Docker and provides a lightweight, daemon-less approach to container management. Podman allows users to run containers without requiring root privileges, making it more secure and suitable for multi-tenant environments. Additionally, Podman supports the Open Container Initiative (OCI) and Kubernetes Container Runtime Interface (CRI-O), making it a good choice for running containers in a Kubernetes environment.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI\n\nGet Started\n\nStep 1: Add the Kubic repository, which provides additional packages for the Podman container engine, by running the following command in the terminal:\nStep 2: Add the GPG key and verify the package integrity:\nStep 3: Update the package list:\nStep 4: To install Podman use the following command:\nStep 5: Verify that Podman is installed and running:\n\nConclusion\n\nPodman is a powerful and versatile container engine that provides an alternative to Docker for container management on Linux-based systems. It offers many benefits such as a lightweight and daemon-less approach, support for OCI and CRI-O, and the ability to run containers without requiring root privileges. Podman is also backed by a strong community of developers and has gained significant adoption in the industry. If you are looking for a container engine that is secure, scalable, and easy to use, then Podman is definitely worth considering.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Podman is a container engine that provides a way to manage containers on Linux-based systems. It is an alternative to Docker and provides a lightweight, daemon-less approach to container management. Podman allows users to run containers without requiring root privileges, making it more secure and suitable for multi-tenant environments. Additionally, Podman supports the Open Container Initiative (OCI) and Kubernetes Container Runtime Interface (CRI-O), making it a good choice for running containers in a Kubernetes environment."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04-equipped system\nA sudo-privileged user account\nInternet connection\nKnowledge of CLI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Add the Kubic repository, which provides additional packages for the Podman container engine, by running the following command in the terminal:\nStep 2: Add the GPG key and verify the package integrity:\nStep 3: Update the package list:\nStep 4: To install Podman use the following command:\nStep 5: Verify that Podman is installed and running:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Podman is a powerful and versatile container engine that provides an alternative to Docker for container management on Linux-based systems. It offers many benefits such as a lightweight and daemon-less approach, support for OCI and CRI-O, and the ability to run containers without requiring root privileges. Podman is also backed by a strong community of developers and has gained significant adoption in the industry. If you are looking for a container engine that is secure, scalable, and easy to use, then Podman is definitely worth considering."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-podman-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-plex-media-server-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-poetry-on-ubuntu-22.04"
+  ]
+}

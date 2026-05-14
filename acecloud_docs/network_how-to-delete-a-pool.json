@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-delete-a-pool",
+  "title": "How to delete a pool? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-delete-a-pool",
+  "topic_path": [
+    "network",
+    "how-to-delete-a-pool"
+  ],
+  "category": "network",
+  "content": "To delete a pool, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Click on the load balancer name for which you want to delete the pool.\nStep 4: Navigate to the Pools tab.\nStep 5: Choose the pool you want to delete, click on Actions, and select Delete Pool from the drop-down.\nStep 6: Click on Delete.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a pool, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Click on the load balancer name for which you want to delete the pool.\nStep 4: Navigate to the Pools tab.\nStep 5: Choose the pool you want to delete, click on Actions, and select Delete Pool from the drop-down.\nStep 6: Click on Delete."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-delete-a-listener",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-dissociate-a-floating-ip-from-the-load-balancer"
+  ]
+}

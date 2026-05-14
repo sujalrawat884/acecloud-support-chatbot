@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-listener-in-kubernetes-load-balancer",
+  "title": "How to Edit a Listener in Kubernetes Load Balancer? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-edit-a-listener-in-kubernetes-load-balancer",
+  "topic_path": [
+    "kubernetes",
+    "how-to-edit-a-listener-in-kubernetes-load-balancer"
+  ],
+  "category": "kubernetes",
+  "content": "To edit a listener in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to edit a listener.\nStep 6: Go to Listener tab and click on three dots against the listener you want to edit.\nStep 7: Click on Edit.\nStep 8: Update the details and click on Edit Listener.\nField\nDescription\nName\nEnter the name of the Listener.\nDescription\nEnter the description of the Listener.\nProtocol\nSelect a protocol for the listener from the below options:\nHTTP\nHTTPS\nTCP\nUDP\nSCTP\nPort*\nThe protocol port number for the resource.\nClient Data Timeout\nEnter client inactivity timeout in milliseconds. The default is 50000.\nTCP Inspect Timeout\nEnter time, in milliseconds, to wait for additional TCP packets for content inspection. The default is 0.\nMember Connect Timeout\nEnter member connection timeout in milliseconds. The default is 5000.\nMember Data Timeout\nEnter member inactivity timeout in milliseconds. The default is 50000.\nAllowed CIDRs\nEnter a list of IPv4, IPv6 or mix of both CIDRs.\nConnection Limit*\nThe maximum number of connections permitted for this listener. Default value is -1 which represents infinite connections.\nInsert Headers\nSelect the headers to insert into the request before it is sent to the member from the below option:\nX-Forwarded-For\nX-Forwarded-Port\nX-Forwarded-Proto",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To edit a listener in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to edit a listener.\nStep 6: Go to Listener tab and click on three dots against the listener you want to edit.\nStep 7: Click on Edit.\nStep 8: Update the details and click on Edit Listener.\nField\nDescription\nName\nEnter the name of the Listener.\nDescription\nEnter the description of the Listener.\nProtocol\nSelect a protocol for the listener from the below options:\nHTTP\nHTTPS\nTCP\nUDP\nSCTP\nPort*\nThe protocol port number for the resource.\nClient Data Timeout\nEnter client inactivity timeout in milliseconds. The default is 50000.\nTCP Inspect Timeout\nEnter time, in milliseconds, to wait for additional TCP packets for content inspection. The default is 0.\nMember Connect Timeout\nEnter member connection timeout in milliseconds. The default is 5000.\nMember Data Timeout\nEnter member inactivity timeout in milliseconds. The default is 50000.\nAllowed CIDRs\nEnter a list of IPv4, IPv6 or mix of both CIDRs.\nConnection Limit*\nThe maximum number of connections permitted for this listener. Default value is -1 which represents infinite connections.\nInsert Headers\nSelect the headers to insert into the request before it is sent to the member from the below option:\nX-Forwarded-For\nX-Forwarded-Port\nX-Forwarded-Proto"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-create-a-listener-in-kubernetes-load-balancer",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-listener-in-kubernetes-load-balancer"
+  ]
+}

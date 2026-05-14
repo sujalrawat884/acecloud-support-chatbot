@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tensorflow-on-ubuntu-20.04",
+  "title": "How to install TensorFlow on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-tensorflow-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-tensorflow-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nNeural networks are trained using TensorFlow, a machine learning toolkit that is free and open-source. Each node in the graph is represented like a stateful dataflow graph and represents an action that even a neural network takes on a multidimensional array. These multidimensional arrays also referred to as \"tensors,\" are the inspiration for the name TensorFlow.\nIn this tutorial, you'll learn how to install TensorFlow in a virtual Python environment using virtualenv. With this approach, the TensorFlow setup is isolated, and operations begin immediately. Import TensorFlow after installation to check for errors and ensure your installation is accurate.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface(CLI)\n\nGet Started\n\nStep 1: Programming Environment Configuration\nWe'll build a virtual environment in this phase so that we may install TensorFlow there without jeopardizing our other programming endeavors.\nMake a project directory first and go to the directory you just created:\nUse the given command to setup the python3 virtual environment:\nWhen prompted to continue, Press y.\nThen, develop a fresh virtual environment. To build the environment, enter the following command:\nThe packages you install when this environment is engaged will be stored in a new directory that is created as a result of the above command. A standalone Python version and pip are also included in the installation.\nYour virtual environment can now be activated:\nWhen active, the terminal prompt will show that you are in a virtual environment. You can now set up TensorFlow in your newly created virtual environment.\nStep 2: TensorFlow Installation\nMake sure you are installing and updating to the most recent version of TensorFlow when installing it.\nConsequently, we'll execute the following command:\nIf the installation and any related packages were successful, you should get results indicating that.\nNow that TensorFlow has been installed, let's check to see if everything worked out as expected.\nStep 3: Verifying the Installation\nWe are going to confirm we are able to import the TensorFlow package in order to verify the TensorFlow installation.\nYou'll see the following prompt on your terminal:\nThe Python interpreter is now ready for you to start typing some Python statements, as indicated by this prompt.\nThe TensorFlow package will be imported and made accessible as a local variable once you have typed this line. After entering the line of code, hit ENTER.\nTensorFlow has been successfully installed if no errors are given by the terminal.\n\nConclusion\n\nTensorFlow was set up in a virtual Python environment using this tutorial, and we also tested its functionality by importing it.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Neural networks are trained using TensorFlow, a machine learning toolkit that is free and open-source. Each node in the graph is represented like a stateful dataflow graph and represents an action that even a neural network takes on a multidimensional array. These multidimensional arrays also referred to as \"tensors,\" are the inspiration for the name TensorFlow.\nIn this tutorial, you'll learn how to install TensorFlow in a virtual Python environment using virtualenv. With this approach, the TensorFlow setup is isolated, and operations begin immediately. Import TensorFlow after installation to check for errors and ensure your installation is accurate."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user\nInternet connection\nKnowledge of Command Line Interface(CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Programming Environment Configuration\nWe'll build a virtual environment in this phase so that we may install TensorFlow there without jeopardizing our other programming endeavors.\nMake a project directory first and go to the directory you just created:\nUse the given command to setup the python3 virtual environment:\nWhen prompted to continue, Press y.\nThen, develop a fresh virtual environment. To build the environment, enter the following command:\nThe packages you install when this environment is engaged will be stored in a new directory that is created as a result of the above command. A standalone Python version and pip are also included in the installation.\nYour virtual environment can now be activated:\nWhen active, the terminal prompt will show that you are in a virtual environment. You can now set up TensorFlow in your newly created virtual environment.\nStep 2: TensorFlow Installation\nMake sure you are installing and updating to the most recent version of TensorFlow when installing it.\nConsequently, we'll execute the following command:\nIf the installation and any related packages were successful, you should get results indicating that.\nNow that TensorFlow has been installed, let's check to see if everything worked out as expected.\nStep 3: Verifying the Installation\nWe are going to confirm we are able to import the TensorFlow package in order to verify the TensorFlow installation.\nYou'll see the following prompt on your terminal:\nThe Python interpreter is now ready for you to start typing some Python statements, as indicated by this prompt.\nThe TensorFlow package will be imported and made accessible as a local variable once you have typed this line. After entering the line of code, hit ENTER.\nTensorFlow has been successfully installed if no errors are given by the terminal."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "TensorFlow was set up in a virtual Python environment using this tutorial, and we also tested its functionality by importing it."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-tensorflow-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-teamviewer-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-apache-web-server-on-ubuntu-20.04"
+  ]
+}

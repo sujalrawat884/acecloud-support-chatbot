@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-s3-storage-users",
+  "title": "How to Manage S3 Storage Users? | S3 Storage | Knowledge Base",
+  "path": "/knowledge-base/s3-storage/how-to-manage-s3-storage-users",
+  "topic_path": [
+    "s3-storage",
+    "how-to-manage-s3-storage-users"
+  ],
+  "category": "s3-storage",
+  "content": "a. How to view the list of all users?\n\nTo view the list of all users, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on S3 Storage, then on Users. Here, you can view the list of all of your users.\n\nb. How to create a user?\n\nTo create a user, follow the steps given below:\nStep 1: Click on Create User.\nStep 2: Enter the Username, select the Permission you want to give the user and click on Create User.\n\nc. How to delete a user?\n\nTo delete a user, follow the below steps:\nStep 1: Click on the action icon next to the user you want to delete and click on Delete User.\nStep 2: Click on Delete to confirm the deletion.",
+  "sections": [
+    {
+      "heading": "a. How to view the list of all users?",
+      "level": 3,
+      "content": "To view the list of all users, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on S3 Storage, then on Users. Here, you can view the list of all of your users."
+    },
+    {
+      "heading": "b. How to create a user?",
+      "level": 3,
+      "content": "To create a user, follow the steps given below:\nStep 1: Click on Create User.\nStep 2: Enter the Username, select the Permission you want to give the user and click on Create User."
+    },
+    {
+      "heading": "c. How to delete a user?",
+      "level": 3,
+      "content": "To delete a user, follow the below steps:\nStep 1: Click on the action icon next to the user you want to delete and click on Delete User.\nStep 2: Click on Delete to confirm the deletion."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-s3-storage-users",
+    "https://docs.acecloud.ai/knowledge-base/s3-storage",
+    "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-access-key"
+  ]
+}

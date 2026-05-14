@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support/how-do-i-view-my-resources",
+  "title": "How do I View my resources? | Support | Knowledge Base",
+  "path": "/knowledge-base/support/how-do-i-view-my-resources",
+  "topic_path": [
+    "support",
+    "how-do-i-view-my-resources"
+  ],
+  "category": "support",
+  "content": "Ace Cloud offers you the flexibility to view your resources with just a few clicks. Let us look at how you can do so:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on View all resources.\nStep 5: Here, you can view all your resources.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Ace Cloud offers you the flexibility to view your resources with just a few clicks. Let us look at how you can do so:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on View all resources.\nStep 5: Here, you can view all your resources."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/support/how-can-i-increase-my-ace-cloud-service-quotas",
+    "https://docs.acecloud.ai/knowledge-base/support/why-does-my-ace-linux-instance-keep-stopping"
+  ]
+}

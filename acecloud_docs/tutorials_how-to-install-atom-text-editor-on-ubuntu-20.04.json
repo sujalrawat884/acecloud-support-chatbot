@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-atom-text-editor-on-ubuntu-20.04",
+  "title": "How to install Atom Text Editor on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-atom-text-editor-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-atom-text-editor-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nGitHub created the cross-platform, open-source code editor known as Atom. It offers several features such as a built-in package manager, embedded Git management, intelligent autocompletion, and syntax highlighting. Atom is a desktop application that is powered by Electron and created with HTML, JavaScript, CSS, and Node.js.\nThis guide demonstrates the method for installing Atom on Ubuntu 20.04. It can be installed from its official repositories as a deb package.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nWorking knowledge of Ubuntu Command-Line Interface.\n\nGet Started\n\n. Atom is accessible through the Packagecloud Apt repository. To start the installation, update your apt packages.\n2. Then, install the necessary dependencies using wget.\n3. Pipe the output of the Atom GPG key downloaded using wget to apt-key.\n4. Then, include the Atom repository in your list of APT sources.\n5. Install the latest version of Atom when the repository has been included, using the following command.\n6. Check the version details of Atom using the following command:\n\nConclusion\n\nYou have successfully installed Atom on your Ubuntu 20.04 local machine. Visit Atom's official documentation page to learn more about how to use it, from fundamentals for beginners to advanced methods.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "GitHub created the cross-platform, open-source code editor known as Atom. It offers several features such as a built-in package manager, embedded Git management, intelligent autocompletion, and syntax highlighting. Atom is a desktop application that is powered by Electron and created with HTML, JavaScript, CSS, and Node.js.\nThis guide demonstrates the method for installing Atom on Ubuntu 20.04. It can be installed from its official repositories as a deb package."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\nWorking knowledge of Ubuntu Command-Line Interface."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ". Atom is accessible through the Packagecloud Apt repository. To start the installation, update your apt packages.\n2. Then, install the necessary dependencies using wget.\n3. Pipe the output of the Atom GPG key downloaded using wget to apt-key.\n4. Then, include the Atom repository in your list of APT sources.\n5. Install the latest version of Atom when the repository has been included, using the following command.\n6. Check the version details of Atom using the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed Atom on your Ubuntu 20.04 local machine. Visit Atom's official documentation page to learn more about how to use it, from fundamentals for beginners to advanced methods."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-atom-text-editor-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-asterisk-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-blender-on-ubuntu"
+  ]
+}

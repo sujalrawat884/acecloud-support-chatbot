@@ -1,0 +1,56 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support",
+  "title": "How to Manage Support Tickets? | Support | Knowledge Base",
+  "path": "/knowledge-base/support",
+  "topic_path": [
+    "support"
+  ],
+  "category": "support",
+  "content": "a. How do I view my ticket dashboard?\n\nFollow the steps below to learn how to view your ticket dashboard:\nStep 1: Login to the customer portal.\nStep 2: Click on Support on the left-hand-side menu, then hit on Tickets.\nStep 3: Here, you can see your ticket dashboard.\n\nb. How do I create a ticket?\n\nFollow the steps below to learn how to create a ticket:\nStep 1: Click on Create Ticket to open a new ticket.\nStep 2: Choose the department for your ticket, enter the details, and click on Submit.\nCategory\nSelect the category under which your ticket falls.\nPriority\nSelect the priority of the ticket.\nSubject\nEnter the subject of the ticket.\nMessage\nSpecify the exact details of your issue.\nAttachment\nUpload any image or document related to the issue.\n\nc. How do I view my recent tickets?\n\nFollow the below steps to learn how to view your recent tickets:\nStep 1: Click on Total Tickets to view your recent tickets.\nStep 2: Here, you can view all of your recent tickets.\n\nd. How do I view my closed tickets?\n\nFollow the below steps to learn how to view your closed tickets:\nStep 1: Click on Closed Tickets.\nStep 2: Here, you can view all of your closed tickets.\n\ne. How do I view my open tickets?\n\nFollow the below steps to learn how to view your open tickets:\nStep 1: Click on Open Tickets.\nStep 2: Here, you can view all of your open tickets.\n\nf. How to close a ticket?\n\nFollow the below steps to learn how to close a ticket:\nStep 1: Click on Open Tickets.\nStep 2: Click on the ticket you want to close.\nStep 3: Click on Close Ticket.\nStep 4: Click on Confirm to close the ticket.\n\ng. How to reply to a ticket?\n\nFollow the below steps to learn how to reply to a ticket:\nStep 1: Click on Total Tickets.\nStep 2: Click on the ticket you want to reply to.\nStep 3: Click on Reply.\nStep 4: Write your message, add any attachments if required, and click on Send.\n\nh. How to download ticket details in a CSV file?\n\nFollow the below steps to learn how to download ticket details in a CSV file:\nStep 1: Click on the ticket type for which you want to download the ticket details.\nStep 2: Click on the file icon to download the CSV file.",
+  "sections": [
+    {
+      "heading": "a. How do I view my ticket dashboard?",
+      "level": 3,
+      "content": "Follow the steps below to learn how to view your ticket dashboard:\nStep 1: Login to the customer portal.\nStep 2: Click on Support on the left-hand-side menu, then hit on Tickets.\nStep 3: Here, you can see your ticket dashboard."
+    },
+    {
+      "heading": "b. How do I create a ticket?",
+      "level": 3,
+      "content": "Follow the steps below to learn how to create a ticket:\nStep 1: Click on Create Ticket to open a new ticket.\nStep 2: Choose the department for your ticket, enter the details, and click on Submit.\nCategory\nSelect the category under which your ticket falls.\nPriority\nSelect the priority of the ticket.\nSubject\nEnter the subject of the ticket.\nMessage\nSpecify the exact details of your issue.\nAttachment\nUpload any image or document related to the issue."
+    },
+    {
+      "heading": "c. How do I view my recent tickets?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to view your recent tickets:\nStep 1: Click on Total Tickets to view your recent tickets.\nStep 2: Here, you can view all of your recent tickets."
+    },
+    {
+      "heading": "d. How do I view my closed tickets?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to view your closed tickets:\nStep 1: Click on Closed Tickets.\nStep 2: Here, you can view all of your closed tickets."
+    },
+    {
+      "heading": "e. How do I view my open tickets?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to view your open tickets:\nStep 1: Click on Open Tickets.\nStep 2: Here, you can view all of your open tickets."
+    },
+    {
+      "heading": "f. How to close a ticket?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to close a ticket:\nStep 1: Click on Open Tickets.\nStep 2: Click on the ticket you want to close.\nStep 3: Click on Close Ticket.\nStep 4: Click on Confirm to close the ticket."
+    },
+    {
+      "heading": "g. How to reply to a ticket?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to reply to a ticket:\nStep 1: Click on Total Tickets.\nStep 2: Click on the ticket you want to reply to.\nStep 3: Click on Reply.\nStep 4: Write your message, add any attachments if required, and click on Send."
+    },
+    {
+      "heading": "h. How to download ticket details in a CSV file?",
+      "level": 3,
+      "content": "Follow the below steps to learn how to download ticket details in a CSV file:\nStep 1: Click on the ticket type for which you want to download the ticket details.\nStep 2: Click on the file icon to download the CSV file."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/support",
+    "https://docs.acecloud.ai/knowledge-base/support/getting-started-with-ace-cloud"
+  ]
+}

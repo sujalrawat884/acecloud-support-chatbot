@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-elinks-on-ubuntu-20.04",
+  "title": "How to install and use Elinks on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-and-use-elinks-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-and-use-elinks-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nElinks is a lightweight text-based web browser that is a good alternative to more popular browsers such as Firefox and Chrome. It is particularly useful for low-powered devices and for users who want to save bandwidth.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Ensure that you have the latest packages available on your system.\nStep 2: Once system is updated, install Elinks package and all of its dependencies.\nStep 3: Once installed, check Elinks version on your system.\nStep 4: Test Elinks using the following command. This will open Elinks and display a blank page. You can then enter a URL into the address bar and press Enter to view a web page.\nStep 5: To quit Elinks, press the key q and then Enter.\n\nConclusion\n\nIn this tutorial, you learnt how to install Elinks on Ubuntu 20.04 and use it to view any web page.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Elinks is a lightweight text-based web browser that is a good alternative to more popular browsers such as Firefox and Chrome. It is particularly useful for low-powered devices and for users who want to save bandwidth."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Ensure that you have the latest packages available on your system.\nStep 2: Once system is updated, install Elinks package and all of its dependencies.\nStep 3: Once installed, check Elinks version on your system.\nStep 4: Test Elinks using the following command. This will open Elinks and display a blank page. You can then enter a URL into the address bar and press Enter to view a web page.\nStep 5: To quit Elinks, press the key q and then Enter."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you learnt how to install Elinks on Ubuntu 20.04 and use it to view any web page."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-elinks-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-docker-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20.04"
+  ]
+}

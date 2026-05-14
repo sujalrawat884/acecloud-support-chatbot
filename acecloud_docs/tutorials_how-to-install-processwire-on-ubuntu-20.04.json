@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-processwire-on-ubuntu-20.04",
+  "title": "How to install ProcessWire on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-processwire-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-processwire-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nProcessWire is an open-source CMS (content management system) built on PHP that has simple functionality for both programmers as well as end users.\nThis tutorial demonstrates how to install ProcessWire on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo user privileges.\nUpdated Ubuntu 20.04 server.\n\nGet Started\n\nStep 1: Set up Apache\n\nUse non-root user account with sudo access to log into your server.\nUse the a2enmod tool to enable module.\nNow, restart Apache.\nModify the Apache host configuration's default settings.\nEnsure that DocumentRoot directive redirects to the /var/www/html.\nInsert the following block of code just before the closing </VirtualHost> statement.\nSave the file by pressing CTRL+O, and then close it by CTRL+X.\nWhen the server restarts, use systemctl command to launch Apache automatically.\nLaunch Apache web server.\n\nStep 2: Make a ProcessWire database\n\nAccess the MySQL database by logging in as the root user.\nCreate a user and database for ProcessWire. In the below example, substitute your_secure_password with your own actual password.\nQuit MySQL.\n\nStep 3: Installing ProcessWire\n\nGo to your web root directory:\nRemove the file index.html.\nDownload the ProcessWire installation package.\nInstall unzip in order to extract the installation package.\nUnpack ProcessWire installation package.\nTransfer the files to root directory of the web and remove any temporary files.\nModify ownership of the file to \"www-data\" user.\nRelaunch Apache.\nOpen your preferred web browser and go to your server’s IP address as shown below:\nSelect Get Started.\nChoose an installation profile and proceed by clicking the Continue button.\nEnsure that all compatibility checks are successful, then proceed to the next step by clicking on the Continue to Next Step button.\nProvide the necessary MySQL database details as shown in the figure:\nSelect Continue.\nEnter your admin credentials.\nPress the Login button in order to start using ProcessWire.\n\nConclusion\n\nWe have successfully demonstrated how to install ProcessWire on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "ProcessWire is an open-source CMS (content management system) built on PHP that has simple functionality for both programmers as well as end users.\nThis tutorial demonstrates how to install ProcessWire on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo user privileges.\nUpdated Ubuntu 20.04 server."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Set up Apache",
+      "level": 4,
+      "content": "Use non-root user account with sudo access to log into your server.\nUse the a2enmod tool to enable module.\nNow, restart Apache.\nModify the Apache host configuration's default settings.\nEnsure that DocumentRoot directive redirects to the /var/www/html.\nInsert the following block of code just before the closing </VirtualHost> statement.\nSave the file by pressing CTRL+O, and then close it by CTRL+X.\nWhen the server restarts, use systemctl command to launch Apache automatically.\nLaunch Apache web server."
+    },
+    {
+      "heading": "Step 2: Make a ProcessWire database",
+      "level": 4,
+      "content": "Access the MySQL database by logging in as the root user.\nCreate a user and database for ProcessWire. In the below example, substitute your_secure_password with your own actual password.\nQuit MySQL."
+    },
+    {
+      "heading": "Step 3: Installing ProcessWire",
+      "level": 4,
+      "content": "Go to your web root directory:\nRemove the file index.html.\nDownload the ProcessWire installation package.\nInstall unzip in order to extract the installation package.\nUnpack ProcessWire installation package.\nTransfer the files to root directory of the web and remove any temporary files.\nModify ownership of the file to \"www-data\" user.\nRelaunch Apache.\nOpen your preferred web browser and go to your server’s IP address as shown below:\nSelect Get Started.\nChoose an installation profile and proceed by clicking the Continue button.\nEnsure that all compatibility checks are successful, then proceed to the next step by clicking on the Continue to Next Step button.\nProvide the necessary MySQL database details as shown in the figure:\nSelect Continue.\nEnter your admin credentials.\nPress the Login button in order to start using ProcessWire."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install ProcessWire on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-processwire-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-postman-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pyquery-package-on-ubuntu-20.04"
+  ]
+}

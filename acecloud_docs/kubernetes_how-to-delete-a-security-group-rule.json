@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-security-group-rule",
+  "title": "How to Delete a Security Group Rule? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-delete-a-security-group-rule",
+  "topic_path": [
+    "kubernetes",
+    "how-to-delete-a-security-group-rule"
+  ],
+  "category": "kubernetes",
+  "content": "To delete a security group rule, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on K8s Security Groups.\nStep 3: Click on three dots against the security group for which you want to delete security group rule.\nStep 4: Click Delete.\nStep 5: Click Confirm to complete the deletion.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a security group rule, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on K8s Security Groups.\nStep 3: Click on three dots against the security group for which you want to delete security group rule.\nStep 4: Click Delete.\nStep 5: Click Confirm to complete the deletion."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-your-security-group-rules",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-create-a-security-group-rule"
+  ]
+}

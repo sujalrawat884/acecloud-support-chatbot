@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-block-all-the-outbound-traffic-while-allowing-ssh-connections",
+  "title": "How to block all the outbound traffic while allowing SSH connections? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-block-all-the-outbound-traffic-while-allowing-ssh-connections",
+  "topic_path": [
+    "network",
+    "how-to-block-all-the-outbound-traffic-while-allowing-ssh-connections"
+  ],
+  "category": "network",
+  "content": "Learn how to block all the outbound traffic while allowing SSH connections from the portal step-by-step.\nStep 1: Login to your account.\nStep 2: From the left-hand side menu, select Networks and click Security Group.\nStep 3: Choose the security group where you want to change the rules.\nStep 4: Click on Create New Rule to set a rule in a security group.\nStep 5: Enter the following details according to your requirements and security needs:\nRule\nSpecify the desired rule template or use custom rules such as Custom TCP Rule, Custom UDP Rule, or Custom ICMP Rule.\nDescription\nAdd a brief description of the rule.\nDirection\nSelect the desired filter out of the two available filters i.e., ingress and egress. The ingress and egress rules are used to control traffic within and across the network boundary. Let’s know them individually:\nIngress: It refers to a set of rules which are used to block outbound traffic coming toward the server.\nEgress: It refers to a set of rules which are used to allow traffic to pass from your server to the outer world.\nOpen Port/Port Range\nFor TCP and UDP rules you may choose to open either a single port or a range of ports.\nRemote\nSpecify the source of the traffic to be allowed via this rule. You may do so either in the form of an IP address block (CDR) or via a source group (Security Group).\nThen, click the Add Rule button.\nTherefore, if you want to allow SSH connections while blocking all the outbound traffic with a cloud firewall, you need to select the Egress filter rule in the Direction category.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Learn how to block all the outbound traffic while allowing SSH connections from the portal step-by-step.\nStep 1: Login to your account.\nStep 2: From the left-hand side menu, select Networks and click Security Group.\nStep 3: Choose the security group where you want to change the rules.\nStep 4: Click on Create New Rule to set a rule in a security group.\nStep 5: Enter the following details according to your requirements and security needs:\nRule\nSpecify the desired rule template or use custom rules such as Custom TCP Rule, Custom UDP Rule, or Custom ICMP Rule.\nDescription\nAdd a brief description of the rule.\nDirection\nSelect the desired filter out of the two available filters i.e., ingress and egress. The ingress and egress rules are used to control traffic within and across the network boundary. Let’s know them individually:\nIngress: It refers to a set of rules which are used to block outbound traffic coming toward the server.\nEgress: It refers to a set of rules which are used to allow traffic to pass from your server to the outer world.\nOpen Port/Port Range\nFor TCP and UDP rules you may choose to open either a single port or a range of ports.\nRemote\nSpecify the source of the traffic to be allowed via this rule. You may do so either in the form of an IP address block (CDR) or via a source group (Security Group).\nThen, click the Add Rule button.\nTherefore, if you want to allow SSH connections while blocking all the outbound traffic with a cloud firewall, you need to select the Egress filter rule in the Direction category."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-do-i-troubleshoot-internal-to-external-targets-brute-force-attack",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-detach-a-floating-ip"
+  ]
+}

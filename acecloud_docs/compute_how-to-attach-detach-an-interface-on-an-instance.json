@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-attach-detach-an-interface-on-an-instance",
+  "title": "How to attach/detach an interface on an Instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-attach-detach-an-interface-on-an-instance",
+  "topic_path": [
+    "compute",
+    "how-to-attach-detach-an-interface-on-an-instance"
+  ],
+  "category": "compute",
+  "content": "a. How to attach an interface to an Instance?\n\nWhenever you require more than one interface for your application, you can always attach additional interfaces for your requirements.\nTo attach an interface, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down against the instance for which you want to attach an interface.\nStep 4: Choose Attach Interface from the drop-down menu.\nStep 5: Select the Mode of Attachment, VPC, and IP. Click on Submit.\n\nb. How do you detach an interface from an instance?\n\nTo detach an interface, follow the steps below:\nStep 1: Click on Actions against the instance for which you want to detach an interface.\nStep 2: Choose Detach Interface from the drop-down menu.\nStep 3: Select the Interface you want to detach and click on Submit.",
+  "sections": [
+    {
+      "heading": "a. How to attach an interface to an Instance?",
+      "level": 3,
+      "content": "Whenever you require more than one interface for your application, you can always attach additional interfaces for your requirements.\nTo attach an interface, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Click on the drop-down against the instance for which you want to attach an interface.\nStep 4: Choose Attach Interface from the drop-down menu.\nStep 5: Select the Mode of Attachment, VPC, and IP. Click on Submit."
+    },
+    {
+      "heading": "b. How do you detach an interface from an instance?",
+      "level": 3,
+      "content": "To detach an interface, follow the steps below:\nStep 1: Click on Actions against the instance for which you want to detach an interface.\nStep 2: Choose Detach Interface from the drop-down menu.\nStep 3: Select the Interface you want to detach and click on Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-attach-detach-an-interface-on-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-you-associate-disassociate-floating-ip-in-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-i-attach-detach-a-volume-to-an-instance"
+  ]
+}

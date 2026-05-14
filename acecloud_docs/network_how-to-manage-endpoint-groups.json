@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-endpoint-groups",
+  "title": "How to Manage Endpoint Groups? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-endpoint-groups",
+  "topic_path": [
+    "network",
+    "how-to-manage-endpoint-groups"
+  ],
+  "category": "network",
+  "content": "a. How do I view all of my Endpoint Groups?\n\nTo view all of your Endpoint groups, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the Endpoint Groups tab to view all of your Endpoint groups.\n\nb. How do I create an Endpoint group?\n\nTo create an endpoint group, follow the below steps:\nStep 1: Click Create Endpoint Group.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the Endpoint group.\nDescription\nEnter a short explanation of the purpose or usage of the endpoint group.\nType\nSelect the type of Endpoint Group: CIDR: Select the CIDR option for the external network. Subnet: Select the subnet option for internal networks.\nExternal System CIDRs\nEnter the IP address that ranges for external networks and are permitted to interact with or access the services within the Endpoint Group.\n\nc. How do I edit an Endpoint group?\n\nTo edit an Endpoint group, follow the steps below:\nStep 1: Choose the endpoint group you want to edit, click on Actions, and choose Edit Endpoint from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit.\n\nd. How do I delete an Endpoint group?\n\nYou can delete an endpoint group by clicking on Actions and then selecting Delete Endpoint from the drop-down menu.\n\ne. How do I view an overview of the Endpoint group?\n\nTo view an overview of the Endpoint group, follow the steps below:\nStep 1: Click on the endpoint group name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected endpoint group.",
+  "sections": [
+    {
+      "heading": "a. How do I view all of my Endpoint Groups?",
+      "level": 3,
+      "content": "To view all of your Endpoint groups, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Click on the Endpoint Groups tab to view all of your Endpoint groups."
+    },
+    {
+      "heading": "b. How do I create an Endpoint group?",
+      "level": 3,
+      "content": "To create an endpoint group, follow the below steps:\nStep 1: Click Create Endpoint Group.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the Endpoint group.\nDescription\nEnter a short explanation of the purpose or usage of the endpoint group.\nType\nSelect the type of Endpoint Group: CIDR: Select the CIDR option for the external network. Subnet: Select the subnet option for internal networks.\nExternal System CIDRs\nEnter the IP address that ranges for external networks and are permitted to interact with or access the services within the Endpoint Group."
+    },
+    {
+      "heading": "c. How do I edit an Endpoint group?",
+      "level": 3,
+      "content": "To edit an Endpoint group, follow the steps below:\nStep 1: Choose the endpoint group you want to edit, click on Actions, and choose Edit Endpoint from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit."
+    },
+    {
+      "heading": "d. How do I delete an Endpoint group?",
+      "level": 3,
+      "content": "You can delete an endpoint group by clicking on Actions and then selecting Delete Endpoint from the drop-down menu."
+    },
+    {
+      "heading": "e. How do I view an overview of the Endpoint group?",
+      "level": 3,
+      "content": "To view an overview of the Endpoint group, follow the steps below:\nStep 1: Click on the endpoint group name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected endpoint group."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-endpoint-groups",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-vpn-services",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-site-connections"
+  ]
+}

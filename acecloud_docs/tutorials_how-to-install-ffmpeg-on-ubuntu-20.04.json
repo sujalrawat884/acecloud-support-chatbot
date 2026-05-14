@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ffmpeg-on-ubuntu-20.04",
+  "title": "How to install FFmpeg on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-ffmpeg-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-ffmpeg-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nFFmpeg is a software application that can be used across different platforms to perform a variety of multimedia tasks such as recording, converting and streaming audio/video files. Many software applications and websites make use of FFmpeg to handle the read and write operations of their multimedia files. In addition to being a useful tool for developers, FFmpeg also provides a command-line interface that allows users to manage, alter, and analyze their audio and video files in a variety of ways. This interface is capable of performing a large number of tasks related to multimedia file management, such as cutting and merging video files, adjusting video and audio quality, and converting files to different formats.\nIt is a powerful and versatile multimedia tool that can be used for a wide range of purposes, from basic file management to advanced video and audio editing. Its cross-platform compatibility and command-line interface makes it a popular choice for developers and users alike who require efficient and effective multimedia management tools.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Installing FFmpeg\nUpdate the package index:\nInstall FFmpeg:\nVerify the installation by checking its version:\nStep 2: Utilizing the FFmpeg Command Line\nFFmpeg is a powerful multimedia framework that includes a command-line tool for converting and manipulating audio and video files. The tool can be used to perform a wide range of operations, including video encoding, decoding, transcoding, filtering, and streaming. The ffmpeg CLI offers a vast array of options for its users to utilize. Below are some of the fundamental command line options commonly employed in conjunction with ffmpeg.\nffmpeg -version\nto display version\nffmpeg -formats\nto display available formats\nffmpeg -bsfs\nto display available bit stream filters\nffmpeg -protocols\nto display available protocols\nffmpeg -filters\nto display available filters\nffmpeg -layouts\nto display standard channel layouts\nffmpeg -decoders\nto display available decoders\nffmpeg -encoders\nto display available encoders\nTo print all available FFmpeg’s encoders type, run the following command:\nTo print all available FFmpeg’s decoders type, run the following command:\n\nConclusion\n\nThe aim of this tutorial is to give you directions on how to download and set up FFmpeg on your Linux system running Ubuntu 20.04 LTS.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "FFmpeg is a software application that can be used across different platforms to perform a variety of multimedia tasks such as recording, converting and streaming audio/video files. Many software applications and websites make use of FFmpeg to handle the read and write operations of their multimedia files. In addition to being a useful tool for developers, FFmpeg also provides a command-line interface that allows users to manage, alter, and analyze their audio and video files in a variety of ways. This interface is capable of performing a large number of tasks related to multimedia file management, such as cutting and merging video files, adjusting video and audio quality, and converting files to different formats.\nIt is a powerful and versatile multimedia tool that can be used for a wide range of purposes, from basic file management to advanced video and audio editing. Its cross-platform compatibility and command-line interface makes it a popular choice for developers and users alike who require efficient and effective multimedia management tools."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installing FFmpeg\nUpdate the package index:\nInstall FFmpeg:\nVerify the installation by checking its version:\nStep 2: Utilizing the FFmpeg Command Line\nFFmpeg is a powerful multimedia framework that includes a command-line tool for converting and manipulating audio and video files. The tool can be used to perform a wide range of operations, including video encoding, decoding, transcoding, filtering, and streaming. The ffmpeg CLI offers a vast array of options for its users to utilize. Below are some of the fundamental command line options commonly employed in conjunction with ffmpeg.\nffmpeg -version\nto display version\nffmpeg -formats\nto display available formats\nffmpeg -bsfs\nto display available bit stream filters\nffmpeg -protocols\nto display available protocols\nffmpeg -filters\nto display available filters\nffmpeg -layouts\nto display standard channel layouts\nffmpeg -decoders\nto display available decoders\nffmpeg -encoders\nto display available encoders\nTo print all available FFmpeg’s encoders type, run the following command:\nTo print all available FFmpeg’s decoders type, run the following command:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "The aim of this tutorial is to give you directions on how to download and set up FFmpeg on your Linux system running Ubuntu 20.04 LTS."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-ffmpeg-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fail2ban-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-flask-on-ubuntu-20.04"
+  ]
+}

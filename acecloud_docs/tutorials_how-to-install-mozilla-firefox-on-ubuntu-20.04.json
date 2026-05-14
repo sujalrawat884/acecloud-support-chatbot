@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mozilla-firefox-on-ubuntu-20.04",
+  "title": "How to install Mozilla Firefox on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mozilla-firefox-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mozilla-firefox-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nIntroduced in 2004 by Mozilla Corp., Mozilla Firefox is amongst the most popular open-source web browsers. Firefox is also the official web-browser for Ubuntu but may not come preinstalled in some versions or it may get deleted by mistake. In this tutorial, we will learn how to install Firefox using official ubuntu repository in a few easy steps using CLI.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04(or later) system or server.\nRoot access via sudo user.\n\nGet Started\n\nStep 1: Installing Firefox using official Ubuntu repositories\n\nUpdate all dependencies using the following command:\nUse the following command to install Mozilla Firebox browser:\n\nStep 2: Launching Firefox Application\n\nType the following command to launch Firefox web-browser:\n\nConclusion\n\nYou have successfully installed Firefox web-browser on your Ubuntu system, now you may use it to browse any website you wish to, if the browser is running slow or lagging upgrade your RAM and check your network speed.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Introduced in 2004 by Mozilla Corp., Mozilla Firefox is amongst the most popular open-source web browsers. Firefox is also the official web-browser for Ubuntu but may not come preinstalled in some versions or it may get deleted by mistake. In this tutorial, we will learn how to install Firefox using official ubuntu repository in a few easy steps using CLI."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04(or later) system or server.\nRoot access via sudo user."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Installing Firefox using official Ubuntu repositories",
+      "level": 4,
+      "content": "Update all dependencies using the following command:\nUse the following command to install Mozilla Firebox browser:"
+    },
+    {
+      "heading": "Step 2: Launching Firefox Application",
+      "level": 4,
+      "content": "Type the following command to launch Firefox web-browser:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed Firefox web-browser on your Ubuntu system, now you may use it to browse any website you wish to, if the browser is running slow or lagging upgrade your RAM and check your network speed."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mozilla-firefox-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mysql-on-ubuntu-22.04"
+  ]
+}

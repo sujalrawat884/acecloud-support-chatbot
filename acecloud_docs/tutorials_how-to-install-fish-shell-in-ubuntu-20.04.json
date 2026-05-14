@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fish-shell-in-ubuntu-20.04",
+  "title": "How to install Fish Shell in Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-fish-shell-in-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-fish-shell-in-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nFish Shell is a command-line shell designed for various operating systems. It stands out due to its user-friendly nature and offers functionalities such as syntax highlighting, advanced tab completions, and real-time autosuggestions without the need for any additional setup. Fish Shell is primarily developed using shell script and C++.\nThis tutorial demonstrates how to install Fish Shell in Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 20.04\nNon-root sudo user privileges\nInternet connection\n\nGet Started\n\nStep 1 - Add the fish repository to your Ubuntu system.\nStep 2 - Perform an update and upgrade of the repository.\nStep 3 - Install the fish shell.\nStep 4 - Check if the fish version is successfully installed.\n\nConclusion\n\nWe have successfully demonstrated how to install Fish Shell on Ubuntu system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Fish Shell is a command-line shell designed for various operating systems. It stands out due to its user-friendly nature and offers functionalities such as syntax highlighting, advanced tab completions, and real-time autosuggestions without the need for any additional setup. Fish Shell is primarily developed using shell script and C++.\nThis tutorial demonstrates how to install Fish Shell in Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 20.04\nNon-root sudo user privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1 - Add the fish repository to your Ubuntu system.\nStep 2 - Perform an update and upgrade of the repository.\nStep 3 - Install the fish shell.\nStep 4 - Check if the fish version is successfully installed."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install Fish Shell on Ubuntu system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-fish-shell-in-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-flask-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gedit-on-ubuntu-20.04"
+  ]
+}

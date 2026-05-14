@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rancher-on-ubuntu-20.04",
+  "title": "How to install Rancher on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-rancher-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-rancher-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nRancher is a framework for managing containers that aid in scaling Kubernetes administration. This software is particularly helpful because Kubernetes is typically included in standard infrastructure by cloud/virtualization suppliers.\nYou will discover how to setup Rancher on Ubuntu in this tutorial.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 or any other Linux equipped system\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1: Installing Docker\n\ni. Always be sure to update your system before downloading the latest packages.\nii. Run the following command to remove any previous Docker versions:\niii. Now, use the below command to install Docker:\niv. Check to see if the installation went well by executing the below command:\nv. Launch Docker services using the below command:\nvi. Configure Docker to execute at startup:\nvii. Finally, verify Docker's status:\nThe service should be shown in the output as active and/or running. By using Ctrl + C, you may close the status output.\n\nStep 2: Installing Rancher\n\nAfter installing Docker, you can use its platform to build a container on which you wish to execute the Rancher server.\ni. Use the following command to create a fresh Rancher server container:\nDocker will execute the container in detached mode and keep it running (unless explicitly terminated) in accordance with the command above. The server container is set up to listen on port 8080, but you may change it to suit your needs.\nThe container should be launched by Docker after retrieving the most recent Rancher image.\nii. Open any web browser and enter your server IP address and port in the URL box as follows to access the Rancher user interface:\n\nConclusion\n\nYou should now be able to install Rancher on Ubuntu and set up the system to begin setting up Kubernetes clusters after reading this tutorial.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Rancher is a framework for managing containers that aid in scaling Kubernetes administration. This software is particularly helpful because Kubernetes is typically included in standard infrastructure by cloud/virtualization suppliers.\nYou will discover how to setup Rancher on Ubuntu in this tutorial."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 or any other Linux equipped system\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Installing Docker",
+      "level": 4,
+      "content": "i. Always be sure to update your system before downloading the latest packages.\nii. Run the following command to remove any previous Docker versions:\niii. Now, use the below command to install Docker:\niv. Check to see if the installation went well by executing the below command:\nv. Launch Docker services using the below command:\nvi. Configure Docker to execute at startup:\nvii. Finally, verify Docker's status:\nThe service should be shown in the output as active and/or running. By using Ctrl + C, you may close the status output."
+    },
+    {
+      "heading": "Step 2: Installing Rancher",
+      "level": 4,
+      "content": "After installing Docker, you can use its platform to build a container on which you wish to execute the Rancher server.\ni. Use the following command to create a fresh Rancher server container:\nDocker will execute the container in detached mode and keep it running (unless explicitly terminated) in accordance with the command above. The server container is set up to listen on port 8080, but you may change it to suit your needs.\nThe container should be launched by Docker after retrieving the most recent Rancher image.\nii. Open any web browser and enter your server IP address and port in the URL box as follows to access the Rancher user interface:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You should now be able to install Rancher on Ubuntu and set up the system to begin setting up Kubernetes clusters after reading this tutorial."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rancher-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-skype-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-slack-on-ubuntu-20.04"
+  ]
+}

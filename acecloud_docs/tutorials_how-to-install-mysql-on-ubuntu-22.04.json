@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mysql-on-ubuntu-22.04",
+  "title": "How to install MySQL on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mysql-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mysql-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMySQL is among one of the most extensively used and well-known open-source relational database management systems and is frequently installed as an element of the well-known LAMP stack. It employs SQL to handle its data and implements the relational paradigm. This tutorial guides you through setting up MySQL 8.00 on a server running Ubuntu version 22.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04-equipped system\nA sudo-privileged user account\nInternet connection\n\nGet Started\n\nStep 1: Upgrade and Update the Repository Package\nTo make sure you're installing the most recent version available of MySQL, update the system package repository.\nRun the following command on your terminal and type in your password when requested, then wait for the update to complete.\nNext, run the following command and enter Y when prompted to proceed with the upgrade, then hit ENTER. Wait for the upgrade to conclude.\nStep 2: Install MySQL\nAfter the package repository has been properly updated, use the command below to install MySQL Server:\nOptional: Run the following commands to see if MySQL was successfully installed:\nThe output indicates the version of MySQL that is set up on the computer.\nStep 3: Configuring MySQL\nOpen the MySQL prompt.\nTo switch the root user's authentication mechanism to one which utilizes a password, run the following command:\nExit the MySQL prompt after making these modifications by using the following command:\nStep 4: Securing MySQL\nImmediately after installation, the MySQL instance on your computer is insecure.\nRun the security script provided to secure your MySQL user account with password authentication:\nYou do not need to change the password since you have already used the ALTER USER command to switch the root user's authentication mechanism to one that utilizes a password provided by you in step 3.\nThe following security characteristics are then requested by the script:\nFor each of these questions, selecting Y is advised. But you may input any other key if you desire a different configuration for whatever reason.\nStep 5: Check if the MySQL server is running\nThe MySQL service launches automatically when MySQL has been installed successfully.\nRun the following command to check that the MySQL server is up and running:\nStep 6: Log in to the MySQL server\nAfter the security script is finished, you can restart MySQL and set the root user's authentication protocol back to auth socket, which is the default. Use the following command to log in as the root user with a password:\nWhen prompted for a password, use the one set up in Step 3.\nUse this command to return to using the default authentication method after that:\nAs a result, you can execute the sudo mysql command to reconnect to MySQL as your root user.\nFinally, use the following command to log into the MySQL interface:\nYou can now use your new MySQL configuration to run queries, build databases, and test them out.\n\nConclusion\n\nNow that you should have successfully installed a MySQL server on your computer, you can begin studying MySQL's extensive potential and testing out its many features.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "MySQL is among one of the most extensively used and well-known open-source relational database management systems and is frequently installed as an element of the well-known LAMP stack. It employs SQL to handle its data and implements the relational paradigm. This tutorial guides you through setting up MySQL 8.00 on a server running Ubuntu version 22.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04-equipped system\nA sudo-privileged user account\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Upgrade and Update the Repository Package\nTo make sure you're installing the most recent version available of MySQL, update the system package repository.\nRun the following command on your terminal and type in your password when requested, then wait for the update to complete.\nNext, run the following command and enter Y when prompted to proceed with the upgrade, then hit ENTER. Wait for the upgrade to conclude.\nStep 2: Install MySQL\nAfter the package repository has been properly updated, use the command below to install MySQL Server:\nOptional: Run the following commands to see if MySQL was successfully installed:\nThe output indicates the version of MySQL that is set up on the computer.\nStep 3: Configuring MySQL\nOpen the MySQL prompt.\nTo switch the root user's authentication mechanism to one which utilizes a password, run the following command:\nExit the MySQL prompt after making these modifications by using the following command:\nStep 4: Securing MySQL\nImmediately after installation, the MySQL instance on your computer is insecure.\nRun the security script provided to secure your MySQL user account with password authentication:\nYou do not need to change the password since you have already used the ALTER USER command to switch the root user's authentication mechanism to one that utilizes a password provided by you in step 3.\nThe following security characteristics are then requested by the script:\nFor each of these questions, selecting Y is advised. But you may input any other key if you desire a different configuration for whatever reason.\nStep 5: Check if the MySQL server is running\nThe MySQL service launches automatically when MySQL has been installed successfully.\nRun the following command to check that the MySQL server is up and running:\nStep 6: Log in to the MySQL server\nAfter the security script is finished, you can restart MySQL and set the root user's authentication protocol back to auth socket, which is the default. Use the following command to log in as the root user with a password:\nWhen prompted for a password, use the one set up in Step 3.\nUse this command to return to using the default authentication method after that:\nAs a result, you can execute the sudo mysql command to reconnect to MySQL as your root user.\nFinally, use the following command to log into the MySQL interface:\nYou can now use your new MySQL configuration to run queries, build databases, and test them out."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Now that you should have successfully installed a MySQL server on your computer, you can begin studying MySQL's extensive potential and testing out its many features."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mysql-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mozilla-firefox-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nagios-on-ubuntu-20.04"
+  ]
+}

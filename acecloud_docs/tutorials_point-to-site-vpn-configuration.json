@@ -1,0 +1,73 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/point-to-site-vpn-configuration",
+  "title": "Point to Site VPN Configuration | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/point-to-site-vpn-configuration",
+  "topic_path": [
+    "tutorials",
+    "point-to-site-vpn-configuration"
+  ],
+  "category": "tutorials",
+  "content": "Step 1: Prerequisites\n\nCreate a private network (VPC) without a router via Horizon.\nNavigate to Project → Network → Networks → Create Network.\nExample: Subnet - 192.168.7.0/24, Gateway IP - 192.168.7.1.\n\nStep 2: Create a Security Group\n\nNavigate to Project → Network → Security Group → Create Security Group.\nAllow any protocol for the pfSense Server.\n\nStep 3: Create a pfSense Server\n\nAttach both Public and Private Interfaces (e.g., Server-0).\nAssign the gateway IP.\nDisable port security of the Private Interface.\n\nStep 4: Configure pfSense Interfaces\n\nSet up the LAN and WAN interfaces inside pfSense Server.\n\nStep 5: Create a Temporary Windows Server\n\nCreate a Windows Server with a private interface (e.g., Server-1).\n\nStep 6: Access pfSense WebGUI\n\nLog in using the default username and password.\n\nStep 7: Initial pfSense Setup\n\nComplete the basic setup wizard as shown in the images.\n\nStep 8: Set Up Certificates and OpenVPN Server\n\nNavigate to VPN → OpenVPN → Servers → Wizards.\nTunnel Network: 192.168.8.0/24.\nLocal Network: 192.168.7.0/24.\nEdit the server settings as needed.\n\nStep 9: Install OpenVPN Client Export Package & Create Users\n\nInstall 'openvpn-client-export' from System → Package Manager → Available Packages.\nNavigate to VPN → OpenVPN → Client Export to download the bundled configuration archive.\nEnsure you have a user account set up with a user certificate created. This can be completed by selecting System > User Manager > Add. Select a username and Password, then click to create a user certificate. Give the certificate a name and ensure that the OpenVPN_CA that we created earlier is selected. Leave the rest as default and save.\n\nStep 10: Set up OpenVPN Client\n\nOn Browser search “OpenVPN Connect Download” and download the “Download.msi” file and install it.\nLaunch OpenVPN Connect and upload the configuration file.\nEnter the username and password associated with the certificate.\nClick 'Continue' to establish the connection.\n\nStep 11: Final Testing\n\nFrom the OpenVPN client, ping the pfSense LAN IP to verify connectivity.\nVerify VPN tunnel operation (client gets IP from 192.168.8.0/24).\nEnsure correct routing between VPN subnet (192.168.8.0/24) and LAN subnet (192.168.7.0/24).\nConfirm pfSense LAN interface (192.168.7.1) is reachable and responding.",
+  "sections": [
+    {
+      "heading": "Step 1: Prerequisites",
+      "level": 2,
+      "content": "Create a private network (VPC) without a router via Horizon.\nNavigate to Project → Network → Networks → Create Network.\nExample: Subnet - 192.168.7.0/24, Gateway IP - 192.168.7.1."
+    },
+    {
+      "heading": "Step 2: Create a Security Group",
+      "level": 2,
+      "content": "Navigate to Project → Network → Security Group → Create Security Group.\nAllow any protocol for the pfSense Server."
+    },
+    {
+      "heading": "Step 3: Create a pfSense Server",
+      "level": 2,
+      "content": "Attach both Public and Private Interfaces (e.g., Server-0).\nAssign the gateway IP.\nDisable port security of the Private Interface."
+    },
+    {
+      "heading": "Step 4: Configure pfSense Interfaces",
+      "level": 2,
+      "content": "Set up the LAN and WAN interfaces inside pfSense Server."
+    },
+    {
+      "heading": "Step 5: Create a Temporary Windows Server",
+      "level": 2,
+      "content": "Create a Windows Server with a private interface (e.g., Server-1)."
+    },
+    {
+      "heading": "Step 6: Access pfSense WebGUI",
+      "level": 2,
+      "content": "Log in using the default username and password."
+    },
+    {
+      "heading": "Step 7: Initial pfSense Setup",
+      "level": 2,
+      "content": "Complete the basic setup wizard as shown in the images."
+    },
+    {
+      "heading": "Step 8: Set Up Certificates and OpenVPN Server",
+      "level": 2,
+      "content": "Navigate to VPN → OpenVPN → Servers → Wizards.\nTunnel Network: 192.168.8.0/24.\nLocal Network: 192.168.7.0/24.\nEdit the server settings as needed."
+    },
+    {
+      "heading": "Step 9: Install OpenVPN Client Export Package & Create Users",
+      "level": 2,
+      "content": "Install 'openvpn-client-export' from System → Package Manager → Available Packages.\nNavigate to VPN → OpenVPN → Client Export to download the bundled configuration archive.\nEnsure you have a user account set up with a user certificate created. This can be completed by selecting System > User Manager > Add. Select a username and Password, then click to create a user certificate. Give the certificate a name and ensure that the OpenVPN_CA that we created earlier is selected. Leave the rest as default and save."
+    },
+    {
+      "heading": "Step 10: Set up OpenVPN Client",
+      "level": 2,
+      "content": "On Browser search “OpenVPN Connect Download” and download the “Download.msi” file and install it.\nLaunch OpenVPN Connect and upload the configuration file.\nEnter the username and password associated with the certificate.\nClick 'Continue' to establish the connection."
+    },
+    {
+      "heading": "Step 11: Final Testing",
+      "level": 2,
+      "content": "From the OpenVPN client, ping the pfSense LAN IP to verify connectivity.\nVerify VPN tunnel operation (client gets IP from 192.168.8.0/24).\nEnsure correct routing between VPN subnet (192.168.8.0/24) and LAN subnet (192.168.7.0/24).\nConfirm pfSense LAN interface (192.168.7.1) is reachable and responding."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/point-to-site-vpn-configuration",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-attach-multiple-interfaces-to-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04"
+  ]
+}

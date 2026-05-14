@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-load-balancer",
+  "title": "How to manage a load balancer? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-a-load-balancer",
+  "topic_path": [
+    "network",
+    "how-to-manage-a-load-balancer"
+  ],
+  "category": "network",
+  "content": "a. How to view all Load Balancers?\n\nTo view all load balancers, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer. Here, you can view all of your load balancers.\n\nb. How to edit a load balancer?\n\nStep 1: Navigate to the load balancer you want to edit, click on Actions, and choose Edit Load Balancer from the drop-down menu.\nStep 2: Edit the Name and Description and click Submit.\n\nc. How to delete a load balancer?\n\nTo delete a load balancer, follow the steps below:\nStep 1: Choose the load balancer you want to delete, click on Actions, and select Delete Load Balancer from the drop-down menu.\nStep 2: Click on Delete.",
+  "sections": [
+    {
+      "heading": "a. How to view all Load Balancers?",
+      "level": 3,
+      "content": "To view all load balancers, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer. Here, you can view all of your load balancers."
+    },
+    {
+      "heading": "b. How to edit a load balancer?",
+      "level": 3,
+      "content": "Step 1: Navigate to the load balancer you want to edit, click on Actions, and choose Edit Load Balancer from the drop-down menu.\nStep 2: Edit the Name and Description and click Submit."
+    },
+    {
+      "heading": "c. How to delete a load balancer?",
+      "level": 3,
+      "content": "To delete a load balancer, follow the steps below:\nStep 1: Choose the load balancer you want to delete, click on Actions, and select Delete Load Balancer from the drop-down menu.\nStep 2: Click on Delete."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-load-balancer",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-create-a-network-load-balancer",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-associate-a-floating-ip-with-the-load-balancer"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-create-a-l7-rule",
+  "title": "How to Create a L7 Rule? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-create-a-l7-rule",
+  "topic_path": [
+    "kubernetes",
+    "how-to-create-a-l7-rule"
+  ],
+  "category": "kubernetes",
+  "content": "To create a L7 rule in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to create a L7 rule.\nStep 6: Go to Listener tab and click on the listener's name for which you want to create a L7 rule.\nStep 7: Go to the L7 Policies tab and click on policy name for which you want to create a L7 rule.\nStep 8: Got to L7Rules tab and click on Create L7 Rule.\nStep 9: Enter the details and click on Create L7 Rule.\nInvert\nSelect Yes, if you want the logic of the rule to be inverted or select No, if you want the logic of the rule to be same as set.\nType*\nSelect the L7 rule type from the below mention option: 1. HOST_NAME 2. PATH 3. FILE_TYPE 4. HEADER 5. COOKIE\nCompare Type*\nSelect the comparison type for the L7 rule from the below mention option: 1. REGEX 2. EQUAL_TO 3. STARTS_WITH 4. ENDS_WITH 5. CONTAINS\nValue\nEnter the value to use for the comparison.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To create a L7 rule in Kubernetes load balancer, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Load Balancer.\nStep 5: Click on the load balancer name for which you want to create a L7 rule.\nStep 6: Go to Listener tab and click on the listener's name for which you want to create a L7 rule.\nStep 7: Go to the L7 Policies tab and click on policy name for which you want to create a L7 rule.\nStep 8: Got to L7Rules tab and click on Create L7 Rule.\nStep 9: Enter the details and click on Create L7 Rule.\nInvert\nSelect Yes, if you want the logic of the rule to be inverted or select No, if you want the logic of the rule to be same as set.\nType*\nSelect the L7 rule type from the below mention option: 1. HOST_NAME 2. PATH 3. FILE_TYPE 4. HEADER 5. COOKIE\nCompare Type*\nSelect the comparison type for the L7 rule from the below mention option: 1. REGEX 2. EQUAL_TO 3. STARTS_WITH 4. ENDS_WITH 5. CONTAINS\nValue\nEnter the value to use for the comparison."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-list-of-l7-rules",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-l7-rule"
+  ]
+}

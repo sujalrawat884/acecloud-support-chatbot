@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-aide-on-ubuntu-22.04",
+  "title": "How to install AIDE on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-aide-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-aide-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe Advanced Intrusion Detection Environment, often known as AIDE, is used to improve the security of your system. This Unix-based utility keeps an eye on the system to spot any unauthorized changes.\nFile properties like ownership, checksums, permissions, etc. are compiled into a database by AIDE. AIDE routinely examines the database when it is created in accordance with the status of the file system to spot irregularities. AIDE notifies the user or administrator of any issues and urges them to act right away. As a result, it finds issues before compromising any system components.\nThis tutorial will show you how to install AIDE on Ubuntu 22.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Colour: Input\nGreen Colour: Output\n\nCommon prompts\n\nWhen using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install AIDE\nUse the following command to run the AIDE installation:\nStep 4: Package Configuration\nChoose the mail server setup type that most closely matches your requirements, select OK, and then press Enter.\nStep 5: Check AIDE version\nTo check the version of AIDE installed, run the command below:\n\nConclusion\n\nThe following tutorial explains how to install AIDE on Ubuntu 22.04. AIDE is a fantastic solution to assist in enhancing system security since it tracks and detects any unauthorized modifications. Additionally, you may use AIDE often to scan your system and guard it against unauthorized access and data breaches.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The Advanced Intrusion Detection Environment, often known as AIDE, is used to improve the security of your system. This Unix-based utility keeps an eye on the system to spot any unauthorized changes.\nFile properties like ownership, checksums, permissions, etc. are compiled into a database by AIDE. AIDE routinely examines the database when it is created in accordance with the status of the file system to spot irregularities. AIDE notifies the user or administrator of any issues and urges them to act right away. As a result, it finds issues before compromising any system components.\nThis tutorial will show you how to install AIDE on Ubuntu 22.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Colour: Input\nGreen Colour: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "When using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install AIDE\nUse the following command to run the AIDE installation:\nStep 4: Package Configuration\nChoose the mail server setup type that most closely matches your requirements, select OK, and then press Enter.\nStep 5: Check AIDE version\nTo check the version of AIDE installed, run the command below:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "The following tutorial explains how to install AIDE on Ubuntu 22.04. AIDE is a fantastic solution to assist in enhancing system security since it tracks and detects any unauthorized modifications. Additionally, you may use AIDE often to scan your system and guard it against unauthorized access and data breaches."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-aide-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-7zip-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-anaconda-on-ubuntu-20.04"
+  ]
+}

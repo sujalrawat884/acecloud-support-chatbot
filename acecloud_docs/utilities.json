@@ -1,0 +1,31 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/utilities",
+  "title": "How to Manage a User of Horizon Account? | Utilities | Knowledge Base",
+  "path": "/knowledge-base/utilities",
+  "topic_path": [
+    "utilities"
+  ],
+  "category": "utilities",
+  "content": "a. How to view all Horizon users?\n\nTo view all Horizon users, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Click on Utilities, then on User.\nHere, you can view all your users.\n\nb. How to add a user to a Horizon account?\n\nTo add a Horizon account user, follow the steps given below:\nStep 1: Click on Create User.\nStep 2: Enter the Username and Description of the user and click on Create User.\nStep 3: Click on Download to save the user credentials.\n\nc. How to delete a user of the Horizon account?\n\nTo delete a Horizon account user, follow the steps given below:\nStep 1: Click on Delete against the user you want to remove.\nStep 2: Click on Delete User to confirm the deletion.",
+  "sections": [
+    {
+      "heading": "a. How to view all Horizon users?",
+      "level": 3,
+      "content": "To view all Horizon users, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Click on Utilities, then on User.\nHere, you can view all your users."
+    },
+    {
+      "heading": "b. How to add a user to a Horizon account?",
+      "level": 3,
+      "content": "To add a Horizon account user, follow the steps given below:\nStep 1: Click on Create User.\nStep 2: Enter the Username and Description of the user and click on Create User.\nStep 3: Click on Download to save the user credentials."
+    },
+    {
+      "heading": "c. How to delete a user of the Horizon account?",
+      "level": 3,
+      "content": "To delete a Horizon account user, follow the steps given below:\nStep 1: Click on Delete against the user you want to remove.\nStep 2: Click on Delete User to confirm the deletion."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/utilities",
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair"
+  ]
+}

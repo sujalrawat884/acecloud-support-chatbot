@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-steam-on-ubuntu-20.04",
+  "title": "How to install Steam on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-steam-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-steam-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nSteam is a versatile entertainment platform designed for buying and playing video games. It enables you to socialize and gives you access to thousands of games. This tutorial demonstrates how to install Steam on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo privileges.\n\nGet Started\n\nStep 1: Download .deb package\nUse the following wget command to download the most recent .deb package:\nStep 2: Install Steam\nOnce the download is finished, install Steam using apt.\nNow, you have installed Steam on your Ubuntu server.\nWhen a new version is published, you can update the Steam package using either the built-in Software Update application on your desktop or by entering the commands below into your terminal:\n\nConclusion\n\nWe have successfully demonstrated how to install Steam on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Steam is a versatile entertainment platform designed for buying and playing video games. It enables you to socialize and gives you access to thousands of games. This tutorial demonstrates how to install Steam on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu version 20.04.\nNon-root sudo privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Download .deb package\nUse the following wget command to download the most recent .deb package:\nStep 2: Install Steam\nOnce the download is finished, install Steam using apt.\nNow, you have installed Steam on your Ubuntu server.\nWhen a new version is published, you can update the Steam package using either the built-in Software Update application on your desktop or by entering the commands below into your terminal:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to install Steam on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-steam-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-spyder-ide-in-ubuntu",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-strapi-for-production-on-ubuntu-20.04"
+  ]
+}

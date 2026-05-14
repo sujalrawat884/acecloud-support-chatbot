@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-snapshot",
+  "title": "How to Delete a Snapshot? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-delete-a-snapshot",
+  "topic_path": [
+    "kubernetes",
+    "how-to-delete-a-snapshot"
+  ],
+  "category": "kubernetes",
+  "content": "To delete a Snapshot, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Volumes.\nStep 5: Click on Snapshots.\nStep 6: Click on three dots corresponding to the snapshot you want to delete.\nStep 7: Click on Delete.\nStep 8: Click on Confirm to delete the snapshot.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a Snapshot, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Volumes.\nStep 5: Click on Snapshots.\nStep 6: Click on three dots corresponding to the snapshot you want to delete.\nStep 7: Click on Delete.\nStep 8: Click on Confirm to delete the snapshot."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-snapshot-title-and-description",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-a-snapshot-overview"
+  ]
+}

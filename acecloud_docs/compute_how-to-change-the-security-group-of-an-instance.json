@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-change-the-security-group-of-an-instance",
+  "title": "How to change the security group of an instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-change-the-security-group-of-an-instance",
+  "topic_path": [
+    "compute",
+    "how-to-change-the-security-group-of-an-instance"
+  ],
+  "category": "compute",
+  "content": "Follow the steps below to know how to change the security group of an instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose your instance, click Actions, and choose Edit Security Group from the drop-down menu.\nStep 4: Add or remove Security groups according to your needs and click Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Follow the steps below to know how to change the security group of an instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose your instance, click Actions, and choose Edit Security Group from the drop-down menu.\nStep 4: Add or remove Security groups according to your needs and click Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-view-nodes-events-graph-in-autoscaling-deployment",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-do-you-associate-disassociate-floating-ip-in-an-instance"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-set-up-web-based-sql-server-on-openstack-instance-using-sql-image",
+  "title": "How to set up web-based SQL server on OpenStack instance using SQL image? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-set-up-web-based-sql-server-on-openstack-instance-using-sql-image",
+  "topic_path": [
+    "tutorials",
+    "how-to-set-up-web-based-sql-server-on-openstack-instance-using-sql-image"
+  ],
+  "category": "tutorials",
+  "content": "Pre-requisites:\nSQL Window server\nWindow console\nGood internet connection\nFollow the below steps:\nStep 1: Go to Run and type mstsc and hit OK.\nStep 2: Enter your IP address and select Show Options.\nStep 3: Enter Administrator in the username and hit Connect.\nStep 4: Enter the password field and hit OK.\nStep 5: Click Yes on the certificate prompt.\nStep 6: Go to the Start button and select Microsoft Server Tools.\nStep 7: Select SQL Server Management Studio.\nStep 8: Select SQL Server Authentication as the Authentication type, enter SQL in Login, Admin@321 in the password for SQL Server, and hit Connect.\nYou are now logged into the server.\nYou can also change your password. Follow the below steps:\nStep 1: Select Security, then choose Logins and select SQL.\nStep 2: Enter the password, confirm the password and old password, and hit OK.\nYour password has now been changed successfully. Enter your new password to log in again.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Pre-requisites:\nSQL Window server\nWindow console\nGood internet connection\nFollow the below steps:\nStep 1: Go to Run and type mstsc and hit OK.\nStep 2: Enter your IP address and select Show Options.\nStep 3: Enter Administrator in the username and hit Connect.\nStep 4: Enter the password field and hit OK.\nStep 5: Click Yes on the certificate prompt.\nStep 6: Go to the Start button and select Microsoft Server Tools.\nStep 7: Select SQL Server Management Studio.\nStep 8: Select SQL Server Authentication as the Authentication type, enter SQL in Login, Admin@321 in the password for SQL Server, and hit Connect.\nYou are now logged into the server.\nYou can also change your password. Follow the below steps:\nStep 1: Select Security, then choose Logins and select SQL.\nStep 2: Enter the password, confirm the password and old password, and hit OK.\nYour password has now been changed successfully. Enter your new password to log in again."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-create-an-incremental-backup-using-cli",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pfsense-from-iso-on-acecloud"
+  ]
+}

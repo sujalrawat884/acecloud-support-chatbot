@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ike-policy",
+  "title": "How to Manage IKE Policy | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-ike-policy",
+  "topic_path": [
+    "network",
+    "how-to-manage-ike-policy"
+  ],
+  "category": "network",
+  "content": "a. How do I view all of my IKE policies?\n\nTo view all of your IKE policies, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Here, you can view all of your IKE policies.\n\nb. How do I create an IKE policy?\n\nTo create an IKE policy, follow the steps below:\nStep 1: Click Create IKE Policy.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the IKE policy.\nDescription\nEnter a short explanation of the purpose or usage of the policy\nAuthorization algorithm\nSelect the algorithm used to authenticate the identity of peers. Common options include SHA1, SHA256, SHA384 and SHA512.\nEncryption algorithm\nSelect the algorithm used to encrypt the data traffic. Common choices are 3DES, AES128, AES192 and AES256.\nIKE version\nSelect the version of the IKE protocol to be used. Typically, this would be v1 or v2.\nLifetime units for IKE keys\nSelect the unit of time for which the IKE keys are valid before they need to be renegotiated.\nLifetime value for IKE keys\nEnter the duration for which the IKE keys are valid. This is a numeric value that works in conjunction with the lifetime units.\nPerfect Forward Secrecy:\nSelect the group. This feature ensures session keys are not compromised even if the server's private key is compromised. Common options are Group 2, Group 5, and Group 14.\nIKE Phase1 negotiation mode:\nSelect the mode used for IKE Phase 1 negotiation. Options typically include Main mode or Aggressive mode, depending on the level of security and speed required.\n\nc. How do I edit an IKE policy?\n\nTo edit an IKE policy, follow the steps below:\nStep 1: Choose the IKE policy you want to edit, click Actions, and choose Edit IKE Policy from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit.\n\nd. How do I delete an IKE policy?\n\nYou can delete an IKE policy by clicking Actions and then selecting Delete IKE Policy from the menu.\n\ne. How do I view an overview of the IKE policy?\n\nTo view an overview of the IKE policy, follow the steps below:\nStep 1: Click on the IKE policy name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IKE policy.",
+  "sections": [
+    {
+      "heading": "a. How do I view all of my IKE policies?",
+      "level": 3,
+      "content": "To view all of your IKE policies, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPN.\nStep 3: Here, you can view all of your IKE policies."
+    },
+    {
+      "heading": "b. How do I create an IKE policy?",
+      "level": 3,
+      "content": "To create an IKE policy, follow the steps below:\nStep 1: Click Create IKE Policy.\nStep 2: Enter the details and click Submit.\nName\nEnter a unique name for the IKE policy.\nDescription\nEnter a short explanation of the purpose or usage of the policy\nAuthorization algorithm\nSelect the algorithm used to authenticate the identity of peers. Common options include SHA1, SHA256, SHA384 and SHA512.\nEncryption algorithm\nSelect the algorithm used to encrypt the data traffic. Common choices are 3DES, AES128, AES192 and AES256.\nIKE version\nSelect the version of the IKE protocol to be used. Typically, this would be v1 or v2.\nLifetime units for IKE keys\nSelect the unit of time for which the IKE keys are valid before they need to be renegotiated.\nLifetime value for IKE keys\nEnter the duration for which the IKE keys are valid. This is a numeric value that works in conjunction with the lifetime units.\nPerfect Forward Secrecy:\nSelect the group. This feature ensures session keys are not compromised even if the server's private key is compromised. Common options are Group 2, Group 5, and Group 14.\nIKE Phase1 negotiation mode:\nSelect the mode used for IKE Phase 1 negotiation. Options typically include Main mode or Aggressive mode, depending on the level of security and speed required."
+    },
+    {
+      "heading": "c. How do I edit an IKE policy?",
+      "level": 3,
+      "content": "To edit an IKE policy, follow the steps below:\nStep 1: Choose the IKE policy you want to edit, click Actions, and choose Edit IKE Policy from the drop-down menu.\nStep 2: Update the details that you want to change and click on Submit."
+    },
+    {
+      "heading": "d. How do I delete an IKE policy?",
+      "level": 3,
+      "content": "You can delete an IKE policy by clicking Actions and then selecting Delete IKE Policy from the menu."
+    },
+    {
+      "heading": "e. How do I view an overview of the IKE policy?",
+      "level": 3,
+      "content": "To view an overview of the IKE policy, follow the steps below:\nStep 1: Click on the IKE policy name for which you want to view the overview.\nStep 2: Here, you can view the overview of the selected IKE policy."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ike-policy",
+    "https://docs.acecloud.ai/knowledge-base/network",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-policies"
+  ]
+}

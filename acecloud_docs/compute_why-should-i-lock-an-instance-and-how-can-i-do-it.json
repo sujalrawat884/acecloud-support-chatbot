@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/why-should-i-lock-an-instance-and-how-can-i-do-it",
+  "title": "Why should I lock an instance, and how can I do it? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/why-should-i-lock-an-instance-and-how-can-i-do-it",
+  "topic_path": [
+    "compute",
+    "why-should-i-lock-an-instance-and-how-can-i-do-it"
+  ],
+  "category": "compute",
+  "content": "You cannot execute administrative actions such as deleting, resizing, shutting down, or pausing an instance while it is locked. It is always advisable to lock an instance while you are not working on it so that unintentional actions like deleting and resizing cannot be performed.\n\na. How to lock an instance?\n\nFollow the steps below to learn how you can lock an instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Select the instance you want to lock, click the drop-down menu, and select Lock Instance.\n\nb. How to unlock an instance?\n\nYou can unlock an instance by clicking the drop-down and selecting Unlock Instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "You cannot execute administrative actions such as deleting, resizing, shutting down, or pausing an instance while it is locked. It is always advisable to lock an instance while you are not working on it so that unintentional actions like deleting and resizing cannot be performed."
+    },
+    {
+      "heading": "a. How to lock an instance?",
+      "level": 3,
+      "content": "Follow the steps below to learn how you can lock an instance:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Select the instance you want to lock, click the drop-down menu, and select Lock Instance."
+    },
+    {
+      "heading": "b. How to unlock an instance?",
+      "level": 3,
+      "content": "You can unlock an instance by clicking the drop-down and selecting Unlock Instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/why-should-i-lock-an-instance-and-how-can-i-do-it",
+    "https://docs.acecloud.ai/knowledge-base/compute/where-can-i-see-the-action-log-for-my-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/will-i-be-billed-for-the-instances-that-are-shut-off-and-how-can-i-shut-them-off"
+  ]
+}

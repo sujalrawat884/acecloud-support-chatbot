@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-edit-a-snapshot-title-and-description",
+  "title": "How to Edit a Snapshot Title and Description? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-edit-a-snapshot-title-and-description",
+  "topic_path": [
+    "kubernetes",
+    "how-to-edit-a-snapshot-title-and-description"
+  ],
+  "category": "kubernetes",
+  "content": "To edit a Snapshot, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Volumes.\nStep 5: Click on Snapshots.\nStep 6: Click on three dots corresponding to the snapshot for which you want to change the title and description.\nStep 7: Click on Edit Snapshot.\nStep 8: Update the details and click on Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To edit a Snapshot, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Navigate to Kubernetes and then click on K8s Volumes.\nStep 5: Click on Snapshots.\nStep 6: Click on three dots corresponding to the snapshot for which you want to change the title and description.\nStep 7: Click on Edit Snapshot.\nStep 8: Update the details and click on Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-the-list-of-kubernetes-snapshots",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-snapshot"
+  ]
+}

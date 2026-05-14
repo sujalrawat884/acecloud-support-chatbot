@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-create-a-security-group",
+  "title": "How to Create a Security Group? | Kubernetes | Knowledge Base",
+  "path": "/knowledge-base/kubernetes/how-to-create-a-security-group",
+  "topic_path": [
+    "kubernetes",
+    "how-to-create-a-security-group"
+  ],
+  "category": "kubernetes",
+  "content": "To create a security group, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on K8s Security Groups.\nStep 3: Click on Security Group.\nStep 4: Enter the Security Group Name, Description, and click on Submit.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To create a security group, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Kubernetes and then click on K8s Security Groups.\nStep 3: Click on Security Group.\nStep 4: Enter the Security Group Name, Description, and click on Submit."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-view-the-list-of-all-the-security-groups",
+    "https://docs.acecloud.ai/knowledge-base/kubernetes/how-to-delete-a-security-group"
+  ]
+}

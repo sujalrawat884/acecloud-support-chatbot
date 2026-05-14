@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pyquery-package-on-ubuntu-20.04",
+  "title": "How to install PyQuery package on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-pyquery-package-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-pyquery-package-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nUsing a syntax similar to jQuery, the Python library PyQuery enables you to choose and modify HTML elements. It is based on the lxml HTML parser and offers a variety of features that make working with HTML pages simple.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Update the ubuntu package index.\nStep 2: Install the pip package manager.\nStep 3: Use pip to install PyQuery.\nStep 4: To verify that PyQuery has been installed correctly, you can use two methods:\na. Importing PyQuery Module\nb. Using Pip\n\nConclusion\n\nYou discovered how to set up the PyQuery package on Ubuntu 20.04 in this article. PyQuery can be used to choose and experiment with HTML components. It is powerful, user-friendly, and well-documented.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Using a syntax similar to jQuery, the Python library PyQuery enables you to choose and modify HTML elements. It is based on the lxml HTML parser and offers a variety of features that make working with HTML pages simple."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update the ubuntu package index.\nStep 2: Install the pip package manager.\nStep 3: Use pip to install PyQuery.\nStep 4: To verify that PyQuery has been installed correctly, you can use two methods:\na. Importing PyQuery Module\nb. Using Pip"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You discovered how to set up the PyQuery package on Ubuntu 20.04 in this article. PyQuery can be used to choose and experiment with HTML components. It is powerful, user-friendly, and well-documented."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pyquery-package-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-processwire-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-python-3-on-ubuntu-22.04-and-set-up-a-programming-environment"
+  ]
+}

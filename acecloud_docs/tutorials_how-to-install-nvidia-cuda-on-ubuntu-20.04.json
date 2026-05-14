@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nvidia-cuda-on-ubuntu-20.04",
+  "title": "How to install NVIDIA CUDA on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-nvidia-cuda-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-nvidia-cuda-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nCUDA (Compute Unified Device Architecture) is a parallel computing platform and programming style created by NVIDIA to speed up computational operations.\nCUDA has a number of benefits, some of which are stated below:\nCUDA-capable GPUs have hundreds of cores that can execute thousands of computational threads simultaneously. A number of technologies, including deep learning, are dominated by the combination of NVIDIA GPUs and CUDA, which also serves as the basis for the world's fastest computers.\nOffer a condensed set of extensions to common programming languages, like C, that make it simple to build and implement parallel algorithms. C/C++ programmers can concentrate on parallelizing algorithms with CUDA rather than spending time on their implementation.\nLearn step-by-step instructions on how to install NVIDIA CUDA on Ubuntu 20.04 for GPU acceleration and improved performance on deep learning tasks.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 or upgraded Ubuntu 20.04 Focal Fossa\nA sudo-privileged user account\nCUDA-capable GPU\n\nKey\n\nRed Color: Input\nGreen Color: Output\n\nGet Started\n\nStep 1: Move to the directory on your server to download CUDA 12 toolkit.\nStep 2: Download cuda-ubuntu.pin file.\nStep 3: Move the cuda-ubuntu2004.pin file.\nStep 4: Download NVIDIA CUDA for Ubuntu version 20.04 using the following code:\nStep 5: Install CUDA 12 kit for Ubuntu version 20.04 using the following code:\nStep 6: Install the necessary keys for the software package's authentication using the following code:\nThe apt-key tool maintains the list of number of keys that apt uses to verify packages. Reliable packages are those that have undergone these keys' authentication.\nStep 7: Use the following command to update software packages of CUDA.\nStep 8: Install CUDA using the below command:",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "CUDA (Compute Unified Device Architecture) is a parallel computing platform and programming style created by NVIDIA to speed up computational operations.\nCUDA has a number of benefits, some of which are stated below:\nCUDA-capable GPUs have hundreds of cores that can execute thousands of computational threads simultaneously. A number of technologies, including deep learning, are dominated by the combination of NVIDIA GPUs and CUDA, which also serves as the basis for the world's fastest computers.\nOffer a condensed set of extensions to common programming languages, like C, that make it simple to build and implement parallel algorithms. C/C++ programmers can concentrate on parallelizing algorithms with CUDA rather than spending time on their implementation.\nLearn step-by-step instructions on how to install NVIDIA CUDA on Ubuntu 20.04 for GPU acceleration and improved performance on deep learning tasks."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 or upgraded Ubuntu 20.04 Focal Fossa\nA sudo-privileged user account\nCUDA-capable GPU"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Color: Input\nGreen Color: Output"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Move to the directory on your server to download CUDA 12 toolkit.\nStep 2: Download cuda-ubuntu.pin file.\nStep 3: Move the cuda-ubuntu2004.pin file.\nStep 4: Download NVIDIA CUDA for Ubuntu version 20.04 using the following code:\nStep 5: Install CUDA 12 kit for Ubuntu version 20.04 using the following code:\nStep 6: Install the necessary keys for the software package's authentication using the following code:\nThe apt-key tool maintains the list of number of keys that apt uses to verify packages. Reliable packages are those that have undergone these keys' authentication.\nStep 7: Use the following command to update software packages of CUDA.\nStep 8: Install CUDA using the below command:"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nvidia-cuda-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-node.js-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-nvidia-optimus-driver-on-ubuntu-22.04"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-memcached-on-debian-10",
+  "title": "How to install Memcached on Debian 10? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-memcached-on-debian-10",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-memcached-on-debian-10"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMemcached is a free and open-source application. It is used to speed up dynamic web applications by reducing the database load.\nThis tutorial demonstrates how to set up Memcached on Debian 10.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 22.04\nNon-root sudo user privileges\n\nGet Started\n\nStep 1 - Memcached installation for Debian 10\nThe Ubuntu 20.04 repositories contain the memcached package. Enter the following command as root or user with sudo access to install it:\nThe libmemcached-tools package contains many command-line tools for communicating with the Memcached server.\nThe Memcached service will launch automatically after the installation is finished. You can confirm it by examining the service's state:\nCongratulations! Memcached is successfully installed on your Debian 10 server.\nStep 2 - Setting up Memcached\nThe /etc/memcached.conf file allows for the configuration of Memcached options. For the majority of users, the default configuration options are adequate.\nStep 3 - Remote Access\nMemcached can be used to launch a distributed denial-of-service (DDoS) attack if it is improperly configured. You must set up your firewall such that only trustworthy clients are permitted access to the Memcached UDP port 11211 in order to allow remote connections to the Memcached server.\nIt is assumed in the example below that you are connected via a private network to the Memcached server.\nEdit the memcached configuration first, then configure the service to listen on the server's private networking interface. This can be done by opening the memcached.conf settings file:\nFind the line that starts with -l 127.0.0.1, and substitute 192.168.100.20 for 127.0.0.1 in that line.\nTo make the modifications effective, restart the Memcached service:\nThe memcached port must be opened in the firewall after the service has been configured.\nYou can now establish a connection to the Memcached server from a remote location.\nStep 4 - Getting Connected to Memcached\nMemcached clients are available in a variety of versions and in numerous programming languages.\nFor working with memcache, there are numerous Python libraries. With pip, you can install the library of your choice:\n\nConclusion\n\nWe have successfully demonstrated how to set up Memcached on Debian 10.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Memcached is a free and open-source application. It is used to speed up dynamic web applications by reducing the database load.\nThis tutorial demonstrates how to set up Memcached on Debian 10."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA server running Ubuntu 22.04\nNon-root sudo user privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1 - Memcached installation for Debian 10\nThe Ubuntu 20.04 repositories contain the memcached package. Enter the following command as root or user with sudo access to install it:\nThe libmemcached-tools package contains many command-line tools for communicating with the Memcached server.\nThe Memcached service will launch automatically after the installation is finished. You can confirm it by examining the service's state:\nCongratulations! Memcached is successfully installed on your Debian 10 server.\nStep 2 - Setting up Memcached\nThe /etc/memcached.conf file allows for the configuration of Memcached options. For the majority of users, the default configuration options are adequate.\nStep 3 - Remote Access\nMemcached can be used to launch a distributed denial-of-service (DDoS) attack if it is improperly configured. You must set up your firewall such that only trustworthy clients are permitted access to the Memcached UDP port 11211 in order to allow remote connections to the Memcached server.\nIt is assumed in the example below that you are connected via a private network to the Memcached server.\nEdit the memcached configuration first, then configure the service to listen on the server's private networking interface. This can be done by opening the memcached.conf settings file:\nFind the line that starts with -l 127.0.0.1, and substitute 192.168.100.20 for 127.0.0.1 in that line.\nTo make the modifications effective, restart the Memcached service:\nThe memcached port must be opened in the firewall after the service has been configured.\nYou can now establish a connection to the Memcached server from a remote location.\nStep 4 - Getting Connected to Memcached\nMemcached clients are available in a variety of versions and in numerous programming languages.\nFor working with memcache, there are numerous Python libraries. With pip, you can install the library of your choice:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have successfully demonstrated how to set up Memcached on Debian 10."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-memcached-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mariadb-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-microsoft-edge-browser-on-ubuntu-22.04"
+  ]
+}

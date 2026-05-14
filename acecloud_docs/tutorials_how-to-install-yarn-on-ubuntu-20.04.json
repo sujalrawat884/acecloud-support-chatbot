@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-yarn-on-ubuntu-20.04",
+  "title": "How to install Yarn on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-yarn-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-yarn-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nYarn refers to a lightweight and configurable package manager for Node.js that supports both binary and source packages and can easily be embedded into your own Node application. It is often used by JS developers to manage their dependencies and avoid version complexity needed to install new versions of JavaScript packages.\nThis tutorial will demonstrate how to install and use Yarn on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Installation\n\nAdd the repository's GPG key:\nImport the Yarn APT repository:\nAfter successful addition of key and the repository, update the package index and begin the installation of Yarn:\nYou can skip the installation by running the following command in case you have already installed Node using npm:\nPrint the Yarn version to verify the installation:\nThe installation of Yarn is successful.\n\nStep 2: Project Creation\n\nOnce the installation is complete, you can explore yarn commands to initiate a new project with yarn.\nFirst, create a directory for your application with the respective name:\nEnter into that directory:\nInitialize an entirely new project of Yarn after which you will be asked a series of prompts. You can either enter specific information or press 'Enter' to accept the defaults:\nOnce you have responded to all the prompts, the script creates a package.json file with the data you have entered.\n\nStep 3: Manage Dependencies\n\nThis section will demonstrate how to add, remove and install the project dependencies.\nImport a fresh package dependency:\nThe above command will install the latest version of the package specified. To install a particular version of the package, follow this command:\nTo upgrade the project dependency, use the following command:\nThis command will automatically upgrade all project dependencies and packages to the most recent version based on the range specified in the package.json file.\nTo remove the project dependency, use the following command:\nRun the following command to install all project dependencies listed in the package.json file:\n\nConclusion\n\nIn this tutorial, you have learned how to install and utilize Yarn and its commands on Ubuntu. With Yarn, you get a centralized command for installing packages in your project and dependencies are installed much faster than before. To know more about the Yarn subcommands, access the official Yarn documentation.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Yarn refers to a lightweight and configurable package manager for Node.js that supports both binary and source packages and can easily be embedded into your own Node application. It is often used by JS developers to manage their dependencies and avoid version complexity needed to install new versions of JavaScript packages.\nThis tutorial will demonstrate how to install and use Yarn on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Installation",
+      "level": 4,
+      "content": "Add the repository's GPG key:\nImport the Yarn APT repository:\nAfter successful addition of key and the repository, update the package index and begin the installation of Yarn:\nYou can skip the installation by running the following command in case you have already installed Node using npm:\nPrint the Yarn version to verify the installation:\nThe installation of Yarn is successful."
+    },
+    {
+      "heading": "Step 2: Project Creation",
+      "level": 4,
+      "content": "Once the installation is complete, you can explore yarn commands to initiate a new project with yarn.\nFirst, create a directory for your application with the respective name:\nEnter into that directory:\nInitialize an entirely new project of Yarn after which you will be asked a series of prompts. You can either enter specific information or press 'Enter' to accept the defaults:\nOnce you have responded to all the prompts, the script creates a package.json file with the data you have entered."
+    },
+    {
+      "heading": "Step 3: Manage Dependencies",
+      "level": 4,
+      "content": "This section will demonstrate how to add, remove and install the project dependencies.\nImport a fresh package dependency:\nThe above command will install the latest version of the package specified. To install a particular version of the package, follow this command:\nTo upgrade the project dependency, use the following command:\nThis command will automatically upgrade all project dependencies and packages to the most recent version based on the range specified in the package.json file.\nTo remove the project dependency, use the following command:\nRun the following command to install all project dependencies listed in the package.json file:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you have learned how to install and utilize Yarn and its commands on Ubuntu. With Yarn, you get a centralized command for installing packages in your project and dependencies are installed much faster than before. To know more about the Yarn subcommands, access the official Yarn documentation."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-yarn-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-zoom-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-keep-ubuntu-22.04-servers-updated"
+  ]
+}

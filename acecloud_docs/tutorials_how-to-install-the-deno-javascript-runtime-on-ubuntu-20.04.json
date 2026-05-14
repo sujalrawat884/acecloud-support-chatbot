@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-the-deno-javascript-runtime-on-ubuntu-20.04",
+  "title": "How to install the Deno JavaScript Runtime on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-the-deno-javascript-runtime-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-the-deno-javascript-runtime-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nWith an emphasis on security, the developer work experience, and connectivity with common browser APIs, the Node.js creators developed Deno, a new JavaScript runtime.\nDeno utilises the same V8 JavaScript engine as Node.js and the Chrome browser, but it also includes secure sandboxing, integrated TypeScript support, and a curated collection of standard modules.\nIn this article, we'll download and set up Deno on Ubuntu 20.04, then try it out by running a hello world statement.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1 - Downloading Deno\n\nDeno comes with a single executable file, allowing for manual download and installation. Go to the directory first, then download 30 MB file.\nHere, we will use the /tmp directory:\nNext, use curl to request Deno's most recent release from GitHub:\nA progress bar will then be visible:\nA deno.zip file will be present in your current directory once the download is finished. You will decompress this file and install the deno executable in the following step.\n\nStep 2 - Installing Deno\n\nIt's time to install Deno after downloading the zip file. Before installing unzip with apt, update your system's package index. To decompress the file, you must first ensure that the unzip command is present on your computer.\nAfter updating your system's package index, apt should be used to install unzip. If you're using sudo for the first time during this session, you could be asked for your password:\nAfter installation, extract the deno executable utilizing unzip and place it in the /usr/local/bin directory:\nUnzip is instructed by the -d flag to store the produced file in /usr/local/bin. Keep in mind that you must use sudo above because you are unzipping into an encrypted system directory.\nCurrently, the installation should be finished. Make sure the new /usr/local/bin/deno file has the appropriate owner and rights by using ls to list it:\nIn order to ensure appropriate operation, use the deno command after adding the --version flag; deno will print out a few version details:\nNow that Deno has been successfully downloaded and installed, we'll employ it to execute a hello world sentence.\n\nStep 3 - Using the Deno REPL\n\nYou can enter the Deno REPL by running the basic deno command without any subcommands. The acronym REPL stands for \"read-eval-print loop\" and refers to an interactive prompt where statements can be entered, evaluated, and the results printed right away.\nREPLs can be a useful tool for programming language exploration.\nNow launch the Deno REPL:\nEnter the JavaScript hello world example below, and Deno will analyse it and show the results.\nThis statement produces a JavaScript array (['hello', 'world']), then joins the two words with a space using the array's join() method.\nHit CTRL+D or type close () and hit ENTER to close the Deno REPL.\n\nConclusion\n\nIn this article, you downloaded and installed Deno, tested a basic hello world program using Deno REPL by following the instructions in this step-by-step tutorial.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "With an emphasis on security, the developer work experience, and connectivity with common browser APIs, the Node.js creators developed Deno, a new JavaScript runtime.\nDeno utilises the same V8 JavaScript engine as Node.js and the Chrome browser, but it also includes secure sandboxing, integrated TypeScript support, and a curated collection of standard modules.\nIn this article, we'll download and set up Deno on Ubuntu 20.04, then try it out by running a hello world statement."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1 - Downloading Deno",
+      "level": 4,
+      "content": "Deno comes with a single executable file, allowing for manual download and installation. Go to the directory first, then download 30 MB file.\nHere, we will use the /tmp directory:\nNext, use curl to request Deno's most recent release from GitHub:\nA progress bar will then be visible:\nA deno.zip file will be present in your current directory once the download is finished. You will decompress this file and install the deno executable in the following step."
+    },
+    {
+      "heading": "Step 2 - Installing Deno",
+      "level": 4,
+      "content": "It's time to install Deno after downloading the zip file. Before installing unzip with apt, update your system's package index. To decompress the file, you must first ensure that the unzip command is present on your computer.\nAfter updating your system's package index, apt should be used to install unzip. If you're using sudo for the first time during this session, you could be asked for your password:\nAfter installation, extract the deno executable utilizing unzip and place it in the /usr/local/bin directory:\nUnzip is instructed by the -d flag to store the produced file in /usr/local/bin. Keep in mind that you must use sudo above because you are unzipping into an encrypted system directory.\nCurrently, the installation should be finished. Make sure the new /usr/local/bin/deno file has the appropriate owner and rights by using ls to list it:\nIn order to ensure appropriate operation, use the deno command after adding the --version flag; deno will print out a few version details:\nNow that Deno has been successfully downloaded and installed, we'll employ it to execute a hello world sentence."
+    },
+    {
+      "heading": "Step 3 - Using the Deno REPL",
+      "level": 4,
+      "content": "You can enter the Deno REPL by running the basic deno command without any subcommands. The acronym REPL stands for \"read-eval-print loop\" and refers to an interactive prompt where statements can be entered, evaluated, and the results printed right away.\nREPLs can be a useful tool for programming language exploration.\nNow launch the Deno REPL:\nEnter the JavaScript hello world example below, and Deno will analyse it and show the results.\nThis statement produces a JavaScript array (['hello', 'world']), then joins the two words with a space using the array's join() method.\nHit CTRL+D or type close () and hit ENTER to close the Deno REPL."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this article, you downloaded and installed Deno, tested a basic hello world program using Deno REPL by following the instructions in this step-by-step tutorial."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-the-deno-javascript-runtime-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-apache-web-server-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-open-litespeed-web-server-on-ubuntu-22.04"
+  ]
+}

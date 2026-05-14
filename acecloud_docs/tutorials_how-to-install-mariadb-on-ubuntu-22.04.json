@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mariadb-on-ubuntu-22.04",
+  "title": "How to install MariaDB on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mariadb-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mariadb-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMariaDB is a popular open-source relational database management system that is built to handle high concurrency, provide strong security, and scale to large environment. It is a close drop-in replacement for MySQL and is easy to install. It offers more features, storage engines, and extensive replication features.\nThe following tutorial will demonstrate the steps to install MariaDB on Ubuntu 22.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured with non-root sudo user privileges.\nA firewall setup with UFW.\n\nGet Started\n\nStep 1: Installation\nInitialize package management with apt to get the latest security patches and software features.\nInstall the relevant package for MariaDB.\nThe installation is successful.\nStep 2: Setup\nTo improve the security of your MariaDB server, you should use the security script that is included with the installation. This script adds security features such as protection for remote root login and account restrictions for sample users.\nNow, a set of prompts should appear that will help you change the security options for your MariaDB installation. You must input the current database root password at the first prompt. Press ENTER to signify 'none' because you haven't yet created one.\nYou will then be prompted to choose whether you want to create a database root password. You shouldn't alter the configured authentication methods for the root account for MariaDB because it is strongly linked to automated system upkeep on Ubuntu. Enter 'n' and proceed by pressing ENTER.\nFor, all the preceding prompts, if you wish to accept the defaults, enter 'y', otherwise enter 'n'. These cues will prompt you to deactivate root logins that take place remotely and disposal of test database and anonymous accounts.\nStep 3: Testing\nNow that the security for MariaDB is configured, let's test MariaDB.\nAfter successful setup, Mariadb will automatically begin its operations. You can verify this by checking its status using the following command:\nThe output shows that the service is active and running.\nHowever, if your MariaDB is inactive, you can activate it with the following command:\nIf you would like to run an additional check, try establishing a connection to the database using the mysqladmin tool, a client that enables you to issue administrative commands.\n\nConclusion\n\nIn this tutorial, we have gone over how to install MariaDB, and now there are plenty of tasks you can perform with your new MariaDB server, such as implementing SQL queries, importing and exporting databases, etc.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "MariaDB is a popular open-source relational database management system that is built to handle high concurrency, provide strong security, and scale to large environment. It is a close drop-in replacement for MySQL and is easy to install. It offers more features, storage engines, and extensive replication features.\nThe following tutorial will demonstrate the steps to install MariaDB on Ubuntu 22.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 22.04 LTS configured with non-root sudo user privileges.\nA firewall setup with UFW."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installation\nInitialize package management with apt to get the latest security patches and software features.\nInstall the relevant package for MariaDB.\nThe installation is successful.\nStep 2: Setup\nTo improve the security of your MariaDB server, you should use the security script that is included with the installation. This script adds security features such as protection for remote root login and account restrictions for sample users.\nNow, a set of prompts should appear that will help you change the security options for your MariaDB installation. You must input the current database root password at the first prompt. Press ENTER to signify 'none' because you haven't yet created one.\nYou will then be prompted to choose whether you want to create a database root password. You shouldn't alter the configured authentication methods for the root account for MariaDB because it is strongly linked to automated system upkeep on Ubuntu. Enter 'n' and proceed by pressing ENTER.\nFor, all the preceding prompts, if you wish to accept the defaults, enter 'y', otherwise enter 'n'. These cues will prompt you to deactivate root logins that take place remotely and disposal of test database and anonymous accounts.\nStep 3: Testing\nNow that the security for MariaDB is configured, let's test MariaDB.\nAfter successful setup, Mariadb will automatically begin its operations. You can verify this by checking its status using the following command:\nThe output shows that the service is active and running.\nHowever, if your MariaDB is inactive, you can activate it with the following command:\nIf you would like to run an additional check, try establishing a connection to the database using the mysqladmin tool, a client that enables you to issue administrative commands."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we have gone over how to install MariaDB, and now there are plenty of tasks you can perform with your new MariaDB server, such as implementing SQL queries, importing and exporting databases, etc."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mariadb-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-logwatch-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-memcached-on-debian-10"
+  ]
+}

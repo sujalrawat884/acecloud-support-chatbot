@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-python-on-windows-10-using-ui-and-windows-command-prompt",
+  "title": "How to install Python on Windows 10 using UI and Windows command prompt? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-python-on-windows-10-using-ui-and-windows-command-prompt",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-python-on-windows-10-using-ui-and-windows-command-prompt"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nPython is a widely used programming language that enables software and webpages, automates operations, and interprets information. It is used to make several different types of applications and isn't tailored for any particular issues. This tutorial will show you how to install Python on Windows 10 using UI and Windows Command prompt.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA system with Windows 10 installed.\n\nGet Started\n\na. Python Installation on Windows 10 using UI: Follow the below steps to install Python on Windows 10 using UI:\nDownload the python.exe file.\nOpen the downloaded python.exe file.\nClick on Customize installation to start the installation process.\nSelect the Optional Features you want in Python and click Next.\nSelect the Advanced Options, choose the location for installation and click Install.\nClick on Yes to allow the app to make changes to your device.\nPython is successfully installed now.\nb. Python Installation on Windows 10 using Windows Command prompt Follow the below steps to install Python on Windows 10 using Windows Command prompt:\nOpen Command Prompt.\nDownload the python.exe file using the below code:\nInstall Python using the below command:\nPython is successfully installed now.\n\nConclusion\n\nYou have successfully installed Python. Also see How to Install Python 3 on Ubuntu 22.04 and Set Up a Programming Environment .",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Python is a widely used programming language that enables software and webpages, automates operations, and interprets information. It is used to make several different types of applications and isn't tailored for any particular issues. This tutorial will show you how to install Python on Windows 10 using UI and Windows Command prompt."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA system with Windows 10 installed."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "a. Python Installation on Windows 10 using UI: Follow the below steps to install Python on Windows 10 using UI:\nDownload the python.exe file.\nOpen the downloaded python.exe file.\nClick on Customize installation to start the installation process.\nSelect the Optional Features you want in Python and click Next.\nSelect the Advanced Options, choose the location for installation and click Install.\nClick on Yes to allow the app to make changes to your device.\nPython is successfully installed now.\nb. Python Installation on Windows 10 using Windows Command prompt Follow the below steps to install Python on Windows 10 using Windows Command prompt:\nOpen Command Prompt.\nDownload the python.exe file using the below code:\nInstall Python using the below command:\nPython is successfully installed now."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully installed Python. Also see How to Install Python 3 on Ubuntu 22.04 and Set Up a Programming Environment ."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-python-on-windows-10-using-ui-and-windows-command-prompt",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-python-3-on-ubuntu-22.04-and-set-up-a-programming-environment",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-r-on-ubuntu-20.04"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-debian-10",
+  "title": "How to install Gradle on Debian 10? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-gradle-on-debian-10",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-gradle-on-debian-10"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nGradle is a build automation tool that is used to create a variety of applications, including microservices and mobile apps. Applications may be built, tested, and maintained using the Gradle framework. Furthermore, if you are working on a multi-build project, Gradle continuously checks your work to see whether you have made any changes.\nThis tutorial explains you how to setup Gradle on Debian 10.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1. Installing OpenJDK\n\nAlways be sure to update your system before downloading the latest packages. Run the following command to do it:\nSince Java is a prerequisite for Gradle, we will first install the most recent version of Java that is accessible in the default repository. Type the following command to set up the OpenJDK package:\nRun the below command to check the Java version installed:\n\nStep 2. Downloading Gradle\n\nYou should go through the Gradle releases page to determine whether a newer version is accessible.\nUse the wget command to get the Gradle binary file:\nUnzip the zip file in the /opt/gradle directory when the download is completed.\nMake sure the Gradle files have been extracted by checking with the following command:\n\nStep 3. Environment Variables Configuration\n\nThe Gradle bin directory must be included in the PATH environment variable, which needs to be configured next. To achieve this, launch your text editor and make a new file called gradle.sh inside the /etc/profile.d directory.\nPaste the following lines as shown below in the /etc/profile.d/gradle.sh:\nSave and exit the file. This script will be loaded when the shell launches.\nRun the chmod command to modify the file's access mode, allowing it to be read-only or write-only:\nThe environment variables that we specified for Gradle in the present environment must be initialised. Run the following command to do so:\n\nStep 4. Checking Gradle Installation\n\nRun the command below, which will show the Gradle version, to make sure Gradle is installed correctly:\nGradle has been successfully installed on your Debian 10 system, and you can now use it.\n\nConclusion\n\nIn this tutorial, we have successfully mastered the steps required to install Gradle on Debian 10 as well as all the necessary commands.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Gradle is a build automation tool that is used to create a variety of applications, including microservices and mobile apps. Applications may be built, tested, and maintained using the Gradle framework. Furthermore, if you are working on a multi-build project, Gradle continuously checks your work to see whether you have made any changes.\nThis tutorial explains you how to setup Gradle on Debian 10."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1. Installing OpenJDK",
+      "level": 4,
+      "content": "Always be sure to update your system before downloading the latest packages. Run the following command to do it:\nSince Java is a prerequisite for Gradle, we will first install the most recent version of Java that is accessible in the default repository. Type the following command to set up the OpenJDK package:\nRun the below command to check the Java version installed:"
+    },
+    {
+      "heading": "Step 2. Downloading Gradle",
+      "level": 4,
+      "content": "You should go through the Gradle releases page to determine whether a newer version is accessible.\nUse the wget command to get the Gradle binary file:\nUnzip the zip file in the /opt/gradle directory when the download is completed.\nMake sure the Gradle files have been extracted by checking with the following command:"
+    },
+    {
+      "heading": "Step 3. Environment Variables Configuration",
+      "level": 4,
+      "content": "The Gradle bin directory must be included in the PATH environment variable, which needs to be configured next. To achieve this, launch your text editor and make a new file called gradle.sh inside the /etc/profile.d directory.\nPaste the following lines as shown below in the /etc/profile.d/gradle.sh:\nSave and exit the file. This script will be loaded when the shell launches.\nRun the chmod command to modify the file's access mode, allowing it to be read-only or write-only:\nThe environment variables that we specified for Gradle in the present environment must be initialised. Run the following command to do so:"
+    },
+    {
+      "heading": "Step 4. Checking Gradle Installation",
+      "level": 4,
+      "content": "Run the command below, which will show the Gradle version, to make sure Gradle is installed correctly:\nGradle has been successfully installed on your Debian 10 system, and you can now use it."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we have successfully mastered the steps required to install Gradle on Debian 10 as well as all the necessary commands."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-google-chrome-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-ubuntu-20.04"
+  ]
+}

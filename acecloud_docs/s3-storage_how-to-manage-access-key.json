@@ -1,0 +1,32 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-access-key",
+  "title": "How to Manage Access Key? | S3 Storage | Knowledge Base",
+  "path": "/knowledge-base/s3-storage/how-to-manage-access-key",
+  "topic_path": [
+    "s3-storage",
+    "how-to-manage-access-key"
+  ],
+  "category": "s3-storage",
+  "content": "a. How to view the list of all access key?\n\nTo view the list of all access key, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on S3 Storage, then on Access Key. Here, you can view the list of all of your access key.\n\nb. How to create an access key?\n\nTo create an access key, follow the steps given below:\nStep 1: Click on Create Access Key.\nStep 2: Select the User and click on Create.\nStep 3: Click Download Keys to save the credentials in your system.\nNote: If you have not downloaded the credentials, you cannot view the Secret Key.\n\nc. How to delete an access key?\n\nTo delete an access key, follow the below steps:\nStep 1: Click on the action icon next to the access key you want to delete and click on Delete Key.\nStep 2: Click on Delete to confirm the deletion.",
+  "sections": [
+    {
+      "heading": "a. How to view the list of all access key?",
+      "level": 3,
+      "content": "To view the list of all access key, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Services and then click on My Services.\nStep 3: Click on your project.\nStep 4: Click on S3 Storage, then on Access Key. Here, you can view the list of all of your access key."
+    },
+    {
+      "heading": "b. How to create an access key?",
+      "level": 3,
+      "content": "To create an access key, follow the steps given below:\nStep 1: Click on Create Access Key.\nStep 2: Select the User and click on Create.\nStep 3: Click Download Keys to save the credentials in your system.\nNote: If you have not downloaded the credentials, you cannot view the Secret Key."
+    },
+    {
+      "heading": "c. How to delete an access key?",
+      "level": 3,
+      "content": "To delete an access key, follow the below steps:\nStep 1: Click on the action icon next to the access key you want to delete and click on Delete Key.\nStep 2: Click on Delete to confirm the deletion."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-access-key",
+    "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-s3-storage-users"
+  ]
+}

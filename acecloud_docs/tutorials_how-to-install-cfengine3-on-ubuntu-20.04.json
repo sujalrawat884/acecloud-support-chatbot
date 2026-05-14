@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-cfengine3-on-ubuntu-20.04",
+  "title": "How to install CFEngine3 on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-cfengine3-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-cfengine3-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nSystem administration chores are automated using the open-source configuration management application CFEngine, and to ensure that systems are in the proper state. For CFEngine to function, there are certain policies that must be defined to specify the desired state of the system. These policies are written in the CFEngine Policy Language (CFL), which is a high-level language and when to the systems, ensures its condition to be in the desired state.\nIn this tutorial, you will learn how to install CFEngine3 on Ubuntu 20.04. CFEngine3 particularly refers to version 3 of CFEngine software that has introduced significant number of crucial adjustments and enhancements to its predecessor, CFEngine Version 2.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Update your system's package index:\nStep 2: Install CFEngine3 using the following command:\nStep 3: Check the version of CFEngine3 installed on your system:\nStep 4: Verify that CFEngine3 is running using the following command.\nYou should see an output indicating that CFEngine3 is active and running.\n\nConclusion\n\nIn this tutorial, you learnt the steps to install CFEngine3 on Ubuntu 20.04. With the help of CFEngine3, you can easily and quickly automate system administration tasks.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "System administration chores are automated using the open-source configuration management application CFEngine, and to ensure that systems are in the proper state. For CFEngine to function, there are certain policies that must be defined to specify the desired state of the system. These policies are written in the CFEngine Policy Language (CFL), which is a high-level language and when to the systems, ensures its condition to be in the desired state.\nIn this tutorial, you will learn how to install CFEngine3 on Ubuntu 20.04. CFEngine3 particularly refers to version 3 of CFEngine software that has introduced significant number of crucial adjustments and enhancements to its predecessor, CFEngine Version 2."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update your system's package index:\nStep 2: Install CFEngine3 using the following command:\nStep 3: Check the version of CFEngine3 installed on your system:\nStep 4: Verify that CFEngine3 is running using the following command.\nYou should see an output indicating that CFEngine3 is active and running."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you learnt the steps to install CFEngine3 on Ubuntu 20.04. With the help of CFEngine3, you can easily and quickly automate system administration tasks."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-cfengine3-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-blender-on-ubuntu",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-code-blocks-on-ubuntu-20.04"
+  ]
+}

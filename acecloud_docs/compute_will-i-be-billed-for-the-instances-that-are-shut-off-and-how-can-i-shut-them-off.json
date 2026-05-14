@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/will-i-be-billed-for-the-instances-that-are-shut-off-and-how-can-i-shut-them-off",
+  "title": "Will I be billed for the instances that are shut off, and how can I shut them off? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/will-i-be-billed-for-the-instances-that-are-shut-off-and-how-can-i-shut-them-off",
+  "topic_path": [
+    "compute",
+    "will-i-be-billed-for-the-instances-that-are-shut-off-and-how-can-i-shut-them-off"
+  ],
+  "category": "compute",
+  "content": "Instances that you shut off do not incur any charges, but all the resources that were associated with it continue to incur charges. Please note that you only pay for the time your instance runs and any extra storage volumes you utilize.\n\na. How to shut off an instance?\n\nYou can shut off instances by following these simple steps:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then select Instances.\nStep 3: Choose the instance you want to shut off, click the drop-down menu, and choose Shut Off Instance.\nStep 4: Click on Confirm to complete the process.\n\nb. How to start an instance?\n\nChoose the instance you want to start, click the drop-down, and choose Start Instance.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "Instances that you shut off do not incur any charges, but all the resources that were associated with it continue to incur charges. Please note that you only pay for the time your instance runs and any extra storage volumes you utilize."
+    },
+    {
+      "heading": "a. How to shut off an instance?",
+      "level": 3,
+      "content": "You can shut off instances by following these simple steps:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then select Instances.\nStep 3: Choose the instance you want to shut off, click the drop-down menu, and choose Shut Off Instance.\nStep 4: Click on Confirm to complete the process."
+    },
+    {
+      "heading": "b. How to start an instance?",
+      "level": 3,
+      "content": "Choose the instance you want to start, click the drop-down, and choose Start Instance."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/will-i-be-billed-for-the-instances-that-are-shut-off-and-how-can-i-shut-them-off",
+    "https://docs.acecloud.ai/knowledge-base/compute/why-should-i-lock-an-instance-and-how-can-i-do-it",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-access-windows-through-the-console-and-rdp"
+  ]
+}

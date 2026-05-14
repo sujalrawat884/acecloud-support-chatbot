@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-samba-on-ubuntu-20.04",
+  "title": "How to install Samba on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-samba-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-samba-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe free open-source tool Samba enables file sharing between computers that are part of the same network. It allows computers running Linux to share data with computers running other operating systems, such as Windows.\nThis tutorial will show you how to install Samba on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user with sudo privileges\nInternet connection\nKnowledge of Command Line Interface (CLI)\n\nGet Started\n\nStep 1: Installing Samba\nUpdate the package registry first:\nThen upgrade the necessary packages next:\nWhen prompted to continue with the upgrade, press 'Y.'\nAfter that, install Samba using apt. Include the -y parameter to have any installation-related queries automatically approved:\nStep 2: Verifying the Installation\nCheck the installation by using:\nThe directory that houses Samba is printed in the output.\nThe Samba version can also be checked as an additional method of installation verification:\nThe output indicates that Samba version 4.13.17 was installed by the system.\nStep 3: Checking the status\nFinally, make sure Samba is operational by using the following command:\nThe result confirms the active status of the smbd service.\n\nConclusion\n\nBy following the given tutorial, we were successfully able to configure Samba on our Ubuntu systems and verify the status of Samba so as to confirm the installation.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The free open-source tool Samba enables file sharing between computers that are part of the same network. It allows computers running Linux to share data with computers running other operating systems, such as Windows.\nThis tutorial will show you how to install Samba on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 equipped system\nA regular root user with sudo privileges\nInternet connection\nKnowledge of Command Line Interface (CLI)"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installing Samba\nUpdate the package registry first:\nThen upgrade the necessary packages next:\nWhen prompted to continue with the upgrade, press 'Y.'\nAfter that, install Samba using apt. Include the -y parameter to have any installation-related queries automatically approved:\nStep 2: Verifying the Installation\nCheck the installation by using:\nThe directory that houses Samba is printed in the output.\nThe Samba version can also be checked as an additional method of installation verification:\nThe output indicates that Samba version 4.13.17 was installed by the system.\nStep 3: Checking the status\nFinally, make sure Samba is operational by using the following command:\nThe result confirms the active status of the smbd service."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "By following the given tutorial, we were successfully able to configure Samba on our Ubuntu systems and verify the status of Samba so as to confirm the installation."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-samba-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rust-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-skype-on-ubuntu-20.04"
+  ]
+}

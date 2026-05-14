@@ -1,0 +1,73 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-add-swap-space-on-ubuntu-20.04",
+  "title": "How to add swap space on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-add-swap-space-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-add-swap-space-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nThe operating system can store data that it is momentarily unable to hold in RAM in a designated area of hard drive storage called swap. Apps running out of memory may be avoided by boosting the server's swap capacity. With a few limitations, this enables you to enhance the volume of data that your server can store in working memory. When RAM is no longer big enough to hold the data for running applications, the swap space on the hard disc will be mostly used. This guide will show you how to add swap space on Ubuntu 20.04.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin:\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having sudo privileges\nInternet connection\n\nStep 1: Verifying Swap Information in the System\n\nWe may check to see whether the system has any swap space present before we start. Although it is possible to have more than one swap file or swap partition, in most cases one should suffice.\nIf there is a configured swap in the system, we may check it by typing:\nIf you receive no output, your system doesn't presently have any open swap space.\nYou can confirm that there is no active swap using the below command:\nThere is no active swap on the system, as can be seen in the Swap row of the output.\n\nStep 2: Examining the Hard Drive Partition's Available Space\n\nWe'll examine our current disc utilisation to make sure we have adequate space before we build our swap file. Run the below command to examine the current disc utilisation:\nHere our disc is the highlighted one with / in the Mounted on column.\nAlthough there are many differing viewpoints regarding the ideal swap space size, it ultimately comes down to your preferences and the needs of your particular application. In general, an amount that is equal to or twice as much as the RAM on your machine is a decent place to start.\n\nStep 3: Create a Swap File\n\nWe can now make a swap file on our filesystem since we know how much hard drive space is available. In our root (/) directory, we will allot a file with the desired size that we will call swapfile.\nThe fallocate command is the most effective tool for generating a swap file. A file of the requested size is immediately created by this command.\nBy entering the following command, we can confirm that the proper amount of space was set aside:\n\nStep 4: Alter the Swap file permissions\n\nWe now need to actually convert this file into swap space as it is the right size.\nThe file's permissions must first be restricted so that only users with root rights may see its contents. This limits access to the file for common users, which has important security ramifications.\nUse the following command to alter the file's permissions so that only \"root\" may access it:\nVerify the file permissions that were assigned:\nAs you can see, the read and write flags are only enabled for the root user.\nUse the below command to designate the file as swap space.\nWe may enable the swap file after marking it, allowing our system to begin using it:\nType the following to see if the swap is available:\nTo confirm our conclusions, we may review the output of the free tool once more:\nOur swap has been successfully configured, and our operating system will start using it as needed.\n\nStep 5: Making the Swap File Permanent\n\nThe swap file is now active for the current session thanks to adjustments we recently made. On the other hand, the server won't automatically keep the swap settings after a reboot. This may be changed by including the swap file in the /etc/fstab file.\nIn case something goes wrong, take a backup of the /etc/fstab file:\nEnter the following code at the end of your /etc/fstab file to add the swap file information:\nAfter that, we'll explore several options that may be modified to optimise our swap space.\n\nStep 6: Optimizing your Swap Settings\n\nYou may change a few settings that will affect how well your system handles swap in terms of speed.\n\nModifying the Swappiness Property\n\nThe swappiness option controls how frequently data is moved from RAM to the swap area by your system. This is a percentage represented by a number between 0 and 100.\nValues nearer 100 will attempt to store more data in swap in an effort to preserve more free RAM space. This could be preferable in some circumstances, depending on the memory profile of your apps or the purposes for which you use your server.\nTo view the swappiness value right now, enter the following:\nA setting of 60 swappiness is not a bad number for a desktop. For a server, it might be better to move it nearer to 0.\nUsing the sysctl command, the swappiness can be changed to a different value.\nEnter the following to increase the swappiness to 10:\nThis configuration will stay in place until the following reboot.\nAdd the following line at the bottom of /etc/sysctl.conf file to adjust this value automatically upon restart:\nWhen you're done, save and shut the file.\n\nModifying the Cache Pressure Setting (Optional)\n\nYou might also want to change the vfs_cache_pressure setting, which is related. This configuration determines how much the system will prioritise caching inode and dentry data over other data.\nEssentially, this is information regarding filesystem access. This is a great thing for your system to cache because it's often quite expensive to search up and very frequently requested. Inquiring about the proc filesystem once again will get the current value:\nType the below command to check cache pressure setting:\nOur system eliminates inode information from the cache too promptly as it has now been set up.\nType the below command to set this to a more restrained value, like 50.\nOnce again, this applies only to the current session. As with our swappiness setting, we can modify that by including it in our configuration file:\nAdd the line with your revised value at the bottom:\nWhen you're done, save and shut the file.\n\nConclusion\n\nIf you follow the instructions in this manual, situations that would often result in out-of-memory exceptions will be given some flexible space. Some of these typical issues can be greatly reduced by using swap space.\nThe best remedy if you are experiencing OOM (out of memory) issues or discover that your system cannot perform the apps you require is to optimise your application setups or update your server.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "The operating system can store data that it is momentarily unable to hold in RAM in a designated area of hard drive storage called swap. Apps running out of memory may be avoided by boosting the server's swap capacity. With a few limitations, this enables you to enhance the volume of data that your server can store in working memory. When RAM is no longer big enough to hold the data for running applications, the swap space on the hard disc will be mostly used. This guide will show you how to add swap space on Ubuntu 20.04."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin:\nUbuntu version 20.04 or any other Linux equipped system\nA regular user (non-root) having sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Step 1: Verifying Swap Information in the System",
+      "level": 4,
+      "content": "We may check to see whether the system has any swap space present before we start. Although it is possible to have more than one swap file or swap partition, in most cases one should suffice.\nIf there is a configured swap in the system, we may check it by typing:\nIf you receive no output, your system doesn't presently have any open swap space.\nYou can confirm that there is no active swap using the below command:\nThere is no active swap on the system, as can be seen in the Swap row of the output."
+    },
+    {
+      "heading": "Step 2: Examining the Hard Drive Partition's Available Space",
+      "level": 4,
+      "content": "We'll examine our current disc utilisation to make sure we have adequate space before we build our swap file. Run the below command to examine the current disc utilisation:\nHere our disc is the highlighted one with / in the Mounted on column.\nAlthough there are many differing viewpoints regarding the ideal swap space size, it ultimately comes down to your preferences and the needs of your particular application. In general, an amount that is equal to or twice as much as the RAM on your machine is a decent place to start."
+    },
+    {
+      "heading": "Step 3: Create a Swap File",
+      "level": 4,
+      "content": "We can now make a swap file on our filesystem since we know how much hard drive space is available. In our root (/) directory, we will allot a file with the desired size that we will call swapfile.\nThe fallocate command is the most effective tool for generating a swap file. A file of the requested size is immediately created by this command.\nBy entering the following command, we can confirm that the proper amount of space was set aside:"
+    },
+    {
+      "heading": "Step 4: Alter the Swap file permissions",
+      "level": 4,
+      "content": "We now need to actually convert this file into swap space as it is the right size.\nThe file's permissions must first be restricted so that only users with root rights may see its contents. This limits access to the file for common users, which has important security ramifications.\nUse the following command to alter the file's permissions so that only \"root\" may access it:\nVerify the file permissions that were assigned:\nAs you can see, the read and write flags are only enabled for the root user.\nUse the below command to designate the file as swap space.\nWe may enable the swap file after marking it, allowing our system to begin using it:\nType the following to see if the swap is available:\nTo confirm our conclusions, we may review the output of the free tool once more:\nOur swap has been successfully configured, and our operating system will start using it as needed."
+    },
+    {
+      "heading": "Step 5: Making the Swap File Permanent",
+      "level": 4,
+      "content": "The swap file is now active for the current session thanks to adjustments we recently made. On the other hand, the server won't automatically keep the swap settings after a reboot. This may be changed by including the swap file in the /etc/fstab file.\nIn case something goes wrong, take a backup of the /etc/fstab file:\nEnter the following code at the end of your /etc/fstab file to add the swap file information:\nAfter that, we'll explore several options that may be modified to optimise our swap space."
+    },
+    {
+      "heading": "Step 6: Optimizing your Swap Settings",
+      "level": 4,
+      "content": "You may change a few settings that will affect how well your system handles swap in terms of speed."
+    },
+    {
+      "heading": "Modifying the Swappiness Property",
+      "level": 3,
+      "content": "The swappiness option controls how frequently data is moved from RAM to the swap area by your system. This is a percentage represented by a number between 0 and 100.\nValues nearer 100 will attempt to store more data in swap in an effort to preserve more free RAM space. This could be preferable in some circumstances, depending on the memory profile of your apps or the purposes for which you use your server.\nTo view the swappiness value right now, enter the following:\nA setting of 60 swappiness is not a bad number for a desktop. For a server, it might be better to move it nearer to 0.\nUsing the sysctl command, the swappiness can be changed to a different value.\nEnter the following to increase the swappiness to 10:\nThis configuration will stay in place until the following reboot.\nAdd the following line at the bottom of /etc/sysctl.conf file to adjust this value automatically upon restart:\nWhen you're done, save and shut the file."
+    },
+    {
+      "heading": "Modifying the Cache Pressure Setting (Optional)",
+      "level": 3,
+      "content": "You might also want to change the vfs_cache_pressure setting, which is related. This configuration determines how much the system will prioritise caching inode and dentry data over other data.\nEssentially, this is information regarding filesystem access. This is a great thing for your system to cache because it's often quite expensive to search up and very frequently requested. Inquiring about the proc filesystem once again will get the current value:\nType the below command to check cache pressure setting:\nOur system eliminates inode information from the cache too promptly as it has now been set up.\nType the below command to set this to a more restrained value, like 50.\nOnce again, this applies only to the current session. As with our swappiness setting, we can modify that by including it in our configuration file:\nAdd the line with your revised value at the bottom:\nWhen you're done, save and shut the file."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "If you follow the instructions in this manual, situations that would often result in out-of-memory exceptions will be given some flexible space. Some of these typical issues can be greatly reduced by using swap space.\nThe best remedy if you are experiencing OOM (out of memory) issues or discover that your system cannot perform the apps you require is to optimise your application setups or update your server."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-add-swap-space-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-add-and-delete-users-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-back-up-restore-and-migrate-a-mongodb-database-on-ubuntu-20.04"
+  ]
+}

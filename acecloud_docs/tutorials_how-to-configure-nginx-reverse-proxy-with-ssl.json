@@ -1,0 +1,82 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-nginx-reverse-proxy-with-ssl",
+  "title": "How to configure NGINX Reverse Proxy with SSL? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-configure-nginx-reverse-proxy-with-ssl",
+  "topic_path": [
+    "tutorials",
+    "how-to-configure-nginx-reverse-proxy-with-ssl"
+  ],
+  "category": "tutorials",
+  "content": "This guide walks through the steps to install and configure NGINX as a reverse proxy on an Ubuntu server, including setting up SSL using Certbot. This is useful for forwarding incoming requests to internal applications while securing communication with HTTPS.\n\nInstall NGINX\n\nInstall the NGINX web server using APT:\nThis installs NGINX, which will act as the reverse proxy.\n\nCheck Network Information\n\nRun the following command to view the server's IP addresses:\nThis helps you identify which IP address to use for accessing the server.\n\nInstall Net-tools\n\nInstall the net-tools package to get access to legacy tools like netstat:\n\nView Listening Ports\n\nUse netstat to view active listening ports and services.\nMake sure port numbers 80 and 443 are open in your security group to allow traffic.\n\nInstall Certbot\n\nInstall Certbot using Snap to enable SSL certificate generation:\nLink Certbot to /usr/bin for ease of use:\n\nGenerate SSL Certificates\n\nRun Certbot to configure SSL for NGINX automatically:\n\nConfigure NGINX Sites\n\nNavigate to the NGINX configuration directory:\nEdit or create a reverse proxy configuration file:\nFor example:\nYou can also modify the default configuration if necessary:\n\nEnable Reverse Proxy Configuration\n\nEnable the site by creating a symbolic link in the sites-enabled directory:\n\nRemove Default Site (Optional)\n\nNavigate to the sites-enabled directory and remove the default config if desired:\n\nTest NGINX Configuration\n\nRun the following command to verify the NGINX service:\n\nRestart NGINX\n\nApply all changes by restarting the NGINX service:\n\nConclusion\n\nYou have successfully configured NGINX as a reverse proxy with SSL enabled via Certbot on your Ubuntu server. This setup secures your web traffic and forwards requests to backend applications efficiently.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "This guide walks through the steps to install and configure NGINX as a reverse proxy on an Ubuntu server, including setting up SSL using Certbot. This is useful for forwarding incoming requests to internal applications while securing communication with HTTPS."
+    },
+    {
+      "heading": "Install NGINX",
+      "level": 3,
+      "content": "Install the NGINX web server using APT:\nThis installs NGINX, which will act as the reverse proxy."
+    },
+    {
+      "heading": "Check Network Information",
+      "level": 3,
+      "content": "Run the following command to view the server's IP addresses:\nThis helps you identify which IP address to use for accessing the server."
+    },
+    {
+      "heading": "Install Net-tools",
+      "level": 3,
+      "content": "Install the net-tools package to get access to legacy tools like netstat:"
+    },
+    {
+      "heading": "View Listening Ports",
+      "level": 3,
+      "content": "Use netstat to view active listening ports and services.\nMake sure port numbers 80 and 443 are open in your security group to allow traffic."
+    },
+    {
+      "heading": "Install Certbot",
+      "level": 3,
+      "content": "Install Certbot using Snap to enable SSL certificate generation:\nLink Certbot to /usr/bin for ease of use:"
+    },
+    {
+      "heading": "Generate SSL Certificates",
+      "level": 3,
+      "content": "Run Certbot to configure SSL for NGINX automatically:"
+    },
+    {
+      "heading": "Configure NGINX Sites",
+      "level": 3,
+      "content": "Navigate to the NGINX configuration directory:\nEdit or create a reverse proxy configuration file:\nFor example:\nYou can also modify the default configuration if necessary:"
+    },
+    {
+      "heading": "Enable Reverse Proxy Configuration",
+      "level": 3,
+      "content": "Enable the site by creating a symbolic link in the sites-enabled directory:"
+    },
+    {
+      "heading": "Remove Default Site (Optional)",
+      "level": 3,
+      "content": "Navigate to the sites-enabled directory and remove the default config if desired:"
+    },
+    {
+      "heading": "Test NGINX Configuration",
+      "level": 3,
+      "content": "Run the following command to verify the NGINX service:"
+    },
+    {
+      "heading": "Restart NGINX",
+      "level": 3,
+      "content": "Apply all changes by restarting the NGINX service:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You have successfully configured NGINX as a reverse proxy with SSL enabled via Certbot on your Ubuntu server. This setup secures your web traffic and forwards requests to backend applications efficiently."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-nginx-reverse-proxy-with-ssl",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense"
+  ]
+}

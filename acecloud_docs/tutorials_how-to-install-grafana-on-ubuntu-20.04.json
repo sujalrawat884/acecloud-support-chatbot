@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-grafana-on-ubuntu-20.04",
+  "title": "How to install Grafana on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-grafana-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-grafana-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAn open-source utility for monitoring and data visualization called Grafana integrates with complex data from ElasticSearch, Graphite, InfluxDB, and Prometheus, among other sources. Grafana simplifies teamwork through built-in sharing features while allowing you to create notifications, alarms, and filters for your data.\nYou will learn how to install & set up Grafana in this guide. After installing Grafana, you can check whether the status is running or not.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet started\n\n1. Before starting with Grafana installation, you need to install some packages that are necessary for Grafana to run properly, which are, apt-transport, and software-properties-common.\n2. Pipe the output of the Grafana GPG key downloaded using wget to apt-key. By doing this, you can get the GPG-signed Grafana package and verify it against the key collection of trusted keys in your APT installation.\n3. Then, include the Grafana repository in your list of APT sources.\n4. update your APT cache, to keep your package inventories up to date.\n5. You can start with the installation, by using the below command.\n6. After Grafana has been loaded, launch the Grafana server using systemctl command, and examine the status of the service to ensure that Grafana is running.\n\nConclusion\n\nIn this tutorial, you learned how to install and check the status of Grafana on your Ubuntu 20.04 machine. Check out the official Grafana documentation to learn more about using it generally, also check the list of official and community-built dashboards and plugins to expand your existing Grafana installation.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "An open-source utility for monitoring and data visualization called Grafana integrates with complex data from ElasticSearch, Graphite, InfluxDB, and Prometheus, among other sources. Grafana simplifies teamwork through built-in sharing features while allowing you to create notifications, alarms, and filters for your data.\nYou will learn how to install & set up Grafana in this guide. After installing Grafana, you can check whether the status is running or not."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get started",
+      "level": 3,
+      "content": "1. Before starting with Grafana installation, you need to install some packages that are necessary for Grafana to run properly, which are, apt-transport, and software-properties-common.\n2. Pipe the output of the Grafana GPG key downloaded using wget to apt-key. By doing this, you can get the GPG-signed Grafana package and verify it against the key collection of trusted keys in your APT installation.\n3. Then, include the Grafana repository in your list of APT sources.\n4. update your APT cache, to keep your package inventories up to date.\n5. You can start with the installation, by using the below command.\n6. After Grafana has been loaded, launch the Grafana server using systemctl command, and examine the status of the service to ensure that Grafana is running."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, you learned how to install and check the status of Grafana on your Ubuntu 20.04 machine. Check out the official Grafana documentation to learn more about using it generally, also check the list of official and community-built dashboards and plugins to expand your existing Grafana installation."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-grafana-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-hadoop-on-ubuntu-20.04"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04",
+  "title": "Installing GUI and Configuring Multi User RDP on Ubuntu 22.04 | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Install GNOME Desktop\n\nUbuntu Server 22.04 typically comes without a GUI. To install the full Ubuntu Desktop:\nIf you want minimal GNOME instead of the full Ubuntu Desktop:\n\nInstall and configure xRDP\n\nInstall xRDP and enable/start the service:\n\nUse gnome-session for RDP\n\nEdit the Xsession startup file:\nFor root:\n\nMake the session end with RDP\n\nThe black screen issue can occur because the Xorg session persists after the RDP connection ends. To force the session to close when the RDP connection ends, modify xrdp-sesman:\nSet these values in the file:\nKillDisconnected=TRUE\nDisconnectedTimeLimit=0\nExplanation:\nKillDisconnected=TRUE → Ends the session when disconnected\nDisconnectedTimeLimit=0 → No delay\nRestart xRDP:\n\nAllow root login via RDP (optional)\n\nBy default, xRDP blocks root login. To allow root login, update the sesman.ini setting and restart xRDP:\n\nCreate additional users for multi-session RDP\n\nCreate users (example: user1 and user2):\nGive them sudo privileges. (Optional)\nSet .xsession for each user:",
+  "sections": [
+    {
+      "heading": "Install GNOME Desktop",
+      "level": 3,
+      "content": "Ubuntu Server 22.04 typically comes without a GUI. To install the full Ubuntu Desktop:\nIf you want minimal GNOME instead of the full Ubuntu Desktop:"
+    },
+    {
+      "heading": "Install and configure xRDP",
+      "level": 3,
+      "content": "Install xRDP and enable/start the service:"
+    },
+    {
+      "heading": "Use gnome-session for RDP",
+      "level": 3,
+      "content": "Edit the Xsession startup file:\nFor root:"
+    },
+    {
+      "heading": "Make the session end with RDP",
+      "level": 3,
+      "content": "The black screen issue can occur because the Xorg session persists after the RDP connection ends. To force the session to close when the RDP connection ends, modify xrdp-sesman:\nSet these values in the file:\nKillDisconnected=TRUE\nDisconnectedTimeLimit=0\nExplanation:\nKillDisconnected=TRUE → Ends the session when disconnected\nDisconnectedTimeLimit=0 → No delay\nRestart xRDP:"
+    },
+    {
+      "heading": "Allow root login via RDP (optional)",
+      "level": 3,
+      "content": "By default, xRDP blocks root login. To allow root login, update the sesman.ini setting and restart xRDP:"
+    },
+    {
+      "heading": "Create additional users for multi-session RDP",
+      "level": 3,
+      "content": "Create users (example: user1 and user2):\nGive them sudo privileges. (Optional)\nSet .xsession for each user:"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/installing-gui-and-configuring-multi-user-rdp-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/point-to-site-vpn-configuration",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-configure-a-site-to-site-ipsec-vpn-on-pfsense"
+  ]
+}

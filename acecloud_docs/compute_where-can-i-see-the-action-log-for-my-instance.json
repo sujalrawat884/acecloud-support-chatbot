@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/where-can-i-see-the-action-log-for-my-instance",
+  "title": "Where can I see the action log for my instance? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/where-can-i-see-the-action-log-for-my-instance",
+  "topic_path": [
+    "compute",
+    "where-can-i-see-the-action-log-for-my-instance"
+  ],
+  "category": "compute",
+  "content": "To view the action logs of your instance, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose the instance for which you want to view the action log and click on Instance Name.\nStep 4: Navigate to the Action Logs tab.\nYou can now see all your action logs here.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To view the action logs of your instance, follow the below steps:\nStep 1: Login to your account.\nStep 2: Navigate to Compute and then click on Instances.\nStep 3: Choose the instance for which you want to view the action log and click on Instance Name.\nStep 4: Navigate to the Action Logs tab.\nYou can now see all your action logs here."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-resize-an-instance",
+    "https://docs.acecloud.ai/knowledge-base/compute/why-should-i-lock-an-instance-and-how-can-i-do-it"
+  ]
+}

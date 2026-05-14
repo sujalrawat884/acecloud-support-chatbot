@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-spyder-ide-in-ubuntu",
+  "title": "How to install Spyder IDE in Ubuntu? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-spyder-ide-in-ubuntu",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-spyder-ide-in-ubuntu"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nTo install Spyder, you require an instance with Ubuntu, so follow this link to learn how to create and run an instance. Check out this step-by-step tutorial to learn how to install Spyder IDE in Ubuntu easily.\n\nGet Started\n\nStep 1: Update and Upgrade Packages\nBefore we start our installations, make sure the system is updated. Run the below-mentioned command to update the list of available packages and their versions.\nStep 2: Install Spyder on the instance\nThis command lets you install Spyder on your ubuntu machine.\nStep 3: Run Spyder\nOnce Spyder is installed, just type the below-mentioned command to open the IDE.\nThis is how the Spyder IDE looks like:",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "To install Spyder, you require an instance with Ubuntu, so follow this link to learn how to create and run an instance. Check out this step-by-step tutorial to learn how to install Spyder IDE in Ubuntu easily."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update and Upgrade Packages\nBefore we start our installations, make sure the system is updated. Run the below-mentioned command to update the list of available packages and their versions.\nStep 2: Install Spyder on the instance\nThis command lets you install Spyder on your ubuntu machine.\nStep 3: Run Spyder\nOnce Spyder is installed, just type the below-mentioned command to open the IDE.\nThis is how the Spyder IDE looks like:"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-spyder-ide-in-ubuntu",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-springboot-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-steam-on-ubuntu-20.04"
+  ]
+}

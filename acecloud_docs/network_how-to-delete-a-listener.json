@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-delete-a-listener",
+  "title": "How to delete a listener? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-delete-a-listener",
+  "topic_path": [
+    "network",
+    "how-to-delete-a-listener"
+  ],
+  "category": "network",
+  "content": "To delete a listener, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Choose the load balancer for which you want to delete the listener and click on the load balancer name.\nStep 4: Navigate to the Listener tab.\nStep 5: Choose the listener you want to delete, click on Actions, and choose Delete Listener from the drop-down menu.\nStep 6: Click on Confirm to delete the listener.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "To delete a listener, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on Load Balancer.\nStep 3: Choose the load balancer for which you want to delete the listener and click on the load balancer name.\nStep 4: Navigate to the Listener tab.\nStep 5: Choose the listener you want to delete, click on Actions, and choose Delete Listener from the drop-down menu.\nStep 6: Click on Confirm to delete the listener."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-edit-a-listener",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-delete-a-pool"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-blender-on-ubuntu",
+  "title": "How to install Blender on Ubuntu? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-blender-on-ubuntu",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-blender-on-ubuntu"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nAn open-source program called Blender is used to create and modify 3D models. It is also accessible for all operating systems, including Linux. All the necessary tools, such as those for sculpting, animating, rigging, and rendering 3D models are included in Blender.\nThis tutorial will show you how to install Blender on Ubuntu.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Color: Input\nGreen Color: Output\n\nCommon prompts\n\nWhen using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Blender\nExecute the Blender installation command as:\nStep 4: Check Blender version\nTo check the version of Blender installed, run the command below:\n\nConclusion\n\nThe first suggestion is Blender if you're looking for a program that includes all of the 3D pipeline's tools. This tutorial goes into great depth on how to install Blender 3D.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "An open-source program called Blender is used to create and modify 3D models. It is also accessible for all operating systems, including Linux. All the necessary tools, such as those for sculpting, animating, rigging, and rendering 3D models are included in Blender.\nThis tutorial will show you how to install Blender on Ubuntu."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Color: Input\nGreen Color: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "When using sudo to execute a command, you might be asked for your user password.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update all dependencies\nRun the below command to fetch the package information from all configured sources.\nStep 2: Download installation package\nRun the below command to download and install the package fetched above.\nStep 3: Install Blender\nExecute the Blender installation command as:\nStep 4: Check Blender version\nTo check the version of Blender installed, run the command below:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "The first suggestion is Blender if you're looking for a program that includes all of the 3D pipeline's tools. This tutorial goes into great depth on how to install Blender 3D."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-blender-on-ubuntu",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-atom-text-editor-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-cfengine3-on-ubuntu-20.04"
+  ]
+}

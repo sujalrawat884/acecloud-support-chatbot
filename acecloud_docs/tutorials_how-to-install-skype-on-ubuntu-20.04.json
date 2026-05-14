@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-skype-on-ubuntu-20.04",
+  "title": "How to install Skype on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-skype-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-skype-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Introduction\n\nSkype is an online communication platform that enables Ubuntu users to make voice and video calls, send instant messages, and share screens with others. It integrates seamlessly with the Ubuntu Software Center for easy installation and updates. With cross-platform compatibility, Ubuntu users can connect with individuals using Skype on different operating systems. Skype for Ubuntu offers a user-friendly interface, making it a convenient solution for personal and professional communication needs on the Ubuntu platform.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system/server\nRoot access via sudo user\nAccess to Ubuntu Desktop GUI\n\nGet Started\n\nStep 1: Download installation package\n\nType the following command to download Skype installation package using wget command.\n\nStep 2: Install the downloaded package\n\nType the following command to begin installing the package.\n\nStep 3: Launching Skype application\n\nOn the Ubuntu desktop home screen, click on Activities at the top-left corner.\nIn the Search bar, search for Skype and click on the Skype icon to open it.\nClick on the Sign in or create button and enter your Microsoft ID credentials.\n\nConclusion\n\nTo conclude, this tutorial provided a simple and straightforward guide to installing Skype on Ubuntu. By following the outlined steps, users can easily set up Skype on their Ubuntu system and enjoy its extensive communication features. With its user-friendly interface and cross-platform compatibility, Skype for Ubuntu offers a convenient and accessible solution for staying connected with others.",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "level": 3,
+      "content": "Skype is an online communication platform that enables Ubuntu users to make voice and video calls, send instant messages, and share screens with others. It integrates seamlessly with the Ubuntu Software Center for easy installation and updates. With cross-platform compatibility, Ubuntu users can connect with individuals using Skype on different operating systems. Skype for Ubuntu offers a user-friendly interface, making it a convenient solution for personal and professional communication needs on the Ubuntu platform."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu 20.04 or later system/server\nRoot access via sudo user\nAccess to Ubuntu Desktop GUI"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Download installation package",
+      "level": 4,
+      "content": "Type the following command to download Skype installation package using wget command."
+    },
+    {
+      "heading": "Step 2: Install the downloaded package",
+      "level": 4,
+      "content": "Type the following command to begin installing the package."
+    },
+    {
+      "heading": "Step 3: Launching Skype application",
+      "level": 4,
+      "content": "On the Ubuntu desktop home screen, click on Activities at the top-left corner.\nIn the Search bar, search for Skype and click on the Skype icon to open it.\nClick on the Sign in or create button and enter your Microsoft ID credentials."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "To conclude, this tutorial provided a simple and straightforward guide to installing Skype on Ubuntu. By following the outlined steps, users can easily set up Skype on their Ubuntu system and enjoy its extensive communication features. With its user-friendly interface and cross-platform compatibility, Skype for Ubuntu offers a convenient and accessible solution for staying connected with others."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-skype-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-samba-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-rancher-on-ubuntu-20.04"
+  ]
+}

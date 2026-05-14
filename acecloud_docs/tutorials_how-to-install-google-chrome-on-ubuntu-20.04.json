@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-google-chrome-on-ubuntu-20.04",
+  "title": "How to install Google Chrome on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-google-chrome-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-google-chrome-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nGoogle Chrome is a popular web browser developed by Google that is known for its speed and simplicity, as well as its support for a wide range of extensions and plugins. It is available for multiple operating systems, including Windows, macOS, and Linux.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Update the Ubuntu package list to ensure that your Ubuntu system has the latest package details.\nStep 2(Optional): Install the wget package, which is used to download files from the internet.\nStep 3: Download the Google Chrome package from the official Google website. The URL in the command specifies the location of this package.\nStep 4: Install the downloaded Google Chrome package on your Ubuntu system. The ./ before the package name specifies that the package is in the current directory.\nStep 5: Once the installation is complete, launch Google Chrome by running the following command.\n\nConclusion\n\nInstalling Google Chrome on Ubuntu 20.04 is a straightforward process. Once installed, you can enjoy fast and secure web browsing with Google Chrome on your Ubuntu system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Google Chrome is a popular web browser developed by Google that is known for its speed and simplicity, as well as its support for a wide range of extensions and plugins. It is available for multiple operating systems, including Windows, macOS, and Linux."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update the Ubuntu package list to ensure that your Ubuntu system has the latest package details.\nStep 2(Optional): Install the wget package, which is used to download files from the internet.\nStep 3: Download the Google Chrome package from the official Google website. The URL in the command specifies the location of this package.\nStep 4: Install the downloaded Google Chrome package on your Ubuntu system. The ./ before the package name specifies that the package is in the current directory.\nStep 5: Once the installation is complete, launch Google Chrome by running the following command."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Installing Google Chrome on Ubuntu 20.04 is a straightforward process. Once installed, you can enjoy fast and secure web browsing with Google Chrome on your Ubuntu system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-google-chrome-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-go-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gradle-on-debian-10"
+  ]
+}

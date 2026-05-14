@@ -1,0 +1,23 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/support/getting-started-with-ace-cloud",
+  "title": "Getting Started with Ace Cloud | Support | Knowledge Base",
+  "path": "/knowledge-base/support/getting-started-with-ace-cloud",
+  "topic_path": [
+    "support",
+    "getting-started-with-ace-cloud"
+  ],
+  "category": "support",
+  "content": "View the detailed instructions to get started with Ace Cloud:\nCreate a key pair\nCreate a security group\nCreate a compute instance (Also see how to delete a machine)\nHow to assign a floating IP (Also see how to remove an IP)\nAlso see how to attach a volume",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "View the detailed instructions to get started with Ace Cloud:\nCreate a key pair\nCreate a security group\nCreate a compute instance (Also see how to delete a machine)\nHow to assign a floating IP (Also see how to remove an IP)\nAlso see how to attach a volume"
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/utilities/how-to-manage-a-key-pair",
+    "https://docs.acecloud.ai/knowledge-base/support",
+    "https://docs.acecloud.ai/knowledge-base/support/why-am-i-facing-a-maxmind-error"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-debian-10",
+  "title": "How to install Mono on Debian 10? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-mono-on-debian-10",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-mono-on-debian-10"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nMono is a platform for creating and running cross-platform applications. The Microsoft.NET framework is implemented using free and open-source software.\nThis tutorial will explain you how to set up Mono under Debian 10.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\nStep 1: Installing the package\n\nIn the regular Debian repository, Mono is not present. We'll use the official Mono repository to install the Mono packages. It is a simple procedure that won't take more than a few minutes.\nAlways be sure to update your system before downloading the latest packages. Run the following command to do it:\nAfter the system has been updated and upgraded, you must install a few crucial packages using the following command:\n\nStep 2: Import GPG Repository Key\n\nTo import the repository's GPG key, execute the following command:\n\nStep 3: Addition of Mono Repository\n\nAdd the Mono repository to your system sources’ list using the following command:\n\nStep 4: Installation of Mono\n\nUpdate the packages list and install Mono when the apt repository has been enabled.\nhe meta-package known as mono-complete installs the runtime, development tools, and all libraries necessary for Mono development.\n\nStep 5: Verification of Mono Version\n\nCheck the Mono version installation by printing:\nThe most recent stable version of Mono is 6.8.0 Stable (6.8.0.105) as of the time this article was being written.\n\nConclusion\n\nIn this tutorial, we learnt about Mono and how to install it. Developers may create tools and apps with the aid of Mono. For your benefit and to ensure a properly installed product, we have thoroughly explained each step.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Mono is a platform for creating and running cross-platform applications. The Microsoft.NET framework is implemented using free and open-source software.\nThis tutorial will explain you how to set up Mono under Debian 10."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA machine running Debian 10\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Installing the package",
+      "level": 4,
+      "content": "In the regular Debian repository, Mono is not present. We'll use the official Mono repository to install the Mono packages. It is a simple procedure that won't take more than a few minutes.\nAlways be sure to update your system before downloading the latest packages. Run the following command to do it:\nAfter the system has been updated and upgraded, you must install a few crucial packages using the following command:"
+    },
+    {
+      "heading": "Step 2: Import GPG Repository Key",
+      "level": 4,
+      "content": "To import the repository's GPG key, execute the following command:"
+    },
+    {
+      "heading": "Step 3: Addition of Mono Repository",
+      "level": 4,
+      "content": "Add the Mono repository to your system sources’ list using the following command:"
+    },
+    {
+      "heading": "Step 4: Installation of Mono",
+      "level": 4,
+      "content": "Update the packages list and install Mono when the apt repository has been enabled.\nhe meta-package known as mono-complete installs the runtime, development tools, and all libraries necessary for Mono development."
+    },
+    {
+      "heading": "Step 5: Verification of Mono Version",
+      "level": 4,
+      "content": "Check the Mono version installation by printing:\nThe most recent stable version of Mono is 6.8.0 Stable (6.8.0.105) as of the time this article was being written."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we learnt about Mono and how to install it. Developers may create tools and apps with the aid of Mono. For your benefit and to ensure a properly installed product, we have thoroughly explained each step."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-debian-10",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mongodb-on-linux",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-mono-on-ubuntu-20.04"
+  ]
+}

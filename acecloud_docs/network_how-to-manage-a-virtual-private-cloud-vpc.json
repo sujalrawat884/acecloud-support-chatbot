@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-virtual-private-cloud-vpc",
+  "title": "How to Manage a Virtual Private Cloud (VPC)? | Network | Knowledge Base",
+  "path": "/knowledge-base/network/how-to-manage-a-virtual-private-cloud-vpc",
+  "topic_path": [
+    "network",
+    "how-to-manage-a-virtual-private-cloud-vpc"
+  ],
+  "category": "network",
+  "content": "A Virtual Private Cloud (VPC) is a logically isolated section of the cloud where you can launch resources in a secure, customizable virtual network. In AceCloud, creating a VPC allows you to define your own IP ranges, subnets, and gateways.\n\na. How do you view the list of all VPCs?\n\nTo view the VPC list, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPC. Here, you can view the list of all networks.\n\nb. How to create a VPC?\n\nStep 1: Click on Create VPC.\nStep 2: Enter VPC and Subnet Details\nVPC Name: Provide a name for your VPC. This name will help you identify the VPC later when managing network resources.\nSubnet Name: Enter a name for your first subnet. Subnets divide your VPC's IP range into smaller, manageable blocks.\nIP Version: Choose the IP version — usually IPv4 is selected unless you specifically require IPv6.\nSubnet (CIDR Block): Enter the CIDR block for the subnet, e.g., 192.168.0.0/24. This defines the IP address range within the subnet.\nGateway IP: Specify the gateway IP for the subnet, which acts as the exit point for traffic leaving the subnet.\nEnsure that the CIDR block and gateway IP do not overlap with other existing subnets in your account.\nAfter entering all details, click Next to proceed.\nStep 3: Review Additional Subnet Details\nIn the Additional Subnet Details tab, you can configure advanced networking options.\nClick Next to continue.\nStep 4: Select a Router and Submit\nOn the final screen, you will be asked to select a Router.\nChoose an existing router from the dropdown list. The router connects your subnet to the Internet or other networks.\nIf no router is available, you may need to create one in the Router section before proceeding.\nOnce selected, click Submit to finalize the VPC creation process.",
+  "sections": [
+    {
+      "heading": null,
+      "level": 0,
+      "content": "A Virtual Private Cloud (VPC) is a logically isolated section of the cloud where you can launch resources in a secure, customizable virtual network. In AceCloud, creating a VPC allows you to define your own IP ranges, subnets, and gateways."
+    },
+    {
+      "heading": "a. How do you view the list of all VPCs?",
+      "level": 3,
+      "content": "To view the VPC list, follow the steps below:\nStep 1: Login to your account.\nStep 2: Navigate to Networks and then click on VPC. Here, you can view the list of all networks."
+    },
+    {
+      "heading": "b. How to create a VPC?",
+      "level": 3,
+      "content": "Step 1: Click on Create VPC.\nStep 2: Enter VPC and Subnet Details\nVPC Name: Provide a name for your VPC. This name will help you identify the VPC later when managing network resources.\nSubnet Name: Enter a name for your first subnet. Subnets divide your VPC's IP range into smaller, manageable blocks.\nIP Version: Choose the IP version — usually IPv4 is selected unless you specifically require IPv6.\nSubnet (CIDR Block): Enter the CIDR block for the subnet, e.g., 192.168.0.0/24. This defines the IP address range within the subnet.\nGateway IP: Specify the gateway IP for the subnet, which acts as the exit point for traffic leaving the subnet.\nEnsure that the CIDR block and gateway IP do not overlap with other existing subnets in your account.\nAfter entering all details, click Next to proceed.\nStep 3: Review Additional Subnet Details\nIn the Additional Subnet Details tab, you can configure advanced networking options.\nClick Next to continue.\nStep 4: Select a Router and Submit\nOn the final screen, you will be asked to select a Router.\nChoose an existing router from the dropdown list. The router connects your subnet to the Internet or other networks.\nIf no router is available, you may need to create one in the Router section before proceeding.\nOnce selected, click Submit to finalize the VPC creation process."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-a-virtual-private-cloud-vpc",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-manage-ipsec-policies",
+    "https://docs.acecloud.ai/knowledge-base/network/how-to-create-an-application-load-balancer"
+  ]
+}

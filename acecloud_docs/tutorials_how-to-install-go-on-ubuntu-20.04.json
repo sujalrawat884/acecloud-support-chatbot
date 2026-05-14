@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-go-on-ubuntu-20.04",
+  "title": "How to install Go on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-go-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-go-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nGo, also known as Golang, is an open-source language designed for efficient and reliable system programming, making it a popular choice for developing high performance software applications. Go's integrated concurrency support, which enables programmers to create effective and scalable concurrent programmes without the use of other libraries or frameworks, is one of its core characteristics. Overall, it is a versatile and powerful language that is well suited for building a variety of applications, including network services, web applications, and more.\nHere is a step-by-step tutorial on how to install Go on Ubuntu 20.04 using source code.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges.\n\nGet Started\n\nStep 1: Installation\nCheck to see if you are in the home directory:\nThe most recent version of Go is go1.20.1. Visit Go's official documentation of featured versions., copy the URL of the file that ends in \"linux-amd64.tar.gz\" and ensure to replace the URL in the command.\nExecute curl to fetch the tarball:\nThe -O flag guarantees that this outputs to a file,\nThe L flag prompts HTTPS redirects.\nNote: Ensure to replace the URL in the command with the one you obtained from Go's official documentation of featured versions.\nUse the sha256sum command with the filename as a parameter to check the file's integrity after it is downloaded:\nThe output will display the SHA256 checksum of the tarball.\nRetrieve the tarball:\nThe parameters of the above command are:\nThe -C instructs tar to change to the specified directory before performing additional tasks.\nGo should be installed in the /usr/local/ directory.\nThe x flag tells tar to extract.\nThe v flag instructs tar to produce verbose output containing a list of extracted files.\nThe f flag tells tar to output a filename.\nStep 2: Path Setup\nSet Go's root value first so it knows where to seek for its files. This can be accomplished by altering the commands listed in the .profile file, which is executed by the system upon each log-in.\nOpen the .profile file located in your user's home directory:\nAt the end of the .profile file, add the Go binary path:\nPress CTRL + X to save and close the file.\nOnce the file is closed, update your profile:\nPrint the version of go to verify if you can run the Go commands:\nThe output will display the version of Go that you just installed on your system using the tarball:\nStep 3: Testing\nNow, that the installation of Go and its path setup have been successful, you can begin testing the functioning of Go.\nMake a new directory for Go to build its files:\nEnter into the directory:\nOpen the nano text editor:\nWrite the following 'Hello, World!' program in the editor:\nCompile and run your code with the go run command:\nThe output will display as:\n\nConclusion\n\nYou now have a system to utilize for Go programming after downloading, installing, and establishing its paths.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Go, also known as Golang, is an open-source language designed for efficient and reliable system programming, making it a popular choice for developing high performance software applications. Go's integrated concurrency support, which enables programmers to create effective and scalable concurrent programmes without the use of other libraries or frameworks, is one of its core characteristics. Overall, it is a versatile and powerful language that is well suited for building a variety of applications, including network services, web applications, and more.\nHere is a step-by-step tutorial on how to install Go on Ubuntu 20.04 using source code."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nUbuntu 20.04 LTS configured on your system.\nNon-root sudo user privileges."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Installation\nCheck to see if you are in the home directory:\nThe most recent version of Go is go1.20.1. Visit Go's official documentation of featured versions., copy the URL of the file that ends in \"linux-amd64.tar.gz\" and ensure to replace the URL in the command.\nExecute curl to fetch the tarball:\nThe -O flag guarantees that this outputs to a file,\nThe L flag prompts HTTPS redirects.\nNote: Ensure to replace the URL in the command with the one you obtained from Go's official documentation of featured versions.\nUse the sha256sum command with the filename as a parameter to check the file's integrity after it is downloaded:\nThe output will display the SHA256 checksum of the tarball.\nRetrieve the tarball:\nThe parameters of the above command are:\nThe -C instructs tar to change to the specified directory before performing additional tasks.\nGo should be installed in the /usr/local/ directory.\nThe x flag tells tar to extract.\nThe v flag instructs tar to produce verbose output containing a list of extracted files.\nThe f flag tells tar to output a filename.\nStep 2: Path Setup\nSet Go's root value first so it knows where to seek for its files. This can be accomplished by altering the commands listed in the .profile file, which is executed by the system upon each log-in.\nOpen the .profile file located in your user's home directory:\nAt the end of the .profile file, add the Go binary path:\nPress CTRL + X to save and close the file.\nOnce the file is closed, update your profile:\nPrint the version of go to verify if you can run the Go commands:\nThe output will display the version of Go that you just installed on your system using the tarball:\nStep 3: Testing\nNow, that the installation of Go and its path setup have been successful, you can begin testing the functioning of Go.\nMake a new directory for Go to build its files:\nEnter into the directory:\nOpen the nano text editor:\nWrite the following 'Hello, World!' program in the editor:\nCompile and run your code with the go run command:\nThe output will display as:"
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "You now have a system to utilize for Go programming after downloading, installing, and establishing its paths."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-go-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-gitlab-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-google-chrome-on-ubuntu-20.04"
+  ]
+}

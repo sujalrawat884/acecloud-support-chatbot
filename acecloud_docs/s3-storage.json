@@ -1,0 +1,51 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/s3-storage",
+  "title": "How to Manage your Buckets? | S3 Storage | Knowledge Base",
+  "path": "/knowledge-base/s3-storage",
+  "topic_path": [
+    "s3-storage"
+  ],
+  "category": "s3-storage",
+  "content": "a. How to view the list of all buckets?\n\nTo view the list of all buckets, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Click on Object Storage, then on Buckets. Here, you can view the list of all of your buckets.\n\nb. How to create a bucket?\n\nTo create a bucket, follow the steps given below:\nStep 1: Click Create Bucket.\nStep 2: Enter the bucket Name and click Next.\nNote: If you want to keep the bucket settings similar to the old Bucket, choose the Copy settings from existing bucket option.\nStep 3: Enable the setting you want to keep for the Bucket.\nNote: If you have not enabled Bucket Versioning, you can't allow Object Locking.\nStep 4: Review your details and click on Create Bucket.\n\nc. How to view your S3 configuration details?\n\nTo view your S3 configuration details, follow the steps below:\nStep 1: Click on the settings icon.\nStep 2: Here, you can view your S3 configuration details.\n\nd. How to delete a bucket?\n\nTo delete a bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket that you want to delete and click on Delete.\nStep 2: Type your bucket name all in capital letters and click on Delete.\n\ne. How to edit the property setting of the bucket?\n\nTo edit the property settings of the bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket for which you want to edit the property settings and click on Settings.\nStep 2: Here, you can enable/suspend your bucket versioning.\nNote: If Object Locking is enabled, you can not suspend your bucket versioning.\n\nf. How to edit the object locking setting of the bucket?\n\nTo edit the object locking settings of the bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket for which you want to edit the object locking settings, and click on Settings.\nStep 2: Click on the Object Locking tab.\nStep 3: Enable Bucket-Level Object Retention, enter the retention time, and click on Apply.\nNote: You cannot edit the setting if Object Locking is disabled.\n\ng. How to edit the access control setting of the bucket?\n\nTo edit the access control settings of the bucket, follow the steps below:\nStep 1: Click on the action icon against the bucket for which you want to edit the access control settings and click on Settings.\nStep 2: Click on the Access Control tab.\nStep 3: Click on Manage Group and then click on Edit.\nStep 4: Enable the access option you want and click on Save.",
+  "sections": [
+    {
+      "heading": "a. How to view the list of all buckets?",
+      "level": 3,
+      "content": "To view the list of all buckets, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Click on Object Storage, then on Buckets. Here, you can view the list of all of your buckets."
+    },
+    {
+      "heading": "b. How to create a bucket?",
+      "level": 3,
+      "content": "To create a bucket, follow the steps given below:\nStep 1: Click Create Bucket.\nStep 2: Enter the bucket Name and click Next.\nNote: If you want to keep the bucket settings similar to the old Bucket, choose the Copy settings from existing bucket option.\nStep 3: Enable the setting you want to keep for the Bucket.\nNote: If you have not enabled Bucket Versioning, you can't allow Object Locking.\nStep 4: Review your details and click on Create Bucket."
+    },
+    {
+      "heading": "c. How to view your S3 configuration details?",
+      "level": 3,
+      "content": "To view your S3 configuration details, follow the steps below:\nStep 1: Click on the settings icon.\nStep 2: Here, you can view your S3 configuration details."
+    },
+    {
+      "heading": "d. How to delete a bucket?",
+      "level": 3,
+      "content": "To delete a bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket that you want to delete and click on Delete.\nStep 2: Type your bucket name all in capital letters and click on Delete."
+    },
+    {
+      "heading": "e. How to edit the property setting of the bucket?",
+      "level": 3,
+      "content": "To edit the property settings of the bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket for which you want to edit the property settings and click on Settings.\nStep 2: Here, you can enable/suspend your bucket versioning.\nNote: If Object Locking is enabled, you can not suspend your bucket versioning."
+    },
+    {
+      "heading": "f. How to edit the object locking setting of the bucket?",
+      "level": 3,
+      "content": "To edit the object locking settings of the bucket, follow the below steps:\nStep 1: Click on the action icon against the bucket for which you want to edit the object locking settings, and click on Settings.\nStep 2: Click on the Object Locking tab.\nStep 3: Enable Bucket-Level Object Retention, enter the retention time, and click on Apply.\nNote: You cannot edit the setting if Object Locking is disabled."
+    },
+    {
+      "heading": "g. How to edit the access control setting of the bucket?",
+      "level": 3,
+      "content": "To edit the access control settings of the bucket, follow the steps below:\nStep 1: Click on the action icon against the bucket for which you want to edit the access control settings and click on Settings.\nStep 2: Click on the Access Control tab.\nStep 3: Click on Manage Group and then click on Edit.\nStep 4: Enable the access option you want and click on Save."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/s3-storage",
+    "https://docs.acecloud.ai/knowledge-base/s3-storage/how-to-manage-s3-storage-users"
+  ]
+}

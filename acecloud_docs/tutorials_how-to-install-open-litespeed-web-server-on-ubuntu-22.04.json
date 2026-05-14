@@ -1,0 +1,43 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-open-litespeed-web-server-on-ubuntu-22.04",
+  "title": "How to install Open LiteSpeed Web Server on Ubuntu 22.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-open-litespeed-web-server-on-ubuntu-22.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-open-litespeed-web-server-on-ubuntu-22.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nOpenLiteSpeed Web Server is an easy-to-use open-source version of LiteSpeed. It provides your sites with unrivaled functionality, performance, and top-tier security. The server recognizes all Apache rewrite rules and has sophisticated cache acceleration capabilities that allow you to install the quickest caching on your server.\nThis tutorial will show you how to install the Open LiteSpeed Web Server on Ubuntu 22.04 and how to access the Open LiteSpeed dashboard.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)\n\nKey\n\nRed Color: Input\nGreen Color: Output\n\nCommon prompts\n\nEvery time you use sudo before a command as a non-root user, you can be prompted for your user password in order to execute the command.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER.\n\nGet Started\n\nStep 1: OpenLiteSpeed and PHP 8.1 Installation\nLet's begin by updating and upgrading the packages present on your server.\ni. Run the below command to fetch the package information from all configured sources.\nii. Run the below command to download and install the package fetched above.\niii. Use the following command to add the OpenLiteSpeed Ubuntu repository to your server.\niv. Once you’ve added the OpenLiteSpeed repository, now you can install PHP 8.1 with the below command:\nAfter setting up the OpenLiteSpeed web server, let's protect it by generating an administrator credential.\nStep 2: Create a Username and Password\nWe must now create a new admin username and password for the OpenLiteSpeed web server.\nMove to your default directory to create the credential using the below command:\nRun the below command to execute the script, which will help you create a new admin credential.\nYou'll be prompted to enter a username. If you proceed further without first creating a username, then \"admin\" is your default username. You are free to set whatever username you want.\nThe account will then be required to establish a password. Enter your preferred administrative password and press Enter. Then retype the password and hit Enter again.\nStep 3: Accessing the Dashboard\nOpenLiteSpeed will run immediately after installation. You can see if lsws service has launched or not using the command shown below:\nAs shown in the below screenshot, an active (running) response shows that the OpenLiteSpeed web server is now running.\nUse the following command to start your lsws service if it hasn't already started.\nYou can now access the OpenLiteSpeed Dashboard by navigating to https://<Sever IP>:7080. Enter your username and password created in Step 2.\nOnce authorized, you will be redirected to the OpenLiteSpeed administrator portal.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "OpenLiteSpeed Web Server is an easy-to-use open-source version of LiteSpeed. It provides your sites with unrivaled functionality, performance, and top-tier security. The server recognizes all Apache rewrite rules and has sophisticated cache acceleration capabilities that allow you to install the quickest caching on your server.\nThis tutorial will show you how to install the Open LiteSpeed Web Server on Ubuntu 22.04 and how to access the Open LiteSpeed dashboard."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nServer with Ubuntu 22.04\nNon-root user (sudo-enabled)"
+    },
+    {
+      "heading": "Key",
+      "level": 3,
+      "content": "Red Color: Input\nGreen Color: Output"
+    },
+    {
+      "heading": "Common prompts",
+      "level": 3,
+      "content": "Every time you use sudo before a command as a non-root user, you can be prompted for your user password in order to execute the command.\nWhen a command is executed, you could be asked if you wish to carry it out further or not. Enter \"Y\" to proceed or \"n\" to end, and then press ENTER."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: OpenLiteSpeed and PHP 8.1 Installation\nLet's begin by updating and upgrading the packages present on your server.\ni. Run the below command to fetch the package information from all configured sources.\nii. Run the below command to download and install the package fetched above.\niii. Use the following command to add the OpenLiteSpeed Ubuntu repository to your server.\niv. Once you’ve added the OpenLiteSpeed repository, now you can install PHP 8.1 with the below command:\nAfter setting up the OpenLiteSpeed web server, let's protect it by generating an administrator credential.\nStep 2: Create a Username and Password\nWe must now create a new admin username and password for the OpenLiteSpeed web server.\nMove to your default directory to create the credential using the below command:\nRun the below command to execute the script, which will help you create a new admin credential.\nYou'll be prompted to enter a username. If you proceed further without first creating a username, then \"admin\" is your default username. You are free to set whatever username you want.\nThe account will then be required to establish a password. Enter your preferred administrative password and press Enter. Then retype the password and hit Enter again.\nStep 3: Accessing the Dashboard\nOpenLiteSpeed will run immediately after installation. You can see if lsws service has launched or not using the command shown below:\nAs shown in the below screenshot, an active (running) response shows that the OpenLiteSpeed web server is now running.\nUse the following command to start your lsws service if it hasn't already started.\nYou can now access the OpenLiteSpeed Dashboard by navigating to https://<Sever IP>:7080. Enter your username and password created in Step 2.\nOnce authorized, you will be redirected to the OpenLiteSpeed administrator portal."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-open-litespeed-web-server-on-ubuntu-22.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-the-deno-javascript-runtime-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-sublime-text-editor-on-ubuntu-20.04"
+  ]
+}

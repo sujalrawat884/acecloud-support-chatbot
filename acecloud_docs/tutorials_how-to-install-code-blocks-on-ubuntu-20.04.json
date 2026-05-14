@@ -1,0 +1,53 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-code-blocks-on-ubuntu-20.04",
+  "title": "How to install Code::Blocks on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-code-blocks-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-code-blocks-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nCode::Blocks is a very popular open-source IDE (Integrated Development Environment) for C and C++ programming languages, It is also beginner friendly and preferred by new programmers using C language. In this tutorial we will learn how to install Code::Blocks on Ubuntu server using the official Ubuntu repository through CLI.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nAn Ubuntu server with version 20.04 or later installed.\nRoot access via sudo user.\n\nGet Started\n\nStep 1: Update the package list\n\nOpen a terminal window and login to your system/server. Type the given command to update all dependencies.\nThe sudo apt update command updates the list of packages that are available for installation from the Ubuntu repositories. This is important to do before installing any new packages, as it ensures that you are installing the latest versions of the packages.\n\nStep 2: Install Code::Blocks IDE\n\nType the following command to start installation.\nThe sudo apt install codeblocks command installs the Code::Blocks package. This package contains all of the files that are needed to run Code::Blocks, including the IDE itself, as well as a number of plugins and extensions.\n\nStep 3: Launch Code::Blocks IDE\n\nType the below command to launch the IDE application.\nThe codeblocks command launches Code::Blocks IDE and then you can start using it to write your program code and run it.\n\nConclusion\n\nIn this tutorial, we illustrated how to install Code::Blocks on your system. If Code::Blocks window opens, then you have successfully installed the IDE on your server/system.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "Code::Blocks is a very popular open-source IDE (Integrated Development Environment) for C and C++ programming languages, It is also beginner friendly and preferred by new programmers using C language. In this tutorial we will learn how to install Code::Blocks on Ubuntu server using the official Ubuntu repository through CLI."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nAn Ubuntu server with version 20.04 or later installed.\nRoot access via sudo user."
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "Step 1: Update the package list",
+      "level": 4,
+      "content": "Open a terminal window and login to your system/server. Type the given command to update all dependencies.\nThe sudo apt update command updates the list of packages that are available for installation from the Ubuntu repositories. This is important to do before installing any new packages, as it ensures that you are installing the latest versions of the packages."
+    },
+    {
+      "heading": "Step 2: Install Code::Blocks IDE",
+      "level": 4,
+      "content": "Type the following command to start installation.\nThe sudo apt install codeblocks command installs the Code::Blocks package. This package contains all of the files that are needed to run Code::Blocks, including the IDE itself, as well as a number of plugins and extensions."
+    },
+    {
+      "heading": "Step 3: Launch Code::Blocks IDE",
+      "level": 4,
+      "content": "Type the below command to launch the IDE application.\nThe codeblocks command launches Code::Blocks IDE and then you can start using it to write your program code and run it."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "In this tutorial, we illustrated how to install Code::Blocks on your system. If Code::Blocks window opens, then you have successfully installed the IDE on your server/system."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-code-blocks-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-cfengine3-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-composer-on-ubuntu-22.04"
+  ]
+}

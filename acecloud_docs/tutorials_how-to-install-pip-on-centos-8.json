@@ -1,0 +1,83 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pip-on-centos-8",
+  "title": "How to install PIP on CentOS 8? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-pip-on-centos-8",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-pip-on-centos-8"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nFor the Python programming language, there is a package management called pip. Python plugins and other software packages can be installed more quickly and easily with the help of pip.\nThere are two versions: a legacy version for Python 2 and the most recent version, which is for Python 3.\nThis tutorial will demonstrate how to set up pip on CentOS 8 for Python 2 and Python 3.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\nA machine running CentOS 8\nA root user having Sudo privileges\nInternet connection\n\nGet Started\n\na. pip installation for Python 3\n\nThe most recent, reliable, and continuously maintained version of Python is Python 3. Python 3 is advised if you don't really need Python 2 for backward compatibility with older programmes.\n\nStep 1: Updating the system repositories\n\nOpen a terminal window, and then type the following command to update the system repositories:\nThis will update the local list of software packages. Updates may take a while to install if yum update hasn't been executed recently.\n\nStep 2: Installing Python 3\n\nPython 3 is a standard feature in several CentOS 8 updates. Skip this step if Python 3 is already installed on the system.\nOpen a terminal window and type the following command to install Python 3:\n\nStep 3: pip Installation for Python 3\n\nFor Pip installation for Python 3, open a terminal and type the following:\n\nStep 4: Verify pip has been installed\n\nVerifying an application's version number is one approach to see if it has been installed. Enter the following command to determine the Pip 3 version.\nThe pip3 version that is installed on your system is shown in the output.\n\nb. pip Installation for Python 2\n\nYou may install different Python versions simultaneously with CentOS 8. Python 2 may be set up concurrently with Python 3 installations.\n\nStep 1: Updating the system repositories\n\nContinue to the following step if you updated the repositories in the previous section.\nUse the following command to update repositories:\n\nStep 2: Installation of Pip 2\n\nFor Pip 2 installation, open a terminal and type the following:\n\nStep 3: Verify the installation\n\nTo ensure that pip2 is installed on your Centos 8 system, check its version:\nThe pip2 version should be visible on the system.\n\nConclusion\n\nYour CentOS 8 system has Pip installed for Python 2 and Python 3. Pip may be used to conveniently manage the most well-liked Python packages.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "For the Python programming language, there is a package management called pip. Python plugins and other software packages can be installed more quickly and easily with the help of pip.\nThere are two versions: a legacy version for Python 2 and the most recent version, which is for Python 3.\nThis tutorial will demonstrate how to set up pip on CentOS 8 for Python 2 and Python 3."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\nA machine running CentOS 8\nA root user having Sudo privileges\nInternet connection"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": ""
+    },
+    {
+      "heading": "a. pip installation for Python 3",
+      "level": 4,
+      "content": "The most recent, reliable, and continuously maintained version of Python is Python 3. Python 3 is advised if you don't really need Python 2 for backward compatibility with older programmes."
+    },
+    {
+      "heading": "Step 1: Updating the system repositories",
+      "level": 4,
+      "content": "Open a terminal window, and then type the following command to update the system repositories:\nThis will update the local list of software packages. Updates may take a while to install if yum update hasn't been executed recently."
+    },
+    {
+      "heading": "Step 2: Installing Python 3",
+      "level": 4,
+      "content": "Python 3 is a standard feature in several CentOS 8 updates. Skip this step if Python 3 is already installed on the system.\nOpen a terminal window and type the following command to install Python 3:"
+    },
+    {
+      "heading": "Step 3: pip Installation for Python 3",
+      "level": 4,
+      "content": "For Pip installation for Python 3, open a terminal and type the following:"
+    },
+    {
+      "heading": "Step 4: Verify pip has been installed",
+      "level": 4,
+      "content": "Verifying an application's version number is one approach to see if it has been installed. Enter the following command to determine the Pip 3 version.\nThe pip3 version that is installed on your system is shown in the output."
+    },
+    {
+      "heading": "b. pip Installation for Python 2",
+      "level": 4,
+      "content": "You may install different Python versions simultaneously with CentOS 8. Python 2 may be set up concurrently with Python 3 installations."
+    },
+    {
+      "heading": "Step 1: Updating the system repositories",
+      "level": 4,
+      "content": "Continue to the following step if you updated the repositories in the previous section.\nUse the following command to update repositories:"
+    },
+    {
+      "heading": "Step 2: Installation of Pip 2",
+      "level": 4,
+      "content": "For Pip 2 installation, open a terminal and type the following:"
+    },
+    {
+      "heading": "Step 3: Verify the installation",
+      "level": 4,
+      "content": "To ensure that pip2 is installed on your Centos 8 system, check its version:\nThe pip2 version should be visible on the system."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "Your CentOS 8 system has Pip installed for Python 2 and Python 3. Pip may be used to conveniently manage the most well-liked Python packages."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-pip-on-centos-8",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-phpmyadmin-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-plex-media-server-on-ubuntu-20.04"
+  ]
+}

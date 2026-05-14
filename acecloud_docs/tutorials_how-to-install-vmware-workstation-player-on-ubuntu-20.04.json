@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vmware-workstation-player-on-ubuntu-20.04",
+  "title": "How to install VMware Workstation Player on Ubuntu 20.04? | Tutorials | Knowledge Base",
+  "path": "/knowledge-base/tutorials/how-to-install-vmware-workstation-player-on-ubuntu-20.04",
+  "topic_path": [
+    "tutorials",
+    "how-to-install-vmware-workstation-player-on-ubuntu-20.04"
+  ],
+  "category": "tutorials",
+  "content": "Overview\n\nVMware Player helps you to execute multiple, isolated operating systems on a single machine.\nYou can develop and run your own virtual machines with VMware Player, as well as test out software distributed as a virtual appliance from a variety of software vendors accessible through VMware's Solution Exchange.\nThis tutorial demonstrates how to install VMware Player on Ubuntu 20.04 system.\n\nPrerequisites\n\nThere are certain prerequisites that need to be met before you begin.\n2GHz 64-bit processor\n4 GB of RAM (8 GB recommended)\nA server running Ubuntu 20.04\nNon-root sudo user privileges\n\nGet Started\n\nStep 1: Update the apt package list.\nStep 2: Next, install the build dependencies by following the below command:\nStep 3: The VMware website offers the most recent version for download. To get the installation bundle, use wget:\nStep 4: Create an executable copy of the installation file after the download is finished:\nStep 5: Run the installer and follow the on-screen directions to complete the installation:\nYou now have the VMware Player set up on your Ubuntu system.\n\nConclusion\n\nWe have demonstrated for you how to set up VMware Player on Ubuntu 20.04.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "level": 3,
+      "content": "VMware Player helps you to execute multiple, isolated operating systems on a single machine.\nYou can develop and run your own virtual machines with VMware Player, as well as test out software distributed as a virtual appliance from a variety of software vendors accessible through VMware's Solution Exchange.\nThis tutorial demonstrates how to install VMware Player on Ubuntu 20.04 system."
+    },
+    {
+      "heading": "Prerequisites",
+      "level": 3,
+      "content": "There are certain prerequisites that need to be met before you begin.\n2GHz 64-bit processor\n4 GB of RAM (8 GB recommended)\nA server running Ubuntu 20.04\nNon-root sudo user privileges"
+    },
+    {
+      "heading": "Get Started",
+      "level": 3,
+      "content": "Step 1: Update the apt package list.\nStep 2: Next, install the build dependencies by following the below command:\nStep 3: The VMware website offers the most recent version for download. To get the installation bundle, use wget:\nStep 4: Create an executable copy of the installation file after the download is finished:\nStep 5: Run the installer and follow the on-screen directions to complete the installation:\nYou now have the VMware Player set up on your Ubuntu system."
+    },
+    {
+      "heading": "Conclusion",
+      "level": 3,
+      "content": "We have demonstrated for you how to set up VMware Player on Ubuntu 20.04."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vmware-workstation-player-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vlc-media-player-on-ubuntu-20.04",
+    "https://docs.acecloud.ai/knowledge-base/tutorials/how-to-install-vscode-on-ubuntu-20.04"
+  ]
+}

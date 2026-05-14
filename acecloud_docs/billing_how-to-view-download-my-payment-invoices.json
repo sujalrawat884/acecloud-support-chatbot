@@ -1,0 +1,28 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-download-my-payment-invoices",
+  "title": "How to View/Download My Payment Invoices? | Billing | Knowledge Base",
+  "path": "/knowledge-base/billing/how-to-view-download-my-payment-invoices",
+  "topic_path": [
+    "billing",
+    "how-to-view-download-my-payment-invoices"
+  ],
+  "category": "billing",
+  "content": "a. How do I view all my Payment Invoices?\n\nTo view your payment invoices, follow the steps given below:\nStep 1: Login into your account.\nStep 2: Navigate to the Home tab.\nStep 3: From the left navigation bar, navigate to the Billing category and click on My Invoices.\nStep 4: You can now see all your payment invoices.\n\nb. How do I Download my Payment Invoice Statement?\n\nTo download your payment invoice statement, follow the steps given below:\nStep 1: Click on the invoice for which you want to download the statement.\nStep 2: Click on Download Statement.",
+  "sections": [
+    {
+      "heading": "a. How do I view all my Payment Invoices?",
+      "level": 3,
+      "content": "To view your payment invoices, follow the steps given below:\nStep 1: Login into your account.\nStep 2: Navigate to the Home tab.\nStep 3: From the left navigation bar, navigate to the Billing category and click on My Invoices.\nStep 4: You can now see all your payment invoices."
+    },
+    {
+      "heading": "b. How do I Download my Payment Invoice Statement?",
+      "level": 3,
+      "content": "To download your payment invoice statement, follow the steps given below:\nStep 1: Click on the invoice for which you want to download the statement.\nStep 2: Click on Download Statement."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-download-my-payment-invoices",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-can-i-add-funds",
+    "https://docs.acecloud.ai/knowledge-base/billing/how-to-view-billing-overview"
+  ]
+}

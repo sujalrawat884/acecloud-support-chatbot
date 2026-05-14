@@ -1,0 +1,38 @@
+{
+  "url": "https://docs.acecloud.ai/knowledge-base/compute/how-to-view-nodes-events-graph-in-autoscaling-deployment",
+  "title": "How to View Nodes/Events/Graph in Autoscaling Deployment? | Compute | Knowledge Base",
+  "path": "/knowledge-base/compute/how-to-view-nodes-events-graph-in-autoscaling-deployment",
+  "topic_path": [
+    "compute",
+    "how-to-view-nodes-events-graph-in-autoscaling-deployment"
+  ],
+  "category": "compute",
+  "content": "a. How do I view attached nodes in Autoscaling Deployment?\n\nTo view attached nodes in autoscaling deployment, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then Autoscaling, and then click on Deployments.\nStep 5: Click on the Deployment Name for which you want to view the attached nodes.\nStep 6: Click on the Attached Nodes tab to view all of your attached nodes.\n\nb. How do I Scale Up/Down my nodes in Autoscaling Deployment?\n\nTo scale up/down nodes in autoscaling deployment, follow the steps given below:\ni. If you want to add more nodes manually to the deployment, then click on the + Scale Up button.\nii. If you want to remove nodes manually from the deployment, then click on - Scale Down button.\n\nc. How do I view my events in Autoscaling Deployment?\n\nTo view events in autoscaling deployment, follow the steps given below:\nStep 1: Click on the Events tab to see all of your events in autoscalling deployment.\n\nd. How do I view graphs in Autoscaling Deployment?\n\nTo view graphs in autoscaling deployment, follow the steps given below:\nStep 1: Click on the Graph/Panel tab.",
+  "sections": [
+    {
+      "heading": "a. How do I view attached nodes in Autoscaling Deployment?",
+      "level": 3,
+      "content": "To view attached nodes in autoscaling deployment, follow the steps given below:\nStep 1: Login to your account.\nStep 2: Navigate to Compute, then Autoscaling, and then click on Deployments.\nStep 5: Click on the Deployment Name for which you want to view the attached nodes.\nStep 6: Click on the Attached Nodes tab to view all of your attached nodes."
+    },
+    {
+      "heading": "b. How do I Scale Up/Down my nodes in Autoscaling Deployment?",
+      "level": 3,
+      "content": "To scale up/down nodes in autoscaling deployment, follow the steps given below:\ni. If you want to add more nodes manually to the deployment, then click on the + Scale Up button.\nii. If you want to remove nodes manually from the deployment, then click on - Scale Down button."
+    },
+    {
+      "heading": "c. How do I view my events in Autoscaling Deployment?",
+      "level": 3,
+      "content": "To view events in autoscaling deployment, follow the steps given below:\nStep 1: Click on the Events tab to see all of your events in autoscalling deployment."
+    },
+    {
+      "heading": "d. How do I view graphs in Autoscaling Deployment?",
+      "level": 3,
+      "content": "To view graphs in autoscaling deployment, follow the steps given below:\nStep 1: Click on the Graph/Panel tab."
+    }
+  ],
+  "links": [
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-view-nodes-events-graph-in-autoscaling-deployment",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-manage-autoscaling-deployments",
+    "https://docs.acecloud.ai/knowledge-base/compute/how-to-change-the-security-group-of-an-instance"
+  ]
+}
